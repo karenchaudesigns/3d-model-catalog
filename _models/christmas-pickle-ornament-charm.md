@@ -1,19 +1,15 @@
 ---
-permalink: /model/christmas-pickle-ornament-charm/
-redirect_from:
-  - /models/christmas-pickle-ornament-charm/
-  - /models/christmas-pickle-ornament-charm
 title: "Christmas Pickle Ornament Charm"
 extended_title: "Earrings & Beads"
 tagline: ""
 shortname: "christmas-pickle-ornament-charm"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T19:39:22.240Z"
-updated_at: "2026-11-30T19:39:22.240Z"
+updated_at: "2026-11-30T23:53:37.329Z"
 thumbnail_image: "/images/models/christmas-pickle-ornament-charm/3d-model-christmas-pickle-ornament-charm-thumb.webp"
 cover_image: "/images/models/christmas-pickle-ornament-charm/3d-model-christmas-pickle-ornament-charm-main.webp"
 gallery_images:

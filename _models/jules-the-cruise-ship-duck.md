@@ -1,19 +1,15 @@
 ---
-permalink: /model/jules-the-cruise-ship-duck/
-redirect_from:
-  - /models/jules-the-cruise-ship-duck/
-  - /models/jules-the-cruise-ship-duck
 title: "Jules the Cruise Ship Duck"
 extended_title: ""
 tagline: ""
 shortname: "jules-the-cruise-ship-duck"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T22:23:24.894Z"
-updated_at: "2026-11-30T22:23:24.894Z"
+updated_at: "2026-11-30T23:53:37.309Z"
 thumbnail_image: "/images/models/jules-the-cruise-ship-duck/3d-model-jules-the-cruise-ship-duck-thumb.webp"
 cover_image: "/images/models/jules-the-cruise-ship-duck/3d-model-jules-the-cruise-ship-duck-main.webp"
 gallery_images:

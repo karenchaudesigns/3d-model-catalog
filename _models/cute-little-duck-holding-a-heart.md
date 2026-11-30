@@ -1,19 +1,15 @@
 ---
-permalink: /model/cute-little-duck-holding-a-heart/
-redirect_from:
-  - /models/cute-little-duck-holding-a-heart/
-  - /models/cute-little-duck-holding-a-heart
 title: "Cute Little Duck Holding a Heart"
 extended_title: ""
 tagline: "A tiny duck hugging a heart, perfect for Valentine's Day decor or collecting with the rest of my duck designs!"
 shortname: "cute-little-duck-holding-a-heart"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:32:22.466Z"
-updated_at: "2026-11-30T21:32:22.466Z"
+updated_at: "2026-11-30T23:53:37.321Z"
 thumbnail_image: "/images/models/cute-little-duck-holding-a-heart/3d-model-cute-little-duck-holding-a-heart-thumb.webp"
 cover_image: "/images/models/cute-little-duck-holding-a-heart/3d-model-cute-little-duck-holding-a-heart-main.webp"
 gallery_images:

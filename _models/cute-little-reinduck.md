@@ -1,19 +1,15 @@
 ---
-permalink: /model/cute-little-reinduck/
-redirect_from:
-  - /models/cute-little-reinduck/
-  - /models/cute-little-reinduck
 title: "Cute little reinduck"
 extended_title: "Christmas reindeer duck"
 tagline: ""
 shortname: "cute-little-reinduck"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T19:49:30.840Z"
-updated_at: "2026-11-30T19:49:30.840Z"
+updated_at: "2026-11-30T23:53:37.331Z"
 thumbnail_image: "/images/models/cute-little-reinduck/3d-model-cute-little-reinduck-thumb.webp"
 cover_image: "/images/models/cute-little-reinduck/3d-model-cute-little-reinduck-main.webp"
 gallery_images:

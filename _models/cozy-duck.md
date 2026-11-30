@@ -1,19 +1,15 @@
 ---
-permalink: /model/cozy-duck/
-redirect_from:
-  - /models/cozy-duck/
-  - /models/cozy-duck
 title: "Cozy Duck"
 extended_title: "12 Days of Christmas Ducks Day 3"
 tagline: ""
 shortname: "cozy-duck"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T20:00:39.853Z"
-updated_at: "2026-11-30T20:00:39.853Z"
+updated_at: "2026-11-30T23:53:37.333Z"
 thumbnail_image: "/images/models/cozy-duck/3d-model-cozy-duck-thumb.webp"
 cover_image: "/images/models/cozy-duck/3d-model-cozy-duck-main.webp"
 gallery_images:

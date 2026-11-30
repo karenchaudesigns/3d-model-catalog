@@ -1,19 +1,15 @@
 ---
-permalink: /model/carousel-duck/
-redirect_from:
-  - /models/carousel-duck/
-  - /models/carousel-duck
 title: "Carousel Duck"
 extended_title: "Multiple Configurations"
 tagline: "This carousel duck is part of a collab I did with Bearded Printer -- it can be used as a carousel animal for Bearded Printer's motorized carousel or on its own."
 shortname: "carousel-duck"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:56:30.448Z"
-updated_at: "2026-11-30T21:56:30.449Z"
+updated_at: "2026-11-30T23:53:37.314Z"
 thumbnail_image: "/images/models/carousel-duck/3d-model-carousel-duck-thumb.webp"
 cover_image: "/images/models/carousel-duck/3d-model-carousel-duck-main.webp"
 gallery_images: []

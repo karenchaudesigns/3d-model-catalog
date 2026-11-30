@@ -1,19 +1,15 @@
 ---
-permalink: /model/jo-the-coffee-duck/
-redirect_from:
-  - /models/jo-the-coffee-duck/
-  - /models/jo-the-coffee-duck
 title: "Jo the Coffee Duck"
 extended_title: ""
 tagline: "This is a duck holding a mug (with and without coffee). For a functional print, make a large one without coffee to use as a small container!"
 shortname: "jo-the-coffee-duck"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T22:17:06.882Z"
-updated_at: "2026-11-30T22:17:06.882Z"
+updated_at: "2026-11-30T23:53:37.310Z"
 thumbnail_image: "/images/models/jo-the-coffee-duck/3d-model-jo-the-coffee-duck-thumb.webp"
 cover_image: "/images/models/jo-the-coffee-duck/3d-model-jo-the-coffee-duck-main.webp"
 gallery_images:

@@ -1,19 +1,15 @@
 ---
-permalink: /model/cute-little-duck-with-gift-box-and-gift-bow/
-redirect_from:
-  - /models/cute-little-duck-with-gift-box-and-gift-bow/
-  - /models/cute-little-duck-with-gift-box-and-gift-bow
 title: "Cute Little Duck with Gift Box and Gift Bow"
 extended_title: ""
 tagline: ""
 shortname: "cute-little-duck-with-gift-box-and-gift-bow"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:10:14.411Z"
-updated_at: "2026-11-30T21:10:14.411Z"
+updated_at: "2026-11-30T23:53:37.325Z"
 thumbnail_image: "/images/models/cute-little-duck-with-gift-box-and-gift-bow/3d-model-cute-little-duck-with-gift-box-and-gift-bow-thumb.webp"
 cover_image: "/images/models/cute-little-duck-with-gift-box-and-gift-bow/3d-model-cute-little-duck-with-gift-box-and-gift-bow-main.webp"
 gallery_images:

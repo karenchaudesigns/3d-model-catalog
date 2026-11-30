@@ -1,19 +1,15 @@
 ---
-permalink: /model/wish-the-birthday-cake-duck/
-redirect_from:
-  - /models/wish-the-birthday-cake-duck/
-  - /models/wish-the-birthday-cake-duck
 title: "Wish the Birthday Cake Duck"
 extended_title: ""
 tagline: ""
 shortname: "wish-the-birthday-cake-duck"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T22:29:06.758Z"
-updated_at: "2026-11-30T22:29:06.758Z"
+updated_at: "2026-11-30T23:53:37.307Z"
 thumbnail_image: "/images/models/wish-the-birthday-cake-duck/3d-model-wish-the-birthday-cake-duck-thumb.webp"
 cover_image: "/images/models/wish-the-birthday-cake-duck/3d-model-wish-the-birthday-cake-duck-main.webp"
 gallery_images:

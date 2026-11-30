@@ -1,21 +1,15 @@
 ---
-permalink: /model/frankie-the-hotdog-duck/
-redirect_from:
-  - /models/frankie-the-hotdog-duck/
-  - /models/frankie-the-hotdog-duck
 title: "Frankie the Hotdog Duck"
 extended_title: ""
-tagline: "Meet Frankie, the hotdog duck!
-
-Perfect for the duck collector and for summer cookout decor!"
+tagline: "\"Meet Frankie, the hotdog duck!"
 shortname: "frankie-the-hotdog-duck"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T22:05:46.970Z"
-updated_at: "2026-11-30T22:05:46.970Z"
+updated_at: "2026-11-30T23:53:37.312Z"
 thumbnail_image: "/images/models/frankie-the-hotdog-duck/3d-model-frankie-the-hotdog-duck-thumb.webp"
 cover_image: "/images/models/frankie-the-hotdog-duck/3d-model-frankie-the-hotdog-duck-main.webp"
 gallery_images:

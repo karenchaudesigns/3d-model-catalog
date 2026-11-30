@@ -1,19 +1,15 @@
 ---
-permalink: /model/cute-little-ski-duck/
-redirect_from:
-  - /models/cute-little-ski-duck/
-  - /models/cute-little-ski-duck
 title: "Cute little ski duck"
 extended_title: "Winter duck decor"
 tagline: "Looking for something cute to 3D print for the winter season? Bundle up, because the ducks are going on a ski trip!"
 shortname: "cute-little-ski-duck"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T20:49:30.126Z"
-updated_at: "2026-11-30T20:51:42.808Z"
+updated_at: "2026-11-30T23:53:37.334Z"
 thumbnail_image: "/images/models/cute-little-ski-duck/3d-model-cute-little-ski-duck-thumb.webp"
 cover_image: "/images/models/cute-little-ski-duck/3d-model-cute-little-ski-duck-main.webp"
 gallery_images:

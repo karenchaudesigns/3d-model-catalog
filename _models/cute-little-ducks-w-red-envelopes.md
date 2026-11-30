@@ -1,19 +1,15 @@
 ---
-permalink: /model/cute-little-ducks-w-red-envelopes/
-redirect_from:
-  - /models/cute-little-ducks-w-red-envelopes/
-  - /models/cute-little-ducks-w-red-envelopes
 title: "Cute Little Ducks w/ Red Envelopes"
 extended_title: "Lai See Ducks | Lucky Money Ducks"
 tagline: "Are these cute little ducks handing out red envelopes or receiving them? Yes."
 shortname: "cute-little-ducks-w-red-envelopes"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:27:38.497Z"
-updated_at: "2026-11-30T21:27:38.497Z"
+updated_at: "2026-11-30T23:53:37.322Z"
 thumbnail_image: "/images/models/cute-little-ducks-w-red-envelopes/3d-model-cute-little-ducks-w-red-envelopes-thumb.webp"
 cover_image: "/images/models/cute-little-ducks-w-red-envelopes/3d-model-cute-little-ducks-w-red-envelopes-main.webp"
 gallery_images:

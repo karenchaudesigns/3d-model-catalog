@@ -1,19 +1,15 @@
 ---
-permalink: /model/cute-little-snowduck/
-redirect_from:
-  - /models/cute-little-snowduck/
-  - /models/cute-little-snowduck
 title: "Cute little snowduck"
 extended_title: "Winter duck decor"
 tagline: ""
 shortname: "cute-little-snowduck"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T19:27:52.124Z"
-updated_at: "2026-11-30T19:27:52.124Z"
+updated_at: "2026-11-30T23:53:37.327Z"
 thumbnail_image: "/images/models/cute-little-snowduck/3d-model-cute-little-snowduck-thumb.webp"
 cover_image: "/images/models/cute-little-snowduck/3d-model-cute-little-snowduck-main.webp"
 gallery_images:
