@@ -1,22 +1,15 @@
 ---
-model_id: 1920292
-permalink: /model/1920292-kawaii-daffodil-flower-head/
-redirect_from:
-  - /models/kawaii-daffodil-flower-head/
-  - /models/kawaii-daffodil-flower-head
-  - /model/1920292/
-  - /model/1920292
 title: "Kawaii daffodil flower head"
 extended_title: "March Magnets"
 tagline: "Kawaii daffodil flower head magnet I designed for day 20 of my March Magnets design challenge."
 shortname: "kawaii-daffodil-flower-head"
-category: "seasonal"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T23:01:24.795Z"
-updated_at: "2026-11-30T23:01:24.795Z"
+updated_at: "2026-11-30T23:56:17.786Z"
 thumbnail_image: "/images/models/kawaii-daffodil-flower-head/3d-model-kawaii-daffodil-flower-head-thumb.webp"
 cover_image: "/images/models/kawaii-daffodil-flower-head/3d-model-kawaii-daffodil-flower-head-main.webp"
 gallery_images: []
