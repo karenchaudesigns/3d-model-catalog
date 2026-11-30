@@ -3,13 +3,13 @@ title: "Cute Little Gingerbread Ducks"
 extended_title: "Holiday Figurines"
 tagline: ""
 shortname: "cute-little-gingerbread-ducks"
-category: "gifts-decor"
+category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:02:21.556Z"
-updated_at: "2026-11-30T23:53:37.337Z"
+updated_at: "2026-11-30T23:55:10.850Z"
 thumbnail_image: "/images/models/cute-little-gingerbread-ducks/3d-model-cute-little-gingerbread-ducks-thumb.webp"
 cover_image: "/images/models/cute-little-gingerbread-ducks/3d-model-cute-little-gingerbread-ducks-main.webp"
 gallery_images:

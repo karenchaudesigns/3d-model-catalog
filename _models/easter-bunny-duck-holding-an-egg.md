@@ -3,13 +3,13 @@ title: "Easter Bunny Duck Holding an Egg"
 extended_title: "Mini Duck Decor"
 tagline: "Celebrate and decorate for Easter with this adorable Easter bunny duck! It has big bunny ears, a cottontail, and is holding an egg!"
 shortname: "easter-bunny-duck-holding-an-egg"
-category: "gifts-decor"
+category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:40:18.091Z"
-updated_at: "2026-11-30T23:53:37.318Z"
+updated_at: "2026-11-30T23:55:10.847Z"
 thumbnail_image: "/images/models/easter-bunny-duck-holding-an-egg/3d-model-easter-bunny-duck-holding-an-egg-thumb.webp"
 cover_image: "/images/models/easter-bunny-duck-holding-an-egg/3d-model-easter-bunny-duck-holding-an-egg-main.webp"
 gallery_images:

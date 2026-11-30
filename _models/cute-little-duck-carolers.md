@@ -3,13 +3,13 @@ title: "Cute Little Duck Carolers"
 extended_title: "Christmas Duck Decor"
 tagline: ""
 shortname: "cute-little-duck-carolers"
-category: "gifts-decor"
+category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:05:57.408Z"
-updated_at: "2026-11-30T23:53:37.338Z"
+updated_at: "2026-11-30T23:55:10.848Z"
 thumbnail_image: "/images/models/cute-little-duck-carolers/3d-model-cute-little-duck-carolers-thumb.webp"
 cover_image: "/images/models/cute-little-duck-carolers/3d-model-cute-little-duck-carolers-main.webp"
 gallery_images:

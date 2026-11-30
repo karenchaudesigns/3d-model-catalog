@@ -3,13 +3,13 @@ title: "Cute Little Santa Duck"
 extended_title: "Christmas miniature decor"
 tagline: ""
 shortname: "cute-little-santa-duck"
-category: "gifts-decor"
+category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T20:55:39.671Z"
-updated_at: "2026-11-30T23:53:37.336Z"
+updated_at: "2026-11-30T23:55:10.851Z"
 thumbnail_image: "/images/models/cute-little-santa-duck/3d-model-cute-little-santa-duck-thumb.webp"
 cover_image: "/images/models/cute-little-santa-duck/3d-model-cute-little-santa-duck-main.webp"
 gallery_images:

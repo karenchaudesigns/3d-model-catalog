@@ -1,22 +1,15 @@
 ---
-model_id: 1920293
-permalink: /model/1920293-aries-zodiac-sign-magnet/
-redirect_from:
-  - /models/aries-zodiac-sign-magnet/
-  - /models/aries-zodiac-sign-magnet
-  - /model/1920293/
-  - /model/1920293
 title: "Aries zodiac sign magnet"
 extended_title: "March Magnets"
 tagline: "Aries zodiac sign magnet magnet I designed for day 21 of my March Magnets design challenge."
 shortname: "aries-zodiac-sign-magnet"
-category: "gifts-decor"
+category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T23:01:46.373Z"
-updated_at: "2026-11-30T23:01:46.373Z"
+updated_at: "2026-11-30T23:55:10.843Z"
 thumbnail_image: "/images/models/aries-zodiac-sign-magnet/3d-model-aries-zodiac-sign-magnet-thumb.webp"
 cover_image: "/images/models/aries-zodiac-sign-magnet/3d-model-aries-zodiac-sign-magnet-main.webp"
 gallery_images: []

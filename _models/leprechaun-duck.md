@@ -3,13 +3,13 @@ title: "Leprechaun Duck"
 extended_title: "St Patrick's Day mini duck decor"
 tagline: "Enjoy St Patrick's Day with this cute little leprechaun duck!"
 shortname: "leprechaun-duck"
-category: "gifts-decor"
+category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:34:17.206Z"
-updated_at: "2026-11-30T23:53:37.319Z"
+updated_at: "2026-11-30T23:55:10.846Z"
 thumbnail_image: "/images/models/leprechaun-duck/3d-model-leprechaun-duck-thumb.webp"
 cover_image: "/images/models/leprechaun-duck/3d-model-leprechaun-duck-main.webp"
 gallery_images: []
