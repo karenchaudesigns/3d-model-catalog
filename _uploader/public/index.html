@@ -5415,13 +5415,19 @@
               <option value="hidden">Hidden Only</option>
             </select>
           </label>
-          <label class="catalog-filter-chip" id="chip-filter-exclusive" title="Toggle MakerWorld Exclusive filter">
-            <input type="checkbox" id="filter-catalog-exclusive">
-            <span>MakerWorld Exclusive</span>
+          <label class="catalog-filter-chip" id="chip-filter-exclusive" title="Filter MakerWorld Exclusive models">
+            <select class="catalog-select-control" id="filter-catalog-exclusive" aria-label="Filter models by MakerWorld Exclusive status" style="padding:0.25rem 0.6rem;font-size:0.78rem;">
+              <option value="all">MakerWorld Exclusive: All</option>
+              <option value="exclusive">MakerWorld Exclusive Only</option>
+              <option value="non-exclusive">Not MakerWorld Exclusive</option>
+            </select>
           </label>
-          <label class="catalog-filter-chip" id="chip-filter-premium" title="Toggle Premium filter">
-            <input type="checkbox" id="filter-catalog-premium">
-            <span>💎 Premium</span>
+          <label class="catalog-filter-chip" id="chip-filter-premium" title="Filter Premium models">
+            <select class="catalog-select-control" id="filter-catalog-premium" aria-label="Filter models by Premium status" style="padding:0.25rem 0.6rem;font-size:0.78rem;">
+              <option value="all">💎 Premium: All</option>
+              <option value="premium">💎 Premium Only</option>
+              <option value="free">Free Only (Not Premium)</option>
+            </select>
           </label>
           <button type="button" class="btn-catalog-action" id="btn-reset-catalog-filters" style="display:none;padding:0.22rem 0.65rem;" title="Reset all filters and sorting to defaults">Reset Filters</button>
         </div>
@@ -5779,8 +5785,8 @@
 
       var catalogCategoryFilter = 'all';
       var catalogHiddenFilter = 'all';
-      var catalogExclusiveFilter = false;
-      var catalogPremiumFilter = false;
+      var catalogExclusiveFilter = 'all';
+      var catalogPremiumFilter = 'all';
       var catalogSortMode = 'date-desc';
       var catalogSecondarySortMode = 'name-asc';
 
@@ -10239,10 +10245,12 @@
           if (catalogHiddenFilter === 'hidden' && !m.hidden) return false;
 
           // MakerWorld Exclusive filter
-          if (catalogExclusiveFilter && !m.makerworld_exclusive) return false;
+          if (catalogExclusiveFilter === 'exclusive' && !m.makerworld_exclusive) return false;
+          if (catalogExclusiveFilter === 'non-exclusive' && m.makerworld_exclusive) return false;
 
           // Premium filter
-          if (catalogPremiumFilter && !m.premium) return false;
+          if (catalogPremiumFilter === 'premium' && !m.premium) return false;
+          if (catalogPremiumFilter === 'free' && m.premium) return false;
 
           // Text Search filter
           if (q) {
@@ -10337,8 +10345,8 @@
           var hasActiveFilters = (
             catalogCategoryFilter !== 'all' ||
             catalogHiddenFilter !== 'all' ||
-            catalogExclusiveFilter ||
-            catalogPremiumFilter ||
+            catalogExclusiveFilter !== 'all' ||
+            catalogPremiumFilter !== 'all' ||
             Boolean(catalogSearchQuery) ||
             catalogSortMode !== 'date-desc' ||
             catalogSecondarySortMode !== 'name-asc'
@@ -11179,9 +11187,9 @@
 
       if (filterCatalogExclusive) {
         filterCatalogExclusive.addEventListener('change', function () {
-          catalogExclusiveFilter = Boolean(filterCatalogExclusive.checked);
+          catalogExclusiveFilter = filterCatalogExclusive.value;
           if (chipFilterExclusive) {
-            chipFilterExclusive.classList.toggle('is-active', catalogExclusiveFilter);
+            chipFilterExclusive.classList.toggle('is-active', catalogExclusiveFilter !== 'all');
           }
           renderExistingModelsList();
         });
@@ -11189,9 +11197,9 @@
 
       if (filterCatalogPremium) {
         filterCatalogPremium.addEventListener('change', function () {
-          catalogPremiumFilter = Boolean(filterCatalogPremium.checked);
+          catalogPremiumFilter = filterCatalogPremium.value;
           if (chipFilterPremium) {
-            chipFilterPremium.classList.toggle('is-active', catalogPremiumFilter);
+            chipFilterPremium.classList.toggle('is-active', catalogPremiumFilter !== 'all');
           }
           renderExistingModelsList();
         });
@@ -11215,16 +11223,16 @@
         btnResetCatalogFilters.addEventListener('click', function () {
           catalogCategoryFilter = 'all';
           catalogHiddenFilter = 'all';
-          catalogExclusiveFilter = false;
-          catalogPremiumFilter = false;
+          catalogExclusiveFilter = 'all';
+          catalogPremiumFilter = 'all';
           catalogSortMode = 'date-desc';
           catalogSecondarySortMode = 'name-asc';
           catalogSearchQuery = '';
 
           if (filterCatalogCategory) filterCatalogCategory.value = 'all';
           if (filterCatalogHidden) filterCatalogHidden.value = 'all';
-          if (filterCatalogExclusive) filterCatalogExclusive.checked = false;
-          if (filterCatalogPremium) filterCatalogPremium.checked = false;
+          if (filterCatalogExclusive) filterCatalogExclusive.value = 'all';
+          if (filterCatalogPremium) filterCatalogPremium.value = 'all';
           if (chipFilterExclusive) chipFilterExclusive.classList.remove('is-active');
           if (chipFilterPremium) chipFilterPremium.classList.remove('is-active');
           if (sortCatalogBy) sortCatalogBy.value = 'date-desc';
