@@ -7072,13 +7072,18 @@
       }
 
       function parseTagsArray(raw) {
-        if (Array.isArray(raw)) {
-          return raw.map(function (t) { return sanitizeSingleWordTag(t); }).filter(Boolean);
-        }
-        return String(raw || '')
-          .split(',')
-          .map(function (t) { return sanitizeSingleWordTag(t); })
-          .filter(Boolean);
+        var items = Array.isArray(raw)
+          ? raw.map(function (t) { return sanitizeSingleWordTag(t); }).filter(Boolean)
+          : String(raw || '')
+              .split(',')
+              .map(function (t) { return sanitizeSingleWordTag(t); })
+              .filter(Boolean);
+        var seen = {};
+        return items.filter(function (t) {
+          if (seen[t]) return false;
+          seen[t] = true;
+          return true;
+        });
       }
 
       /* CRITICAL RULE: Exactly one word. No spaces, hyphens, or multi-word phrases. */
@@ -7711,7 +7716,57 @@
         }
       });
 
+      function dedupeCompletedTagsInInput(includeTrailing) {
+        var val = tagsInput.value;
+        if (!val || val.indexOf(',') === -1) return;
+
+        var parts = val.split(',');
+        var completed = includeTrailing ? parts : parts.slice(0, -1);
+        var trailing = includeTrailing ? '' : parts[parts.length - 1];
+
+        var seen = {};
+        var deduped = [];
+        var changed = false;
+
+        completed.forEach(function (seg) {
+          var clean = sanitizeSingleWordTag(seg);
+          if (!clean) {
+            if (seg.trim() === '') changed = true;
+            return;
+          }
+          if (seen[clean]) {
+            changed = true;
+            return;
+          }
+          seen[clean] = true;
+          deduped.push(seg.trim());
+        });
+
+        if (!changed) return;
+
+        if (includeTrailing) {
+          tagsInput.value = deduped.join(', ');
+        } else {
+          var cleanTrailing = trailing.replace(/^\s+/, '');
+          tagsInput.value = deduped.length > 0
+            ? deduped.join(', ') + ', ' + cleanTrailing
+            : cleanTrailing;
+        }
+      }
+
       tagsInput.addEventListener('input', function () {
+        if (tagsInput.value.indexOf(',') !== -1) {
+          var atEnd = typeof tagsInput.selectionStart !== 'number' || tagsInput.selectionStart === tagsInput.value.length;
+          if (atEnd) {
+            dedupeCompletedTagsInInput(false);
+          }
+        }
+        renderTagPills();
+        updateMarkdownPreview();
+      });
+
+      tagsInput.addEventListener('blur', function () {
+        dedupeCompletedTagsInInput(true);
         renderTagPills();
         updateMarkdownPreview();
       });
