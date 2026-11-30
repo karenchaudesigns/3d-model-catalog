@@ -4,12 +4,12 @@ extended_title: "Flexi fidget"
 tagline: "Print articulated Christmas tree charms to use for keychains, earrings, ornaments...or just to flex and fidget!"
 shortname: "articulated-christmas-tree-charm"
 category: "seasonal"
-fan_favorite: false
+fan_favorite: true
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T18:57:32.418Z"
-updated_at: "2026-11-30T23:55:10.855Z"
+updated_at: "2026-11-30T23:58:29.898Z"
 thumbnail_image: "/images/models/articulated-christmas-tree-charm/3d-model-articulated-christmas-tree-charm-thumb.webp"
 cover_image: "/images/models/articulated-christmas-tree-charm/3d-model-articulated-christmas-tree-charm-main.webp"
 gallery_images: []

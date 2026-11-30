@@ -4,12 +4,12 @@ extended_title: "Whimsical Tabletop Figurine"
 tagline: "This mini mouse model features cute little mouse ears, an upturned nose/snout, tiny paws, and a tail curled around its body."
 shortname: "cute-mini-mouse"
 category: "gifts-decor"
-fan_favorite: false
+fan_favorite: true
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:14:00.318Z"
-updated_at: "2026-11-30T23:53:37.323Z"
+updated_at: "2026-11-30T23:58:29.896Z"
 thumbnail_image: "/images/models/cute-mini-mouse/3d-model-cute-mini-mouse-thumb.webp"
 cover_image: "/images/models/cute-mini-mouse/3d-model-cute-mini-mouse-main.webp"
 gallery_images:

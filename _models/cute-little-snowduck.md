@@ -4,12 +4,12 @@ extended_title: "Winter duck decor"
 tagline: ""
 shortname: "cute-little-snowduck"
 category: "seasonal"
-fan_favorite: false
+fan_favorite: true
 makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T19:27:52.124Z"
-updated_at: "2026-11-30T23:55:10.854Z"
+updated_at: "2026-11-30T23:58:29.891Z"
 thumbnail_image: "/images/models/cute-little-snowduck/3d-model-cute-little-snowduck-thumb.webp"
 cover_image: "/images/models/cute-little-snowduck/3d-model-cute-little-snowduck-main.webp"
 gallery_images:
