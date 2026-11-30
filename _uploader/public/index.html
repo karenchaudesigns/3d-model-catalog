@@ -5440,6 +5440,19 @@
             <option value="updated-desc">Updated Date (Newest First)</option>
             <option value="updated-asc">Updated Date (Oldest First)</option>
           </select>
+          <span class="catalog-control-label">Then By:</span>
+          <select class="catalog-select-control" id="sort-catalog-by-secondary" aria-label="Then sort models by">
+            <option value="name-asc" selected>Name (A &rarr; Z)</option>
+            <option value="name-desc">Name (Z &rarr; A)</option>
+            <option value="photos-desc">Number of Photos (High &rarr; Low)</option>
+            <option value="photos-asc">Number of Photos (Low &rarr; High)</option>
+            <option value="tags-desc">Number of Tags (High &rarr; Low)</option>
+            <option value="tags-asc">Number of Tags (Low &rarr; High)</option>
+            <option value="date-desc">Created Date (Newest First)</option>
+            <option value="date-asc">Created Date (Oldest First)</option>
+            <option value="updated-desc">Updated Date (Newest First)</option>
+            <option value="updated-asc">Updated Date (Oldest First)</option>
+          </select>
           <span class="catalog-models-counter-badge" id="catalog-filtered-counter">73 models</span>
         </div>
       </div>
@@ -5754,6 +5767,7 @@
       var chipFilterPremium = document.getElementById('chip-filter-premium');
       var btnResetCatalogFilters = document.getElementById('btn-reset-catalog-filters');
       var sortCatalogBy = document.getElementById('sort-catalog-by');
+      var sortCatalogBySecondary = document.getElementById('sort-catalog-by-secondary');
       var catalogFilteredCounter = document.getElementById('catalog-filtered-counter');
       var btnSelectAllModels = document.getElementById('btn-select-all-models');
       var btnDeselectAllModels = document.getElementById('btn-deselect-all-models');
@@ -5768,6 +5782,7 @@
       var catalogExclusiveFilter = false;
       var catalogPremiumFilter = false;
       var catalogSortMode = 'date-desc';
+      var catalogSecondarySortMode = 'name-asc';
 
       var libraryViewMode = 'grid'; // 'grid', 'table', or 'matrix'
       var linksFilterMode = 'all'; // 'all', 'missing', or 'complete'
@@ -10140,65 +10155,55 @@
         });
 
         // Sorting
+        function compareModelsByMode(a, b, curA, curB, mode) {
+          if (mode === 'name-asc') {
+            return (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
+          }
+          if (mode === 'name-desc') {
+            return (curB.title || b.slug || '').localeCompare(curA.title || a.slug || '');
+          }
+          if (mode === 'photos-desc') {
+            return getModelPhotoCount(b) - getModelPhotoCount(a);
+          }
+          if (mode === 'photos-asc') {
+            return getModelPhotoCount(a) - getModelPhotoCount(b);
+          }
+          if (mode === 'tags-desc') {
+            return getModelTagCount(b) - getModelTagCount(a);
+          }
+          if (mode === 'tags-asc') {
+            return getModelTagCount(a) - getModelTagCount(b);
+          }
+          if (mode === 'date-desc' || mode === 'date-asc') {
+            var rawA = a.created_at || a.creation_date;
+            var rawB = b.created_at || b.creation_date;
+            var timeA = rawA ? (new Date(rawA).getTime() || 0) : 0;
+            var timeB = rawB ? (new Date(rawB).getTime() || 0) : 0;
+            return mode === 'date-desc' ? (timeB - timeA) : (timeA - timeB);
+          }
+          if (mode === 'updated-desc' || mode === 'updated-asc') {
+            var rawA = a.updated_at || a.created_at || a.creation_date;
+            var rawB = b.updated_at || b.created_at || b.creation_date;
+            var timeA = rawA ? (new Date(rawA).getTime() || 0) : 0;
+            var timeB = rawB ? (new Date(rawB).getTime() || 0) : 0;
+            return mode === 'updated-desc' ? (timeB - timeA) : (timeA - timeB);
+          }
+          return 0;
+        }
+
         filtered.sort(function (a, b) {
           var curA = getModelCurrentMatrix(a);
           var curB = getModelCurrentMatrix(b);
 
-          if (catalogSortMode === 'name-asc') {
-            return (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
+          var primaryDiff = compareModelsByMode(a, b, curA, curB, catalogSortMode);
+          if (primaryDiff !== 0) return primaryDiff;
+
+          if (catalogSecondarySortMode && catalogSecondarySortMode !== catalogSortMode) {
+            var secondaryDiff = compareModelsByMode(a, b, curA, curB, catalogSecondarySortMode);
+            if (secondaryDiff !== 0) return secondaryDiff;
           }
-          if (catalogSortMode === 'name-desc') {
-            return (curB.title || b.slug || '').localeCompare(curA.title || a.slug || '');
-          }
-          if (catalogSortMode === 'photos-desc') {
-            var pDiff = getModelPhotoCount(b) - getModelPhotoCount(a);
-            return pDiff !== 0 ? pDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
-          }
-          if (catalogSortMode === 'photos-asc') {
-            var pDiff = getModelPhotoCount(a) - getModelPhotoCount(b);
-            return pDiff !== 0 ? pDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
-          }
-          if (catalogSortMode === 'tags-desc') {
-            var tDiff = getModelTagCount(b) - getModelTagCount(a);
-            return tDiff !== 0 ? tDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
-          }
-          if (catalogSortMode === 'tags-asc') {
-            var tDiff = getModelTagCount(a) - getModelTagCount(b);
-            return tDiff !== 0 ? tDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
-          }
-          if (catalogSortMode === 'date-desc') {
-            var rawA = a.created_at || a.creation_date;
-            var rawB = b.created_at || b.creation_date;
-            var timeA = rawA ? (new Date(rawA).getTime() || 0) : 0;
-            var timeB = rawB ? (new Date(rawB).getTime() || 0) : 0;
-            var dDiff = timeB - timeA;
-            return dDiff !== 0 ? dDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
-          }
-          if (catalogSortMode === 'date-asc') {
-            var rawA = a.created_at || a.creation_date;
-            var rawB = b.created_at || b.creation_date;
-            var timeA = rawA ? (new Date(rawA).getTime() || 0) : 0;
-            var timeB = rawB ? (new Date(rawB).getTime() || 0) : 0;
-            var dDiff = timeA - timeB;
-            return dDiff !== 0 ? dDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
-          }
-          if (catalogSortMode === 'updated-desc') {
-            var rawA = a.updated_at || a.created_at || a.creation_date;
-            var rawB = b.updated_at || b.created_at || b.creation_date;
-            var timeA = rawA ? (new Date(rawA).getTime() || 0) : 0;
-            var timeB = rawB ? (new Date(rawB).getTime() || 0) : 0;
-            var dDiff = timeB - timeA;
-            return dDiff !== 0 ? dDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
-          }
-          if (catalogSortMode === 'updated-asc') {
-            var rawA = a.updated_at || a.created_at || a.creation_date;
-            var rawB = b.updated_at || b.created_at || b.creation_date;
-            var timeA = rawA ? (new Date(rawA).getTime() || 0) : 0;
-            var timeB = rawB ? (new Date(rawB).getTime() || 0) : 0;
-            var dDiff = timeA - timeB;
-            return dDiff !== 0 ? dDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
-          }
-          return 0;
+
+          return (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
         });
 
         return filtered;
@@ -10229,7 +10234,8 @@
             catalogExclusiveFilter ||
             catalogPremiumFilter ||
             Boolean(catalogSearchQuery) ||
-            catalogSortMode !== 'date-desc'
+            catalogSortMode !== 'date-desc' ||
+            catalogSecondarySortMode !== 'name-asc'
           );
           btnResetCatalogFilters.style.display = hasActiveFilters ? 'inline-block' : 'none';
         }
@@ -11092,6 +11098,13 @@
         });
       }
 
+      if (sortCatalogBySecondary) {
+        sortCatalogBySecondary.addEventListener('change', function () {
+          catalogSecondarySortMode = sortCatalogBySecondary.value;
+          renderExistingModelsList();
+        });
+      }
+
       if (btnResetCatalogFilters) {
         btnResetCatalogFilters.addEventListener('click', function () {
           catalogCategoryFilter = 'all';
@@ -11099,6 +11112,7 @@
           catalogExclusiveFilter = false;
           catalogPremiumFilter = false;
           catalogSortMode = 'date-desc';
+          catalogSecondarySortMode = 'name-asc';
           catalogSearchQuery = '';
 
           if (filterCatalogCategory) filterCatalogCategory.value = 'all';
@@ -11108,6 +11122,7 @@
           if (chipFilterExclusive) chipFilterExclusive.classList.remove('is-active');
           if (chipFilterPremium) chipFilterPremium.classList.remove('is-active');
           if (sortCatalogBy) sortCatalogBy.value = 'date-desc';
+          if (sortCatalogBySecondary) sortCatalogBySecondary.value = 'name-asc';
           if (catalogLibrarySearch) catalogLibrarySearch.value = '';
           updateCatalogLibrarySearchClear();
 
