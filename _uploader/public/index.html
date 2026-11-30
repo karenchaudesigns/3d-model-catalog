@@ -5435,8 +5435,10 @@
             <option value="photos-asc">Number of Photos (Low &rarr; High)</option>
             <option value="tags-desc">Number of Tags (High &rarr; Low)</option>
             <option value="tags-asc">Number of Tags (Low &rarr; High)</option>
-            <option value="date-desc" selected>Creation Date (Newest First)</option>
-            <option value="date-asc">Creation Date (Oldest First)</option>
+            <option value="date-desc" selected>Created Date (Newest First)</option>
+            <option value="date-asc">Created Date (Oldest First)</option>
+            <option value="updated-desc">Updated Date (Newest First)</option>
+            <option value="updated-asc">Updated Date (Oldest First)</option>
           </select>
           <span class="catalog-models-counter-badge" id="catalog-filtered-counter">73 models</span>
         </div>
@@ -10165,14 +10167,34 @@
             return tDiff !== 0 ? tDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
           }
           if (catalogSortMode === 'date-desc') {
-            var timeA = a.creation_date ? new Date(a.creation_date).getTime() : 0;
-            var timeB = b.creation_date ? new Date(b.creation_date).getTime() : 0;
+            var rawA = a.created_at || a.creation_date;
+            var rawB = b.created_at || b.creation_date;
+            var timeA = rawA ? (new Date(rawA).getTime() || 0) : 0;
+            var timeB = rawB ? (new Date(rawB).getTime() || 0) : 0;
             var dDiff = timeB - timeA;
             return dDiff !== 0 ? dDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
           }
           if (catalogSortMode === 'date-asc') {
-            var timeA = a.creation_date ? new Date(a.creation_date).getTime() : 0;
-            var timeB = b.creation_date ? new Date(b.creation_date).getTime() : 0;
+            var rawA = a.created_at || a.creation_date;
+            var rawB = b.created_at || b.creation_date;
+            var timeA = rawA ? (new Date(rawA).getTime() || 0) : 0;
+            var timeB = rawB ? (new Date(rawB).getTime() || 0) : 0;
+            var dDiff = timeA - timeB;
+            return dDiff !== 0 ? dDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
+          }
+          if (catalogSortMode === 'updated-desc') {
+            var rawA = a.updated_at || a.created_at || a.creation_date;
+            var rawB = b.updated_at || b.created_at || b.creation_date;
+            var timeA = rawA ? (new Date(rawA).getTime() || 0) : 0;
+            var timeB = rawB ? (new Date(rawB).getTime() || 0) : 0;
+            var dDiff = timeB - timeA;
+            return dDiff !== 0 ? dDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
+          }
+          if (catalogSortMode === 'updated-asc') {
+            var rawA = a.updated_at || a.created_at || a.creation_date;
+            var rawB = b.updated_at || b.created_at || b.creation_date;
+            var timeA = rawA ? (new Date(rawA).getTime() || 0) : 0;
+            var timeB = rawB ? (new Date(rawB).getTime() || 0) : 0;
             var dDiff = timeA - timeB;
             return dDiff !== 0 ? dDiff : (curA.title || a.slug || '').localeCompare(curB.title || b.slug || '');
           }
