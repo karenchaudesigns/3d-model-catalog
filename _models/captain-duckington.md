@@ -1,11 +1,4 @@
 ---
-model_id: 1812534
-permalink: /model/1812534-captain-duckington/
-redirect_from:
-  - /models/captain-duckington/
-  - /models/captain-duckington
-  - /model/1812534/
-  - /model/1812534
 title: "Captain Duckington"
 extended_title: "Cruise Duck Toy & Cute Nautical Decor"
 tagline: "Cute rubber duck dressed as a captain! Captain Duckington is a great gift for cruise lovers or to hide onboard to share!"
@@ -13,10 +6,10 @@ shortname: "captain-duckington"
 category: "gifts-decor"
 fan_favorite: true
 makerworld_exclusive: false
-premium: false
+premium: true
 hidden: false
 created_at: "2026-11-30T23:35:26.488Z"
-updated_at: "2026-11-30T23:35:26.488Z"
+updated_at: "2026-11-30T23:37:23.693Z"
 thumbnail_image: "/images/models/captain-duckington/3d-model-captain-duckington-thumb.webp"
 cover_image: "/images/models/captain-duckington/3d-model-captain-duckington-main.webp"
 gallery_images: []

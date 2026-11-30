@@ -1,11 +1,4 @@
 ---
-model_id: 1850515
-permalink: /model/1850515-halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki/
-redirect_from:
-  - /models/halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki/
-  - /models/halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki
-  - /model/1850515/
-  - /model/1850515
 title: "Halloween Duck Duo: Boop the Ghost Duck & Lolo the Candy Pumpkin Duck"
 extended_title: ""
 tagline: "Collect these seasonal ducks to celebrate Halloween this fall! Boop the Ghost Duck & Lolo the Candy Pumpkin Duck"
@@ -13,10 +6,10 @@ shortname: "halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki"
 category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: false
-premium: false
+premium: true
 hidden: false
 created_at: "2026-11-30T23:36:13.995Z"
-updated_at: "2026-11-30T23:36:13.995Z"
+updated_at: "2026-11-30T23:37:23.691Z"
 thumbnail_image: "/images/models/halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki/3d-model-halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki-thumb.webp"
 cover_image: "/images/models/halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki/3d-model-halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki-main.webp"
 gallery_images:

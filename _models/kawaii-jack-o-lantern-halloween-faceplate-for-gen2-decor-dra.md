@@ -1,11 +1,4 @@
 ---
-model_id: 1042935
-permalink: /model/1042935-kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra/
-redirect_from:
-  - /models/kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra/
-  - /models/kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra
-  - /model/1042935/
-  - /model/1042935
 title: "Kawaii Jack-O-Lantern Halloween Faceplate for GEN2 Decor Drawers 1x1 (Single)"
 extended_title: ""
 tagline: "Cute interchangeable drawer faceplate with built-in handles for the GEN2 Decor Drawers by Jerrari."
@@ -13,10 +6,10 @@ shortname: "kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra"
 category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: false
-premium: false
+premium: true
 hidden: false
 created_at: "2026-11-30T23:22:02.589Z"
-updated_at: "2026-11-30T23:22:02.589Z"
+updated_at: "2026-11-30T23:37:23.700Z"
 thumbnail_image: "/images/models/kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra/3d-model-kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra-thumb.webp"
 cover_image: "/images/models/kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra/3d-model-kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra-main.webp"
 gallery_images: []

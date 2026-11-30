@@ -1,11 +1,4 @@
 ---
-model_id: 1767507
-permalink: /model/1767507-canadian-rubber-duck-collection/
-redirect_from:
-  - /models/canadian-rubber-duck-collection/
-  - /models/canadian-rubber-duck-collection
-  - /model/1767507/
-  - /model/1767507
 title: "Canadian Rubber Duck Collection"
 extended_title: "Lorne & Dougie | Canada Day"
 tagline: "Celebrate Canada Day with these cute ducks: Lorne the Dapper Canadian Duck and Dougie the Canadian Toque Duck!"
@@ -13,10 +6,10 @@ shortname: "canadian-rubber-duck-collection"
 category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: false
-premium: false
+premium: true
 hidden: false
 created_at: "2026-11-30T23:34:16.012Z"
-updated_at: "2026-11-30T23:34:16.012Z"
+updated_at: "2026-11-30T23:37:23.695Z"
 thumbnail_image: "/images/models/canadian-rubber-duck-collection/3d-model-canadian-rubber-duck-collection-thumb.webp"
 cover_image: "/images/models/canadian-rubber-duck-collection/3d-model-canadian-rubber-duck-collection-main.webp"
 gallery_images:
