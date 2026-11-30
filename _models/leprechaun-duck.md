@@ -13,7 +13,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:34:17.206Z"
-updated_at: "2026-11-30T21:34:17.206Z"
+updated_at: "2026-11-30T21:35:06.129Z"
 thumbnail_image: "/images/models/leprechaun-duck/3d-model-leprechaun-duck-thumb.webp"
 cover_image: "/images/models/leprechaun-duck/3d-model-leprechaun-duck-main.webp"
 gallery_images: []
@@ -33,17 +33,17 @@ tags:
   - "ireland"
   - "hat"
   - "beard"
-  - "orange"
-  - "yellow"
-  - "black"
-  - "gold"
   - "collectible"
   - "mini"
   - "tiny"
   - "themed"
   - "holiday"
-  - "celebration"
   - "lucky"
+  - "celebration"
+  - "gold"
+  - "yellow"
+  - "orange"
+  - "black"
 downloads:
   makerworld: "https://makerworld.com/en/models/2485575-leprechaun-duck-st-patrick-s-day-mini-duck-decor"
   printables: ""
