@@ -9,11 +9,11 @@ tagline: "Print articulated Christmas tree charms to use for keychains, earrings
 shortname: "articulated-christmas-tree-charm"
 category: "useful-prints"
 fan_favorite: false
-makerworld_exclusive: false
+makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T18:57:32.418Z"
-updated_at: "2026-11-30T19:00:04.819Z"
+updated_at: "2026-11-30T19:00:50.080Z"
 thumbnail_image: "/images/models/articulated-christmas-tree-charm/3d-model-articulated-christmas-tree-charm-thumb.webp"
 cover_image: "/images/models/articulated-christmas-tree-charm/3d-model-articulated-christmas-tree-charm-main.webp"
 gallery_images: []
