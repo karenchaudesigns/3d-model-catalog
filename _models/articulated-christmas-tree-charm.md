@@ -13,7 +13,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:57:32.418Z"
-updated_at: "2026-11-30T18:57:32.418Z"
+updated_at: "2026-11-30T19:00:04.819Z"
 thumbnail_image: "/images/models/articulated-christmas-tree-charm/3d-model-articulated-christmas-tree-charm-thumb.webp"
 cover_image: "/images/models/articulated-christmas-tree-charm/3d-model-articulated-christmas-tree-charm-main.webp"
 gallery_images: []
@@ -25,6 +25,20 @@ tags:
   - "tree"
   - "christmastree"
   - "toy"
+  - "fidget"
+  - "keychain"
+  - "earrings"
+  - "earring"
+  - "charm"
+  - "accessories"
+  - "backpack"
+  - "necklace"
+  - "charm"
+  - "holiday"
+  - "holidays"
+  - "flexible"
+  - "ornament"
+  - "cute"
 downloads:
   makerworld: "https://makerworld.com/en/models/843505-articulated-christmas-tree-charm-flexi-fidget"
   printables: ""
