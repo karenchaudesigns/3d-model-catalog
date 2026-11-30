@@ -13,6 +13,8 @@ shortname: "decorative-functional-desk-grommets"
 category: "useful-prints"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/decorative-functional-desk-grommets/3d-model-decorative-functional-desk-grommets-thumb.webp"
 cover_image: "/images/models/decorative-functional-desk-grommets/3d-model-decorative-functional-desk-grommets-main.webp"
 gallery_images:

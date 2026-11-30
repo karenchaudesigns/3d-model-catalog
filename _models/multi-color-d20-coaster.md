@@ -13,6 +13,8 @@ shortname: "multi-color-d20-coaster"
 category: "gifts-decor"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/multi-color-d20-coaster/3d-model-multi-color-d20-coaster-thumb.webp"
 cover_image: "/images/models/multi-color-d20-coaster/3d-model-multi-color-d20-coaster-main.webp"
 gallery_images: []

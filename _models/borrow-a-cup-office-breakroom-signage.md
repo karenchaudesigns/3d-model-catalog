@@ -13,6 +13,8 @@ shortname: "borrow-a-cup-office-breakroom-signage"
 category: "useful-prints"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/borrow-a-cup-office-breakroom-signage/3d-model-borrow-a-cup-office-breakroom-signage-thumb.webp"
 cover_image: "/images/models/borrow-a-cup-office-breakroom-signage/3d-model-borrow-a-cup-office-breakroom-signage-main.webp"
 gallery_images:

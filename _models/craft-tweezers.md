@@ -13,6 +13,8 @@ shortname: "craft-tweezers"
 category: "useful-prints"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/craft-tweezers/3d-model-craft-tweezers-thumb.webp"
 cover_image: "/images/models/craft-tweezers/3d-model-craft-tweezers-main.webp"
 gallery_images:

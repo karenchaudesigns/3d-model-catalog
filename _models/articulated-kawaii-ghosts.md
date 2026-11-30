@@ -15,6 +15,8 @@ fan_favorite: true
 makerworld_exclusive: false
 premium: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/articulated-kawaii-ghosts/3d-model-articulated-kawaii-ghosts-thumb.webp"
 cover_image: "/images/models/articulated-kawaii-ghosts/3d-model-articulated-kawaii-ghosts-main.webp"
 gallery_images: []

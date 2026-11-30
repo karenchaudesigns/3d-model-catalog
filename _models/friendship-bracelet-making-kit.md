@@ -15,6 +15,8 @@ fan_favorite: true
 makerworld_exclusive: false
 premium: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/friendship-bracelet-making-kit/3d-model-friendship-bracelet-making-kit-thumb.webp"
 cover_image: "/images/models/friendship-bracelet-making-kit/3d-model-friendship-bracelet-making-kit-main.webp"
 gallery_images:

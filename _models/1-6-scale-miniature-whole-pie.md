@@ -13,6 +13,8 @@ shortname: "1-6-scale-miniature-whole-pie"
 category: "useful-prints"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/1-6-scale-miniature-whole-pie/3d-model-1-6-scale-miniature-whole-pie-thumb.webp"
 cover_image: "/images/models/1-6-scale-miniature-whole-pie/3d-model-1-6-scale-miniature-whole-pie-main.webp"
 gallery_images: []

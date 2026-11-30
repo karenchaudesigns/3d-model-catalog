@@ -13,6 +13,8 @@ shortname: "thanks-folded-card-3-x5"
 category: "gifts-decor"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/thanks-folded-card-3-x5/3d-model-thanks-folded-card-3-x5-thumb.webp"
 cover_image: "/images/models/thanks-folded-card-3-x5/3d-model-thanks-folded-card-3-x5-main.webp"
 gallery_images: []

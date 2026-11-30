@@ -13,6 +13,8 @@ shortname: "betty-the-bear"
 category: "gifts-decor"
 fan_favorite: true
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/betty-the-bear/3d-model-betty-the-bear-thumb.webp"
 cover_image: "/images/models/betty-the-bear/3d-model-betty-the-bear-main.webp"
 gallery_images: []

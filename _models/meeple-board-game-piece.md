@@ -13,6 +13,8 @@ shortname: "meeple-board-game-piece"
 category: "gifts-decor"
 fan_favorite: true
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/meeple-board-game-piece/3d-model-meeple-board-game-piece-thumb.webp"
 cover_image: "/images/models/meeple-board-game-piece/3d-model-meeple-board-game-piece-main.webp"
 gallery_images:

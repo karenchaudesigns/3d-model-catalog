@@ -13,6 +13,8 @@ shortname: "makerchip-with-a-duck-cutout"
 category: "useful-prints"
 fan_favorite: true
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/makerchip-with-a-duck-cutout/3d-model-makerchip-with-a-duck-cutout-thumb.webp"
 cover_image: "/images/models/makerchip-with-a-duck-cutout/3d-model-makerchip-with-a-duck-cutout-main.webp"
 gallery_images:

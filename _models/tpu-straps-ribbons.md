@@ -13,6 +13,8 @@ shortname: "tpu-straps-ribbons"
 category: "useful-prints"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/tpu-straps-ribbons/3d-model-tpu-straps-ribbons-thumb.webp"
 cover_image: "/images/models/tpu-straps-ribbons/3d-model-tpu-straps-ribbons-main.webp"
 gallery_images:

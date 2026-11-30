@@ -15,6 +15,8 @@ fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/tin-can-pencil-cup-vase/3d-model-tin-can-pencil-cup-vase-thumb.webp"
 cover_image: "/images/models/tin-can-pencil-cup-vase/3d-model-tin-can-pencil-cup-vase-main.webp"
 gallery_images:

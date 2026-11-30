@@ -13,6 +13,8 @@ shortname: "cute-fall-pumpkins-with-vine"
 category: "seasonal"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/cute-fall-pumpkins-with-vine/3d-model-cute-fall-pumpkins-with-vine-thumb.webp"
 cover_image: "/images/models/cute-fall-pumpkins-with-vine/3d-model-cute-fall-pumpkins-with-vine-main.webp"
 gallery_images:

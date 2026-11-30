@@ -13,6 +13,8 @@ shortname: "ring-toss-game-set-easter-eggs-edition"
 category: "seasonal"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/ring-toss-game-set-easter-eggs-edition/3d-model-ring-toss-game-set-easter-eggs-edition-thumb.webp"
 cover_image: "/images/models/ring-toss-game-set-easter-eggs-edition/3d-model-ring-toss-game-set-easter-eggs-edition-main.webp"
 gallery_images: []

@@ -13,6 +13,8 @@ shortname: "gummy-bears"
 category: "gifts-decor"
 fan_favorite: true
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/gummy-bears/3d-model-gummy-bears-thumb.webp"
 cover_image: "/images/models/gummy-bears/3d-model-gummy-bears-main.webp"
 gallery_images:

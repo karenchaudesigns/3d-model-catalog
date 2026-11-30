@@ -15,6 +15,8 @@ fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/jellied-cranberry-sauce-tealight-lamp-cover/3d-model-jellied-cranberry-sauce-tealight-lamp-cover-thumb.webp"
 cover_image: "/images/models/jellied-cranberry-sauce-tealight-lamp-cover/3d-model-jellied-cranberry-sauce-tealight-lamp-cover-main.webp"
 gallery_images:

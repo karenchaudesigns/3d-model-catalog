@@ -13,6 +13,8 @@ shortname: "hexagon-framed-numbers"
 category: "gifts-decor"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/hexagon-framed-numbers/3d-model-hexagon-framed-numbers-thumb.webp"
 cover_image: "/images/models/hexagon-framed-numbers/3d-model-hexagon-framed-numbers-main.webp"
 gallery_images: []

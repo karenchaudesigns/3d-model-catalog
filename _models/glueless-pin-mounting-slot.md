@@ -13,6 +13,8 @@ shortname: "glueless-pin-mounting-slot"
 category: "useful-prints"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/glueless-pin-mounting-slot/3d-model-glueless-pin-mounting-slot-thumb.webp"
 cover_image: "/images/models/glueless-pin-mounting-slot/3d-model-glueless-pin-mounting-slot-main.webp"
 gallery_images:

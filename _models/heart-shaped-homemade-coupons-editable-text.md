@@ -15,6 +15,8 @@ fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/heart-shaped-homemade-coupons-editable-text/3d-model-heart-shaped-homemade-coupons-editable-text-thumb.webp"
 cover_image: "/images/models/heart-shaped-homemade-coupons-editable-text/3d-model-heart-shaped-homemade-coupons-editable-text-main.webp"
 gallery_images:

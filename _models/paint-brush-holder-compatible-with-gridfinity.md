@@ -15,6 +15,8 @@ fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/paint-brush-holder-compatible-with-gridfinity/3d-model-paint-brush-holder-compatible-with-gridfinity-thumb.webp"
 cover_image: "/images/models/paint-brush-holder-compatible-with-gridfinity/3d-model-paint-brush-holder-compatible-with-gridfinity-main.webp"
 gallery_images:

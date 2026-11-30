@@ -13,6 +13,8 @@ shortname: "pony-bead"
 category: "useful-prints"
 fan_favorite: true
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/pony-bead/3d-model-pony-bead-thumb.webp"
 cover_image: "/images/models/pony-bead/3d-model-pony-bead-main.webp"
 gallery_images:

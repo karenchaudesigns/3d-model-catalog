@@ -15,6 +15,8 @@ fan_favorite: true
 makerworld_exclusive: false
 premium: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/glizzy-the-hotdog-lizard/3d-model-glizzy-the-hotdog-lizard-thumb.webp"
 cover_image: "/images/models/glizzy-the-hotdog-lizard/3d-model-glizzy-the-hotdog-lizard-main.webp"
 gallery_images:

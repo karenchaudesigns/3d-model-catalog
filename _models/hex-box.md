@@ -15,6 +15,8 @@ fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/hex-box/3d-model-hex-box-thumb.webp"
 cover_image: "/images/models/hex-box/3d-model-hex-box-main.webp"
 gallery_images:

@@ -13,6 +13,8 @@ shortname: "patch-the-pumpkin-duck"
 category: "seasonal"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/patch-the-pumpkin-duck/3d-model-patch-the-pumpkin-duck-thumb.webp"
 cover_image: "/images/models/patch-the-pumpkin-duck/3d-model-patch-the-pumpkin-duck-main.webp"
 gallery_images: []

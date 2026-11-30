@@ -13,6 +13,8 @@ shortname: "boxes-style-b"
 category: "useful-prints"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/boxes-style-b/3d-model-boxes-style-b-thumb.webp"
 cover_image: "/images/models/boxes-style-b/3d-model-boxes-style-b-main.webp"
 gallery_images: []

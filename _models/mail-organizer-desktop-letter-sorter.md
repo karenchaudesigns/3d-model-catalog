@@ -12,6 +12,8 @@ tagline: "Sick of stacks of snail mail and seeking a slim solution? Stop stackin
 shortname: "mail-organizer-desktop-letter-sorter"
 category: "useful-prints"
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/mail-organizer-desktop-letter-sorter/3d-model-mail-organizer-desktop-letter-sorter-thumb.webp"
 cover_image: "/images/models/mail-organizer-desktop-letter-sorter/3d-model-mail-organizer-desktop-letter-sorter-main.webp"
 gallery_images:

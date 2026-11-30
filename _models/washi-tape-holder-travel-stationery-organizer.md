@@ -12,6 +12,8 @@ tagline: "Keep your washi tape organized at your desk and on the go!"
 shortname: "washi-tape-holder-travel-stationery-organizer"
 category: "useful-prints"
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/washi-tape-holder-travel-stationery-organizer/3d-model-washi-tape-holder-travel-stationery-organizer-thumb.webp"
 cover_image: "/images/models/washi-tape-holder-travel-stationery-organizer/3d-model-washi-tape-holder-travel-stationery-organizer-main.webp"
 gallery_images:

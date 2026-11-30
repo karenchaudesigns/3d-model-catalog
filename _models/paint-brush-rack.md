@@ -12,6 +12,8 @@ tagline: "Dry and store your paint brushes with the bristles down!"
 shortname: "paint-brush-rack"
 category: "useful-prints"
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/paint-brush-rack/3d-model-paint-brush-rack-thumb.webp"
 cover_image: "/images/models/paint-brush-rack/3d-model-paint-brush-rack-main.webp"
 gallery_images:

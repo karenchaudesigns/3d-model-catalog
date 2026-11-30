@@ -13,6 +13,8 @@ shortname: "3-piece-geometric-rainbow-decor"
 category: "gifts-decor"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/3-piece-geometric-rainbow-decor/3d-model-3-piece-geometric-rainbow-decor-thumb.webp"
 cover_image: "/images/models/3-piece-geometric-rainbow-decor/3d-model-3-piece-geometric-rainbow-decor-main.webp"
 gallery_images:

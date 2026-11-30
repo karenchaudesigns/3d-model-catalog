@@ -105,6 +105,8 @@ function parseModelMarkdown(filename) {
     premium: false,
     hidden: false,
     creation_date: '',
+    created_at: '',
+    updated_at: '',
     thumbnail_image: '',
     cover_image: '',
     gallery_images: [],
@@ -559,6 +561,16 @@ function saveAndDeployModel(req, res) {
       }
     }
 
+    // Preserve original created_at when editing; otherwise stamp now
+    let resolvedCreatedAt = '';
+    if (isEdit && originalSlug) {
+      const origFileForTs = `${originalSlug}.md`;
+      if (fs.existsSync(path.join(MODELS_DIR, origFileForTs))) {
+        resolvedCreatedAt = parseModelMarkdown(origFileForTs).created_at || '';
+      }
+    }
+    if (!resolvedCreatedAt) resolvedCreatedAt = new Date().toISOString();
+
     const resolvedPermalink = resolvedModelId
       ? `/model/${resolvedModelId}-${shortname}/`
       : `/model/${shortname}/`;
@@ -606,6 +618,8 @@ function saveAndDeployModel(req, res) {
       `makerworld_exclusive: ${Boolean(makerworld_exclusive || makerworldExclusive)}`,
       `premium: ${Boolean(premium)}`,
       `hidden: ${Boolean(hidden)}`,
+      `created_at: ${yamlQuote(resolvedCreatedAt)}`,
+      `updated_at: ${yamlQuote(new Date().toISOString())}`,
       `thumbnail_image: ${yamlQuote(thumbWebPath)}`,
       `cover_image: ${yamlQuote(mainWebPath)}`
     );
@@ -1188,6 +1202,8 @@ function updateModelFieldsOnDisk(slug, fields = {}) {
     `makerworld_exclusive: ${Boolean(makerworldExclusive)}`,
     `premium: ${Boolean(premium)}`,
     `hidden: ${Boolean(hidden)}`,
+    `created_at: ${yamlQuote(existing.created_at || new Date().toISOString())}`,
+    `updated_at: ${yamlQuote(new Date().toISOString())}`,
     `thumbnail_image: ${yamlQuote(thumbWebPath)}`,
     `cover_image: ${yamlQuote(mainWebPath)}`
   ];

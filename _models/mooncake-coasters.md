@@ -13,6 +13,8 @@ shortname: "mooncake-coasters"
 category: "seasonal"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/mooncake-coasters/3d-model-mooncake-coasters-thumb.webp"
 cover_image: "/images/models/mooncake-coasters/3d-model-mooncake-coasters-main.webp"
 gallery_images:

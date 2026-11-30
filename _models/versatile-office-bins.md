@@ -13,6 +13,8 @@ shortname: "versatile-office-bins"
 category: "useful-prints"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/versatile-office-bins/3d-model-versatile-office-bins-thumb.webp"
 cover_image: "/images/models/versatile-office-bins/3d-model-versatile-office-bins-main.webp"
 gallery_images:

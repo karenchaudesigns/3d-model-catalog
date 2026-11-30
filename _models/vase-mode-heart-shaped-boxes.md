@@ -13,6 +13,8 @@ shortname: "vase-mode-heart-shaped-boxes"
 category: "seasonal"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/vase-mode-heart-shaped-boxes/3d-model-vase-mode-heart-shaped-boxes-thumb.webp"
 cover_image: "/images/models/vase-mode-heart-shaped-boxes/3d-model-vase-mode-heart-shaped-boxes-main.webp"
 gallery_images:

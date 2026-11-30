@@ -13,6 +13,8 @@ shortname: "thanks-folded-card-for-cash-gifts"
 category: "useful-prints"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/thanks-folded-card-for-cash-gifts/3d-model-thanks-folded-card-for-cash-gifts-thumb.webp"
 cover_image: "/images/models/thanks-folded-card-for-cash-gifts/3d-model-thanks-folded-card-for-cash-gifts-main.webp"
 gallery_images: []

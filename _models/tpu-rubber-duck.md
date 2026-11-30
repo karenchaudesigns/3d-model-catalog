@@ -13,6 +13,8 @@ shortname: "tpu-rubber-duck"
 category: "gifts-decor"
 fan_favorite: true
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/tpu-rubber-duck/3d-model-tpu-rubber-duck-thumb.webp"
 cover_image: "/images/models/tpu-rubber-duck/3d-model-tpu-rubber-duck-main.webp"
 gallery_images: []

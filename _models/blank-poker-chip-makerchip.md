@@ -15,6 +15,8 @@ fan_favorite: true
 makerworld_exclusive: false
 premium: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/blank-poker-chip-makerchip/3d-model-blank-poker-chip-makerchip-thumb.webp"
 cover_image: "/images/models/blank-poker-chip-makerchip/3d-model-blank-poker-chip-makerchip-main.webp"
 gallery_images: []

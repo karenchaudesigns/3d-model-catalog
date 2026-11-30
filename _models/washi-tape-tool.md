@@ -12,6 +12,8 @@ tagline: "Cut washi tape into fun shapes and patterns!"
 shortname: "washi-tape-tool"
 category: "useful-prints"
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/washi-tape-tool/3d-model-washi-tape-tool-thumb.webp"
 cover_image: "/images/models/washi-tape-tool/3d-model-washi-tape-tool-main.webp"
 gallery_images:

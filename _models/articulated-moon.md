@@ -13,6 +13,8 @@ shortname: "articulated-moon"
 category: "gifts-decor"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/articulated-moon/3d-model-articulated-moon-thumb.webp"
 cover_image: "/images/models/articulated-moon/3d-model-articulated-moon-main.webp"
 gallery_images: []

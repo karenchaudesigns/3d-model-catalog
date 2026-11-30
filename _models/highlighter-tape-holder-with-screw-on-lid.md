@@ -13,6 +13,8 @@ shortname: "highlighter-tape-holder-with-screw-on-lid"
 category: "useful-prints"
 fan_favorite: false
 hidden: false
+created_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-11-30T18:34:18.883Z"
 thumbnail_image: "/images/models/highlighter-tape-holder-with-screw-on-lid/3d-model-highlighter-tape-holder-with-screw-on-lid-thumb.webp"
 cover_image: "/images/models/highlighter-tape-holder-with-screw-on-lid/3d-model-highlighter-tape-holder-with-screw-on-lid-main.webp"
 gallery_images: []
