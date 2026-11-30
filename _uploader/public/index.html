@@ -8696,6 +8696,24 @@
         });
       }
 
+      if (dlMakerworld) {
+        dlMakerworld.addEventListener('paste', function (e) {
+          var clipboard = e.clipboardData || window.clipboardData;
+          if (!clipboard) return;
+          var pasted = clipboard.getData('text');
+          if (!pasted || !/#profileId/i.test(pasted)) return;
+
+          e.preventDefault();
+          var start = typeof dlMakerworld.selectionStart === 'number' ? dlMakerworld.selectionStart : 0;
+          var end = typeof dlMakerworld.selectionEnd === 'number' ? dlMakerworld.selectionEnd : dlMakerworld.value.length;
+          var combined = dlMakerworld.value.slice(0, start) + pasted + dlMakerworld.value.slice(end);
+          dlMakerworld.value = combined.replace(/#profileId[^\s]*/i, '').trim();
+
+          syncDownloadButtonHighlights();
+          updateMarkdownPreview();
+        });
+      }
+
       [extendedTitleInput, taglineInput].forEach(function (el) {
         if (!el) return;
         el.addEventListener('keydown', function (e) {
