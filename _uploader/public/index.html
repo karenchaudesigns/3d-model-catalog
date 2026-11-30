@@ -8663,6 +8663,39 @@
         }
       );
 
+      if (nameInput) {
+        nameInput.addEventListener('paste', function (e) {
+          var clipboard = e.clipboardData || window.clipboardData;
+          if (!clipboard) return;
+          var pasted = clipboard.getData('text');
+          if (!pasted || pasted.indexOf('|') === -1) return;
+
+          e.preventDefault();
+          var start = typeof nameInput.selectionStart === 'number' ? nameInput.selectionStart : nameInput.value.length;
+          var end = typeof nameInput.selectionEnd === 'number' ? nameInput.selectionEnd : nameInput.value.length;
+          var combined = nameInput.value.slice(0, start) + pasted + nameInput.value.slice(end);
+          var titles = getParsedPrintablesTitles({
+            title: combined,
+            extendedTitle: extendedTitleInput ? extendedTitleInput.value : ''
+          });
+
+          nameInput.value = titles.title;
+          autoExpandTextarea(nameInput);
+          updateTitleCharCounter();
+
+          if (!shortnameManuallyEdited && !editingSlug) {
+            shortnameInput.value = slugifyShortname(titles.title);
+          }
+
+          if (extendedTitleInput && titles.extendedTitle) {
+            extendedTitleInput.value = titles.extendedTitle;
+            autoExpandTextarea(extendedTitleInput);
+          }
+
+          updateMarkdownPreview();
+        });
+      }
+
       [extendedTitleInput, taglineInput].forEach(function (el) {
         if (!el) return;
         el.addEventListener('keydown', function (e) {
