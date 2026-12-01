@@ -3007,6 +3007,17 @@
       stroke: hsl(210, 90%, 52%);
     }
 
+    .graph-edge-endpoint {
+      fill: var(--accent-terracotta);
+      stroke: var(--bg-surface);
+      stroke-width: 1.5;
+      pointer-events: none;
+    }
+
+    .graph-edge-group.is-selected .graph-edge-endpoint {
+      fill: hsl(210, 90%, 52%);
+    }
+
     .graph-nodes-layer {
       position: absolute;
       inset: 0;
@@ -3015,14 +3026,12 @@
 
     .graph-node {
       position: absolute;
-      width: 164px;
+      width: 64px;
+      height: 64px;
       background: var(--bg-surface);
       border: 1.5px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 0.45rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
+      border-radius: 10px;
+      padding: 3px;
       box-shadow: var(--shadow-card);
       cursor: grab;
       user-select: none;
@@ -3053,33 +3062,12 @@
     }
 
     .graph-node-thumb {
-      width: 38px;
-      height: 38px;
-      border-radius: 6px;
+      width: 100%;
+      height: 100%;
+      border-radius: 7px;
       object-fit: cover;
-      flex-shrink: 0;
+      display: block;
       background: var(--bg-primary);
-    }
-
-    .graph-node-meta {
-      min-width: 0;
-      flex: 1;
-    }
-
-    .graph-node-title {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .graph-node-count {
-      font-family: var(--font-mono);
-      font-size: 0.66rem;
-      color: var(--text-muted);
-      margin-top: 0.1rem;
     }
 
     .model-thumbnail-grid.is-hidden {
@@ -11037,6 +11025,25 @@
           });
       }
 
+      function computeEdgeEndpoints(pA, pB) {
+        var ax = pA.x + 32;
+        var ay = pA.y + 32;
+        var bx = pB.x + 32;
+        var by = pB.y + 32;
+        var dx = bx - ax;
+        var dy = by - ay;
+        var dist = Math.hypot(dx, dy) || 1;
+        var r = Math.min(35, dist / 2);
+        var ux = dx / dist;
+        var uy = dy / dist;
+        return {
+          x1: ax + ux * r,
+          y1: ay + uy * r,
+          x2: bx - ux * r,
+          y2: by - uy * r
+        };
+      }
+
       function computeGraphAutoLayout(models, edges, stageWidth) {
         var connectedSet = {};
         edges.forEach(function (e) {
@@ -11047,16 +11054,16 @@
         var connectedModels = models.filter(function (m) { return connectedSet[m.slug]; });
         var isolatedModels = models.filter(function (m) { return !connectedSet[m.slug]; });
 
-        var nodeW = 164;
-        var nodeH = 56;
+        var nodeW = 64;
+        var nodeH = 64;
         var padX = 28;
         var padY = 28;
-        var cols = Math.max(3, Math.floor((stageWidth - padX * 2) / (nodeW + 24)));
+        var cols = Math.max(4, Math.floor((stageWidth - padX * 2) / (nodeW + 26)));
 
         var curY = padY;
         if (connectedModels.length > 0) {
           var cx = Math.max(stageWidth / 2, 340);
-          var ringRadius = Math.max(140, Math.min(260, connectedModels.length * 24));
+          var ringRadius = Math.max(120, Math.min(260, connectedModels.length * 18));
           var cy = padY + ringRadius + nodeH / 2;
           connectedModels.forEach(function (m, idx) {
             var angle = (2 * Math.PI * idx) / connectedModels.length - Math.PI / 2;
@@ -11072,8 +11079,8 @@
           var col = idx % cols;
           var row = Math.floor(idx / cols);
           graphNodePositions[m.slug] = {
-            x: padX + col * (nodeW + 24),
-            y: curY + row * (nodeH + 22)
+            x: padX + col * (nodeW + 26),
+            y: curY + row * (nodeH + 26)
           };
         });
       }
@@ -11178,8 +11185,8 @@
         var maxY = 620;
         visibleModels.forEach(function (m) {
           var pos = graphNodePositions[m.slug] || { x: 24, y: 24 };
-          if (pos.x + 190 > maxX) maxX = pos.x + 190;
-          if (pos.y + 84 > maxY) maxY = pos.y + 84;
+          if (pos.x + 90 > maxX) maxX = pos.x + 90;
+          if (pos.y + 90 > maxY) maxY = pos.y + 90;
         });
 
         relatedGraphStage.style.width = maxX + 'px';
@@ -11192,22 +11199,21 @@
           degCount[e.b] = (degCount[e.b] || 0) + 1;
         });
 
-        // Render SVG edges
+        // Render SVG edges with endpoint dots on node perimeter
         relatedGraphSvg.innerHTML = allEdges
           .map(function (e) {
             var pA = graphNodePositions[e.a] || { x: 0, y: 0 };
             var pB = graphNodePositions[e.b] || { x: 0, y: 0 };
-            var x1 = pA.x + 82;
-            var y1 = pA.y + 28;
-            var x2 = pB.x + 82;
-            var y2 = pB.y + 28;
+            var pts = computeEdgeEndpoints(pA, pB);
             var isSel = graphSelectedEdge &&
               ((graphSelectedEdge.a === e.a && graphSelectedEdge.b === e.b) ||
                (graphSelectedEdge.a === e.b && graphSelectedEdge.b === e.a));
             return (
               '<g class="graph-edge-group' + (isSel ? ' is-selected' : '') + '" data-edge-a="' + e.a + '" data-edge-b="' + e.b + '">' +
-              '<line class="graph-edge-hit" x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '"></line>' +
-              '<line class="graph-edge-line" x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '"></line>' +
+              '<line class="graph-edge-hit" x1="' + pts.x1 + '" y1="' + pts.y1 + '" x2="' + pts.x2 + '" y2="' + pts.y2 + '"></line>' +
+              '<line class="graph-edge-line" x1="' + pts.x1 + '" y1="' + pts.y1 + '" x2="' + pts.x2 + '" y2="' + pts.y2 + '"></line>' +
+              '<circle class="graph-edge-endpoint" data-end="a" cx="' + pts.x1 + '" cy="' + pts.y1 + '" r="4.5"></circle>' +
+              '<circle class="graph-edge-endpoint" data-end="b" cx="' + pts.x2 + '" cy="' + pts.y2 + '" r="4.5"></circle>' +
               '</g>'
             );
           })
@@ -11220,20 +11226,17 @@
             .map(function (m) {
               var pos = graphNodePositions[m.slug] || { x: 24, y: 24 };
               var cur = getModelCurrentMatrix(m);
-              var thumbUrl = m.thumbnail_image || m.cover_image || '';
+              var coverUrl = m.cover_image || m.thumbnail_image || '';
               var count = degCount[m.slug] || 0;
               var cls = 'graph-node' +
                 (count > 0 ? ' is-connected' : '') +
                 (graphConnectSourceSlug === m.slug ? ' is-connect-source' : '');
+              var tooltip = (cur.title || m.slug) + ' (' + count + (count === 1 ? ' link' : ' links') + ')';
               return (
-                '<div class="' + cls + '" data-node-slug="' + m.slug + '" style="left:' + pos.x + 'px;top:' + pos.y + 'px;" title="' + escapeHtmlText(cur.title || m.slug) + '">' +
-                (thumbUrl
-                  ? '<img class="graph-node-thumb" src="' + thumbUrl + '" alt="" loading="lazy">'
+                '<div class="' + cls + '" data-node-slug="' + m.slug + '" style="left:' + pos.x + 'px;top:' + pos.y + 'px;" title="' + escapeHtmlText(tooltip) + '">' +
+                (coverUrl
+                  ? '<img class="graph-node-thumb" src="' + coverUrl + '" alt="' + escapeHtmlText(cur.title || m.slug) + '" loading="lazy">'
                   : '<div class="graph-node-thumb"></div>') +
-                '<div class="graph-node-meta">' +
-                '<div class="graph-node-title">' + escapeHtmlText(cur.title || m.slug) + '</div>' +
-                '<div class="graph-node-count">' + count + (count === 1 ? ' link' : ' links') + '</div>' +
-                '</div>' +
                 '</div>'
               );
             })
@@ -11246,24 +11249,30 @@
 
       function updateSvgLinesForSlug(slug) {
         if (!relatedGraphSvg) return;
-        var pos = graphNodePositions[slug];
-        if (!pos) return;
-        var cx = pos.x + 82;
-        var cy = pos.y + 28;
         relatedGraphSvg.querySelectorAll('.graph-edge-group').forEach(function (g) {
           var a = g.getAttribute('data-edge-a');
           var b = g.getAttribute('data-edge-b');
           if (a !== slug && b !== slug) return;
-          var lines = g.querySelectorAll('line');
-          lines.forEach(function (ln) {
-            if (a === slug) {
-              ln.setAttribute('x1', cx);
-              ln.setAttribute('y1', cy);
-            } else {
-              ln.setAttribute('x2', cx);
-              ln.setAttribute('y2', cy);
-            }
+          var pA = graphNodePositions[a];
+          var pB = graphNodePositions[b];
+          if (!pA || !pB) return;
+          var pts = computeEdgeEndpoints(pA, pB);
+          g.querySelectorAll('line').forEach(function (ln) {
+            ln.setAttribute('x1', pts.x1);
+            ln.setAttribute('y1', pts.y1);
+            ln.setAttribute('x2', pts.x2);
+            ln.setAttribute('y2', pts.y2);
           });
+          var dotA = g.querySelector('.graph-edge-endpoint[data-end="a"]');
+          var dotB = g.querySelector('.graph-edge-endpoint[data-end="b"]');
+          if (dotA) {
+            dotA.setAttribute('cx', pts.x1);
+            dotA.setAttribute('cy', pts.y1);
+          }
+          if (dotB) {
+            dotB.setAttribute('cx', pts.x2);
+            dotB.setAttribute('cy', pts.y2);
+          }
         });
       }
 
