@@ -67,6 +67,55 @@ function yamlUnquote(val) {
 }
 
 /**
+ * Normalize a platform download field (either a single URL string or an array of { label, url } objects)
+ */
+function normalizePlatformDownload(val) {
+  if (Array.isArray(val)) {
+    const items = val
+      .map((item) => {
+        if (typeof item === 'string') {
+          return { label: '', url: item.trim() };
+        }
+        if (item && typeof item === 'object') {
+          return {
+            label: String(item.label || '').trim(),
+            url: String(item.url || '').trim()
+          };
+        }
+        return null;
+      })
+      .filter((item) => item && item.url);
+    if (items.length === 0) return '';
+    if (items.length === 1 && !items[0].label) return items[0].url;
+    return items;
+  }
+  return String(val || '').trim();
+}
+
+/**
+ * Append the downloads YAML block supporting both plain URL strings and arrays of { label, url }
+ */
+function appendDownloadsYaml(yamlLines, downloads = {}) {
+  yamlLines.push('downloads:');
+  ['makerworld', 'printables', 'thangs', 'cults3d'].forEach((key) => {
+    const norm = normalizePlatformDownload(downloads[key]);
+    if (Array.isArray(norm)) {
+      yamlLines.push(`  ${key}:`);
+      norm.forEach((item) => {
+        if (item.label) {
+          yamlLines.push(`    - label: ${yamlQuote(item.label)}`);
+          yamlLines.push(`      url: ${yamlQuote(item.url)}`);
+        } else {
+          yamlLines.push(`    - url: ${yamlQuote(item.url)}`);
+        }
+      });
+    } else {
+      yamlLines.push(`  ${key}: ${yamlQuote(norm)}`);
+    }
+  });
+}
+
+/**
  * Helper: Split a title containing "|" at the first pipe into { title, extendedTitle }
  */
 function splitTitleOnFirstPipe(rawTitle) {
@@ -140,6 +189,7 @@ function parseModelMarkdown(filename) {
   // Line-by-line YAML parser for our model front matter schema
   const lines = fmText.split(/\r?\n/);
   let currentKey = null;
+  let currentDownloadSubKey = null;
   let hasExplicitExtendedTitle = false;
 
   for (const line of lines) {
@@ -175,13 +225,52 @@ function parseModelMarkdown(filename) {
       continue;
     }
 
-    // Nested dictionary item under downloads
-    const nestedMatch = line.match(/^\s+([a-zA-Z0-9_]+):\s*(.*)$/);
-    if (nestedMatch && currentKey === 'downloads') {
-      const subKey = nestedMatch[1];
-      const subVal = yamlUnquote(nestedMatch[2]);
-      result.downloads[subKey] = subVal;
-      continue;
+    // Nested items under downloads (supports both "  platform: url" and "  platform:\n    - label: ...\n      url: ...")
+    if (currentKey === 'downloads') {
+      const dlItemObjMatch = line.match(/^\s{4,}-\s+([a-zA-Z0-9_]+):\s*(.*)$/);
+      if (dlItemObjMatch && currentDownloadSubKey) {
+        if (!Array.isArray(result.downloads[currentDownloadSubKey])) {
+          result.downloads[currentDownloadSubKey] = [];
+        }
+        const entry = { label: '', url: '' };
+        entry[dlItemObjMatch[1]] = yamlUnquote(dlItemObjMatch[2]);
+        result.downloads[currentDownloadSubKey].push(entry);
+        continue;
+      }
+      const dlItemPropMatch = line.match(/^\s{6,}([a-zA-Z0-9_]+):\s*(.*)$/);
+      if (
+        dlItemPropMatch &&
+        currentDownloadSubKey &&
+        Array.isArray(result.downloads[currentDownloadSubKey]) &&
+        result.downloads[currentDownloadSubKey].length > 0
+      ) {
+        const list = result.downloads[currentDownloadSubKey];
+        list[list.length - 1][dlItemPropMatch[1]] = yamlUnquote(dlItemPropMatch[2]);
+        continue;
+      }
+      const dlItemStrMatch = line.match(/^\s{4,}-\s+(.*)$/);
+      if (dlItemStrMatch && currentDownloadSubKey) {
+        if (!Array.isArray(result.downloads[currentDownloadSubKey])) {
+          result.downloads[currentDownloadSubKey] = [];
+        }
+        result.downloads[currentDownloadSubKey].push({ label: '', url: yamlUnquote(dlItemStrMatch[1]) });
+        continue;
+      }
+      const nestedMatch = line.match(/^\s{2}([a-zA-Z0-9_]+):\s*(.*)$/);
+      if (nestedMatch) {
+        const subKey = nestedMatch[1];
+        const rawSubVal = nestedMatch[2].trim();
+        currentDownloadSubKey = subKey;
+        if (rawSubVal === '[]') {
+          result.downloads[subKey] = [];
+        } else if (rawSubVal === '') {
+          // Could be followed by nested list items or stay empty string
+          result.downloads[subKey] = '';
+        } else {
+          result.downloads[subKey] = yamlUnquote(rawSubVal);
+        }
+        continue;
+      }
     }
 
     // Top-level key: value
@@ -190,6 +279,7 @@ function parseModelMarkdown(filename) {
       const key = kvMatch[1];
       const rawVal = kvMatch[2].trim();
       currentKey = key;
+      currentDownloadSubKey = null;
 
       if (key === 'extended_title') {
         hasExplicitExtendedTitle = true;
@@ -554,7 +644,10 @@ function saveAndDeployModel(req, res) {
     // Resolve model_id: from explicit param, or downloads.printables, or existing file if editing
     let resolvedModelId = String(model_id || modelId || '').trim();
     if (!resolvedModelId && downloads.printables) {
-      const pm = String(downloads.printables).match(/printables\.com\/(?:[a-z]{2}\/)?model\/(\d+)/i);
+      const firstPrintUrl = Array.isArray(downloads.printables)
+        ? (downloads.printables[0] && (downloads.printables[0].url || downloads.printables[0])) || ''
+        : downloads.printables;
+      const pm = String(firstPrintUrl).match(/printables\.com\/(?:[a-z]{2}\/)?model\/(\d+)/i);
       if (pm) resolvedModelId = pm[1];
     }
     if (!resolvedModelId && isEdit && originalSlug) {
@@ -660,11 +753,7 @@ function saveAndDeployModel(req, res) {
       yamlLines.push('tags: []');
     }
 
-    yamlLines.push('downloads:');
-    yamlLines.push(`  makerworld: ${yamlQuote(downloads.makerworld || '')}`);
-    yamlLines.push(`  printables: ${yamlQuote(downloads.printables || '')}`);
-    yamlLines.push(`  thangs: ${yamlQuote(downloads.thangs || '')}`);
-    yamlLines.push(`  cults3d: ${yamlQuote(downloads.cults3d || '')}`);
+    appendDownloadsYaml(yamlLines, downloads);
 
     if (parsedShorts.length > 0) {
       yamlLines.push('youtube_shorts:');
@@ -1005,35 +1094,31 @@ function updateModelDownloadsOnDisk(rawSlug, downloadsInput = {}) {
   const nextDownloads = {
     makerworld:
       downloadsInput.makerworld !== undefined
-        ? String(downloadsInput.makerworld || '').trim()
+        ? normalizePlatformDownload(downloadsInput.makerworld)
         : existing.downloads.makerworld || '',
     printables:
       downloadsInput.printables !== undefined
-        ? String(downloadsInput.printables || '').trim()
+        ? normalizePlatformDownload(downloadsInput.printables)
         : existing.downloads.printables || '',
     thangs:
       downloadsInput.thangs !== undefined
-        ? String(downloadsInput.thangs || '').trim()
+        ? normalizePlatformDownload(downloadsInput.thangs)
         : existing.downloads.thangs || '',
     cults3d:
       downloadsInput.cults3d !== undefined
-        ? String(downloadsInput.cults3d || '').trim()
+        ? normalizePlatformDownload(downloadsInput.cults3d)
         : existing.downloads.cults3d || ''
   };
 
-  const downloadsYamlBlock = [
-    'downloads:',
-    `  makerworld: ${yamlQuote(nextDownloads.makerworld)}`,
-    `  printables: ${yamlQuote(nextDownloads.printables)}`,
-    `  thangs: ${yamlQuote(nextDownloads.thangs)}`,
-    `  cults3d: ${yamlQuote(nextDownloads.cults3d)}`
-  ].join('\n');
+  const dlYamlLines = [];
+  appendDownloadsYaml(dlYamlLines, nextDownloads);
+  const downloadsYamlBlock = dlYamlLines.join('\n');
 
   const raw = fs.readFileSync(fullPath, 'utf8');
   const fmMatch = raw.match(/^(---\r?\n)([\s\S]*?)(\r?\n---\r?\n?[\s\S]*)$/);
   if (fmMatch) {
     let fmBody = fmMatch[2];
-    const dlBlockRegex = /^downloads:\r?\n(?:[ \t]+[a-zA-Z0-9_]+:.*(?:\r?\n|$))*/m;
+    const dlBlockRegex = /^downloads:\r?\n(?:[ \t]+.*(?:\r?\n|$))*/m;
     if (dlBlockRegex.test(fmBody)) {
       fmBody = fmBody.replace(dlBlockRegex, `${downloadsYamlBlock}\n`);
     } else {
@@ -1199,10 +1284,12 @@ function updateModelFieldsOnDisk(slug, fields = {}) {
 
   // Downloads
   const downloads = fields.downloads !== undefined ? fields.downloads : existing.downloads;
-  const dlMakerworld = downloads && downloads.makerworld !== undefined ? String(downloads.makerworld || '').trim() : (existing.downloads.makerworld || '');
-  const dlPrintables = downloads && downloads.printables !== undefined ? String(downloads.printables || '').trim() : (existing.downloads.printables || '');
-  const dlThangs = downloads && downloads.thangs !== undefined ? String(downloads.thangs || '').trim() : (existing.downloads.thangs || '');
-  const dlCults3d = downloads && downloads.cults3d !== undefined ? String(downloads.cults3d || '').trim() : (existing.downloads.cults3d || '');
+  const normalizedDownloads = {
+    makerworld: downloads && downloads.makerworld !== undefined ? normalizePlatformDownload(downloads.makerworld) : (existing.downloads.makerworld || ''),
+    printables: downloads && downloads.printables !== undefined ? normalizePlatformDownload(downloads.printables) : (existing.downloads.printables || ''),
+    thangs: downloads && downloads.thangs !== undefined ? normalizePlatformDownload(downloads.thangs) : (existing.downloads.thangs || ''),
+    cults3d: downloads && downloads.cults3d !== undefined ? normalizePlatformDownload(downloads.cults3d) : (existing.downloads.cults3d || '')
+  };
 
   // Products
   let finalProducts = existing.products;
@@ -1291,11 +1378,7 @@ function updateModelFieldsOnDisk(slug, fields = {}) {
     yamlLines.push('tags: []');
   }
 
-  yamlLines.push('downloads:');
-  yamlLines.push(`  makerworld: ${yamlQuote(dlMakerworld)}`);
-  yamlLines.push(`  printables: ${yamlQuote(dlPrintables)}`);
-  yamlLines.push(`  thangs: ${yamlQuote(dlThangs)}`);
-  yamlLines.push(`  cults3d: ${yamlQuote(dlCults3d)}`);
+  appendDownloadsYaml(yamlLines, normalizedDownloads);
 
   if (Array.isArray(existing.youtube_shorts) && existing.youtube_shorts.length > 0) {
     yamlLines.push('youtube_shorts:');

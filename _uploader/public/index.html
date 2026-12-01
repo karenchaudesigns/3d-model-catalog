@@ -1967,6 +1967,93 @@
       border-color: #fff;
     }
 
+    .dl-primary-row,
+    .dl-extra-row {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .dl-primary-row .dl-label-input {
+      display: none;
+      width: 34%;
+      min-width: 84px;
+      flex-shrink: 0;
+    }
+
+    .btn-download-editor.has-variations .dl-primary-row .dl-label-input {
+      display: block;
+    }
+
+    .dl-extra-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.32rem;
+    }
+
+    .dl-extra-list:empty {
+      display: none;
+    }
+
+    .dl-extra-row .dl-label-input {
+      width: 34%;
+      min-width: 84px;
+      flex-shrink: 0;
+    }
+
+    .dl-extra-row .dl-url-input {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .btn-remove-dl-row {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      background: rgba(0, 0, 0, 0.22);
+      color: #fff;
+      font-size: 0.8rem;
+      line-height: 1;
+      width: 1.45rem;
+      height: 1.45rem;
+      border-radius: 5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .btn-remove-dl-row:hover {
+      background: rgba(0, 0, 0, 0.42);
+      border-color: #fff;
+    }
+
+    .dl-card-footer {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 0.05rem;
+    }
+
+    .btn-add-dl-variation {
+      appearance: none;
+      border: 1px dashed rgba(255, 255, 255, 0.42);
+      background: rgba(0, 0, 0, 0.14);
+      color: rgba(255, 255, 255, 0.92);
+      font-family: var(--font-sans);
+      font-size: 0.69rem;
+      font-weight: 600;
+      padding: 0.16rem 0.48rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+
+    .btn-add-dl-variation:hover {
+      background: rgba(0, 0, 0, 0.28);
+      border-color: #fff;
+      color: #fff;
+    }
+
     .btn-makerworld { background-color: var(--color-makerworld); }
     .btn-printables { background-color: var(--color-printables); }
     .btn-thangs { background-color: var(--color-thangs); }
@@ -5296,7 +5383,14 @@
                   </span>
                   <span aria-hidden="true">&rarr;</span>
                 </div>
-                <input type="url" id="dl-makerworld" placeholder="https://makerworld.com/en/models/...">
+                <div class="dl-primary-row">
+                  <input type="text" class="dl-label-input" id="dl-label-makerworld" placeholder="Label (e.g. Classic)">
+                  <input type="url" id="dl-makerworld" placeholder="https://makerworld.com/en/models/...">
+                </div>
+                <div class="dl-extra-list" id="dl-extra-makerworld"></div>
+                <div class="dl-card-footer">
+                  <button type="button" class="btn-add-dl-variation" data-platform="makerworld">+ Add variation link</button>
+                </div>
               </div>
 
               <div class="btn-download-editor btn-printables" id="card-dl-printables">
@@ -5334,7 +5428,14 @@
                     </button>
                   </div>
                 </div>
-                <input type="url" id="dl-printables" placeholder="Paste Printables URL to auto-fill title, description &amp; tags...">
+                <div class="dl-primary-row">
+                  <input type="text" class="dl-label-input" id="dl-label-printables" placeholder="Label (e.g. Classic)">
+                  <input type="url" id="dl-printables" placeholder="Paste Printables URL to auto-fill title, description &amp; tags...">
+                </div>
+                <div class="dl-extra-list" id="dl-extra-printables"></div>
+                <div class="dl-card-footer">
+                  <button type="button" class="btn-add-dl-variation" data-platform="printables">+ Add variation link</button>
+                </div>
                 <div id="printables-import-status" style="display:none;font-size:0.71rem;line-height:1.35;color:#fff;background:rgba(0,0,0,0.24);padding:0.28rem 0.48rem;border-radius:4px;"></div>
               </div>
 
@@ -5348,7 +5449,14 @@
                   </span>
                   <span aria-hidden="true">&rarr;</span>
                 </div>
-                <input type="url" id="dl-thangs" placeholder="https://thangs.com/designer/...">
+                <div class="dl-primary-row">
+                  <input type="text" class="dl-label-input" id="dl-label-thangs" placeholder="Label (e.g. Classic)">
+                  <input type="url" id="dl-thangs" placeholder="https://thangs.com/designer/...">
+                </div>
+                <div class="dl-extra-list" id="dl-extra-thangs"></div>
+                <div class="dl-card-footer">
+                  <button type="button" class="btn-add-dl-variation" data-platform="thangs">+ Add variation link</button>
+                </div>
               </div>
 
               <div class="btn-download-editor btn-cults3d" id="card-dl-cults3d">
@@ -5361,7 +5469,14 @@
                   </span>
                   <span aria-hidden="true">&rarr;</span>
                 </div>
-                <input type="url" id="dl-cults3d" placeholder="https://cults3d.com/en/3d-model/...">
+                <div class="dl-primary-row">
+                  <input type="text" class="dl-label-input" id="dl-label-cults3d" placeholder="Label (e.g. Classic)">
+                  <input type="url" id="dl-cults3d" placeholder="https://cults3d.com/en/3d-model/...">
+                </div>
+                <div class="dl-extra-list" id="dl-extra-cults3d"></div>
+                <div class="dl-card-footer">
+                  <button type="button" class="btn-add-dl-variation" data-platform="cults3d">+ Add variation link</button>
+                </div>
               </div>
             </div>
           </section>
@@ -5937,6 +6052,209 @@
       var dlPrintables = document.getElementById('dl-printables');
       var dlThangs = document.getElementById('dl-thangs');
       var dlCults3d = document.getElementById('dl-cults3d');
+      var DL_PLATFORMS = ['makerworld', 'printables', 'thangs', 'cults3d'];
+      var dlPrimaryInputs = {
+        makerworld: dlMakerworld,
+        printables: dlPrintables,
+        thangs: dlThangs,
+        cults3d: dlCults3d
+      };
+      var dlPrimaryLabels = {
+        makerworld: document.getElementById('dl-label-makerworld'),
+        printables: document.getElementById('dl-label-printables'),
+        thangs: document.getElementById('dl-label-thangs'),
+        cults3d: document.getElementById('dl-label-cults3d')
+      };
+      var dlExtraContainers = {
+        makerworld: document.getElementById('dl-extra-makerworld'),
+        printables: document.getElementById('dl-extra-printables'),
+        thangs: document.getElementById('dl-extra-thangs'),
+        cults3d: document.getElementById('dl-extra-cults3d')
+      };
+      var dlPlaceholders = {
+        makerworld: 'https://makerworld.com/en/models/...',
+        printables: 'https://www.printables.com/model/...',
+        thangs: 'https://thangs.com/designer/...',
+        cults3d: 'https://cults3d.com/en/3d-model/...'
+      };
+
+      function stripMakerworldProfileId(url) {
+        return String(url || '').replace(/#profileId[^\s]*/i, '').trim();
+      }
+
+      function extractPrimaryDownloadUrl(val) {
+        if (Array.isArray(val)) {
+          for (var i = 0; i < val.length; i++) {
+            var item = val[i];
+            var url = typeof item === 'string' ? item.trim() : String((item && item.url) || '').trim();
+            if (url) return url;
+          }
+          return '';
+        }
+        if (val && typeof val === 'object') {
+          return String(val.url || '').trim();
+        }
+        return String(val || '').trim();
+      }
+
+      function syncDownloadCardVariationState(platform) {
+        var card = document.getElementById('card-dl-' + platform);
+        var extraBox = dlExtraContainers[platform];
+        var primaryLabel = dlPrimaryLabels[platform];
+        if (!card) return;
+        var hasExtra = Boolean(extraBox && extraBox.children.length > 0);
+        var hasLabel = Boolean(primaryLabel && primaryLabel.value.trim());
+        card.classList.toggle('has-variations', hasExtra || hasLabel);
+      }
+
+      function addPlatformVariationRow(platform, labelVal, urlVal) {
+        var extraBox = dlExtraContainers[platform];
+        if (!extraBox) return null;
+        var row = document.createElement('div');
+        row.className = 'dl-extra-row';
+
+        var labelInput = document.createElement('input');
+        labelInput.type = 'text';
+        labelInput.className = 'dl-label-input';
+        labelInput.placeholder = 'Label (e.g. Smiling)';
+        labelInput.value = labelVal ? String(labelVal) : '';
+
+        var urlInput = document.createElement('input');
+        urlInput.type = 'url';
+        urlInput.className = 'dl-url-input';
+        urlInput.placeholder = dlPlaceholders[platform] || 'https://...';
+        urlInput.value = urlVal ? String(urlVal) : '';
+
+        var removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.className = 'btn-remove-dl-row';
+        removeBtn.title = 'Remove this variation link';
+        removeBtn.innerHTML = '&times;';
+        removeBtn.addEventListener('click', function () {
+          row.remove();
+          syncDownloadCardVariationState(platform);
+          syncDownloadButtonHighlights();
+          updateMarkdownPreview();
+        });
+
+        row.appendChild(labelInput);
+        row.appendChild(urlInput);
+        row.appendChild(removeBtn);
+        extraBox.appendChild(row);
+        syncDownloadCardVariationState(platform);
+        return row;
+      }
+
+      function getPlatformDownloadEntries(platform) {
+        var entries = [];
+        var primaryInput = dlPrimaryInputs[platform];
+        var primaryLabel = dlPrimaryLabels[platform];
+        var pUrl = primaryInput ? primaryInput.value.trim() : '';
+        var pLabel = primaryLabel ? primaryLabel.value.trim() : '';
+        if (pUrl) {
+          entries.push({ label: pLabel, url: pUrl });
+        }
+        var extraBox = dlExtraContainers[platform];
+        if (extraBox) {
+          Array.prototype.forEach.call(extraBox.querySelectorAll('.dl-extra-row'), function (row) {
+            var uEl = row.querySelector('.dl-url-input');
+            var lEl = row.querySelector('.dl-label-input');
+            var u = uEl ? uEl.value.trim() : '';
+            var l = lEl ? lEl.value.trim() : '';
+            if (u) {
+              entries.push({ label: l, url: u });
+            }
+          });
+        }
+        return entries;
+      }
+
+      function getPlatformDownloadPayload(platform) {
+        var entries = getPlatformDownloadEntries(platform);
+        if (entries.length === 0) return '';
+        if (entries.length === 1 && !entries[0].label) return entries[0].url;
+        return entries;
+      }
+
+      function getAllEditorDownloadsPayload() {
+        return {
+          makerworld: getPlatformDownloadPayload('makerworld'),
+          printables: getPlatformDownloadPayload('printables'),
+          thangs: getPlatformDownloadPayload('thangs'),
+          cults3d: getPlatformDownloadPayload('cults3d')
+        };
+      }
+
+      function setPlatformDownloadUI(platform, rawVal) {
+        var primaryInput = dlPrimaryInputs[platform];
+        var primaryLabel = dlPrimaryLabels[platform];
+        var extraBox = dlExtraContainers[platform];
+        if (primaryInput) primaryInput.value = '';
+        if (primaryLabel) primaryLabel.value = '';
+        if (extraBox) extraBox.innerHTML = '';
+
+        if (Array.isArray(rawVal)) {
+          var normalized = rawVal
+            .map(function (item) {
+              if (typeof item === 'string') return { label: '', url: item.trim() };
+              if (item && typeof item === 'object') {
+                return { label: String(item.label || '').trim(), url: String(item.url || '').trim() };
+              }
+              return null;
+            })
+            .filter(function (item) { return item && item.url; });
+          if (normalized.length > 0) {
+            if (primaryLabel) primaryLabel.value = normalized[0].label || '';
+            if (primaryInput) primaryInput.value = normalized[0].url || '';
+            for (var i = 1; i < normalized.length; i++) {
+              addPlatformVariationRow(platform, normalized[i].label, normalized[i].url);
+            }
+          }
+        } else if (rawVal && typeof rawVal === 'object') {
+          if (primaryLabel) primaryLabel.value = String(rawVal.label || '').trim();
+          if (primaryInput) primaryInput.value = String(rawVal.url || '').trim();
+        } else {
+          if (primaryInput) primaryInput.value = String(rawVal || '').trim();
+        }
+        syncDownloadCardVariationState(platform);
+      }
+
+      function mergeTablePlatformDownloadUpdate(savedRaw, nextPrimaryUrl) {
+        var trimmed = String(nextPrimaryUrl || '').trim();
+        if (Array.isArray(savedRaw)) {
+          var savedPrimary = extractPrimaryDownloadUrl(savedRaw);
+          if (trimmed === savedPrimary) {
+            return JSON.parse(JSON.stringify(savedRaw));
+          }
+          if (!trimmed) {
+            return '';
+          }
+          var copy = savedRaw.map(function (item) {
+            if (typeof item === 'string') return { label: '', url: item.trim() };
+            return {
+              label: String((item && item.label) || '').trim(),
+              url: String((item && item.url) || '').trim()
+            };
+          });
+          if (copy.length > 0) {
+            copy[0].url = trimmed;
+            if (copy.length === 1 && !copy[0].label) return copy[0].url;
+            return copy;
+          }
+        }
+        return trimmed;
+      }
+
+      function buildTableDownloadsSavePayload(modelObj) {
+        var cur = getModelCurrentDownloads(modelObj);
+        var rawDl = (modelObj && modelObj.downloads) || {};
+        return {
+          makerworld: mergeTablePlatformDownloadUpdate(rawDl.makerworld, cur.makerworld),
+          printables: mergeTablePlatformDownloadUpdate(rawDl.printables, cur.printables),
+          thangs: mergeTablePlatformDownloadUpdate(rawDl.thangs, cur.thangs),
+          cults3d: mergeTablePlatformDownloadUpdate(rawDl.cults3d, cur.cults3d)
+        };
+      }
       var autoDeployCheckbox = document.getElementById('auto-deploy-checkbox');
 
       var breadcrumbCategoryLabel = document.getElementById('breadcrumb-category-label');
@@ -6414,17 +6732,15 @@
       }
 
       function syncDownloadButtonHighlights() {
-        [
-          { input: dlMakerworld, card: document.getElementById('card-dl-makerworld') },
-          { input: dlPrintables, card: document.getElementById('card-dl-printables') },
-          { input: dlThangs, card: document.getElementById('card-dl-thangs') },
-          { input: dlCults3d, card: document.getElementById('card-dl-cults3d') }
-        ].forEach(function (pair) {
-          if (pair.input.value.trim()) {
-            pair.card.classList.add('has-url');
+        DL_PLATFORMS.forEach(function (platform) {
+          var card = document.getElementById('card-dl-' + platform);
+          if (!card) return;
+          if (getPlatformDownloadEntries(platform).length > 0) {
+            card.classList.add('has-url');
           } else {
-            pair.card.classList.remove('has-url');
+            card.classList.remove('has-url');
           }
+          syncDownloadCardVariationState(platform);
         });
       }
 
@@ -9058,23 +9374,44 @@
         });
       }
 
-      if (dlMakerworld) {
-        dlMakerworld.addEventListener('paste', function (e) {
+      DL_PLATFORMS.forEach(function (platform) {
+        var card = document.getElementById('card-dl-' + platform);
+        if (!card) return;
+        card.addEventListener('click', function (e) {
+          var addBtn = e.target.closest('.btn-add-dl-variation');
+          if (!addBtn) return;
+          var newRow = addPlatformVariationRow(platform, '', '');
+          syncDownloadButtonHighlights();
+          updateMarkdownPreview();
+          if (newRow) {
+            var labelEl = newRow.querySelector('.dl-label-input');
+            if (labelEl) labelEl.focus();
+          }
+        });
+        card.addEventListener('input', function (e) {
+          if (!e.target.closest('.dl-extra-row') && !e.target.classList.contains('dl-label-input')) return;
+          syncDownloadButtonHighlights();
+          updateMarkdownPreview();
+        });
+        card.addEventListener('paste', function (e) {
+          if (platform !== 'makerworld') return;
+          var targetInput = e.target.closest('input[type="url"]');
+          if (!targetInput) return;
           var clipboard = e.clipboardData || window.clipboardData;
           if (!clipboard) return;
           var pasted = clipboard.getData('text');
           if (!pasted || !/#profileId/i.test(pasted)) return;
 
           e.preventDefault();
-          var start = typeof dlMakerworld.selectionStart === 'number' ? dlMakerworld.selectionStart : 0;
-          var end = typeof dlMakerworld.selectionEnd === 'number' ? dlMakerworld.selectionEnd : dlMakerworld.value.length;
-          var combined = dlMakerworld.value.slice(0, start) + pasted + dlMakerworld.value.slice(end);
-          dlMakerworld.value = combined.replace(/#profileId[^\s]*/i, '').trim();
+          var start = typeof targetInput.selectionStart === 'number' ? targetInput.selectionStart : 0;
+          var end = typeof targetInput.selectionEnd === 'number' ? targetInput.selectionEnd : targetInput.value.length;
+          var combined = targetInput.value.slice(0, start) + pasted + targetInput.value.slice(end);
+          targetInput.value = stripMakerworldProfileId(combined);
 
           syncDownloadButtonHighlights();
           updateMarkdownPreview();
         });
-      }
+      });
 
       [extendedTitleInput, taglineInput].forEach(function (el) {
         if (!el) return;
@@ -9175,10 +9512,22 @@
         }
 
         lines.push('downloads:');
-        lines.push('  makerworld: ' + yamlEscape(dlMakerworld.value));
-        lines.push('  printables: ' + yamlEscape(dlPrintables.value));
-        lines.push('  thangs: ' + yamlEscape(dlThangs.value));
-        lines.push('  cults3d: ' + yamlEscape(dlCults3d.value));
+        DL_PLATFORMS.forEach(function (platform) {
+          var val = getPlatformDownloadPayload(platform);
+          if (Array.isArray(val)) {
+            lines.push('  ' + platform + ':');
+            val.forEach(function (item) {
+              if (item.label) {
+                lines.push('    - label: ' + yamlEscape(item.label));
+                lines.push('      url: ' + yamlEscape(item.url));
+              } else {
+                lines.push('    - url: ' + yamlEscape(item.url));
+              }
+            });
+          } else {
+            lines.push('  ' + platform + ': ' + yamlEscape(val));
+          }
+        });
 
         if (youtubeShorts.length > 0) {
           lines.push('youtube_shorts:');
@@ -9257,10 +9606,9 @@
         settingsInput.value = '';
         tagsInput.value = '';
         youtubeAddInput.value = '';
-        dlMakerworld.value = '';
-        dlPrintables.value = '';
-        dlThangs.value = '';
-        dlCults3d.value = '';
+        DL_PLATFORMS.forEach(function (platform) {
+          setPlatformDownloadUI(platform, '');
+        });
         cachedPrintablesUrl = '';
         cachedPrintablesData = null;
         updateInlinePrintablesButtonsVisibility();
@@ -9354,10 +9702,9 @@
               youtubeVideos = [m.youtube_id];
             }
 
-            dlMakerworld.value = (m.downloads && m.downloads.makerworld) || '';
-            dlPrintables.value = (m.downloads && m.downloads.printables) || '';
-            dlThangs.value = (m.downloads && m.downloads.thangs) || '';
-            dlCults3d.value = (m.downloads && m.downloads.cults3d) || '';
+            DL_PLATFORMS.forEach(function (platform) {
+              setPlatformDownloadUI(platform, m.downloads && m.downloads[platform]);
+            });
 
             modelProducts = Array.isArray(m.products) ? JSON.parse(JSON.stringify(m.products)) : [];
             renderProductsEditor();
@@ -9467,10 +9814,9 @@
             }
 
             // Keep platform links except Printables URL if user wants unique ID/routing, but preserve existing for convenience
-            dlMakerworld.value = (m.downloads && m.downloads.makerworld) || '';
-            dlPrintables.value = (m.downloads && m.downloads.printables) || '';
-            dlThangs.value = (m.downloads && m.downloads.thangs) || '';
-            dlCults3d.value = (m.downloads && m.downloads.cults3d) || '';
+            DL_PLATFORMS.forEach(function (platform) {
+              setPlatformDownloadUI(platform, m.downloads && m.downloads[platform]);
+            });
 
             modelProducts = Array.isArray(m.products) ? JSON.parse(JSON.stringify(m.products)) : [];
             renderProductsEditor();
@@ -9614,10 +9960,7 @@
           description: descInput ? descInput.value : '',
           printSettings: settingsInput ? settingsInput.value : '',
           tags: tagsInput ? tagsInput.value.trim() : '',
-          makerworld: dlMakerworld ? dlMakerworld.value.trim() : '',
-          printables: dlPrintables ? dlPrintables.value.trim() : '',
-          thangs: dlThangs ? dlThangs.value.trim() : '',
-          cults3d: dlCults3d ? dlCults3d.value.trim() : '',
+          downloadsSnapshot: JSON.stringify(getAllEditorDownloadsPayload()),
           products: JSON.stringify(modelProducts || []),
           youtubeShorts: JSON.stringify(youtubeShorts || []),
           youtubeVideos: JSON.stringify(youtubeVideos || []),
@@ -9715,10 +10058,10 @@
       function getModelSavedDownloads(m) {
         var dl = (m && m.downloads) || {};
         return {
-          makerworld: String(dl.makerworld || '').trim(),
-          printables: String(dl.printables || '').trim(),
-          thangs: String(dl.thangs || '').trim(),
-          cults3d: String(dl.cults3d || '').trim()
+          makerworld: extractPrimaryDownloadUrl(dl.makerworld),
+          printables: extractPrimaryDownloadUrl(dl.printables),
+          thangs: extractPrimaryDownloadUrl(dl.thangs),
+          cults3d: extractPrimaryDownloadUrl(dl.cults3d)
         };
       }
 
@@ -10743,10 +11086,9 @@
         if (!updatedModel || editingSlug !== updatedModel.slug) return;
         editingModelData = updatedModel;
         var dl = updatedModel.downloads || {};
-        dlMakerworld.value = dl.makerworld || '';
-        dlPrintables.value = dl.printables || '';
-        dlThangs.value = dl.thangs || '';
-        dlCults3d.value = dl.cults3d || '';
+        DL_PLATFORMS.forEach(function (platform) {
+          setPlatformDownloadUI(platform, dl[platform]);
+        });
         syncDownloadButtonHighlights();
         updateMarkdownPreview();
       }
@@ -10755,7 +11097,7 @@
         var modelObj = catalogModelsCache.find(function (m) { return m.slug === slug; });
         if (!modelObj) return;
 
-        var downloadsPayload = getModelCurrentDownloads(modelObj);
+        var downloadsPayload = buildTableDownloadsSavePayload(modelObj);
         if (btnEl) {
           btnEl.disabled = true;
           btnEl.textContent = 'Saving...';
@@ -10818,7 +11160,7 @@
           var m = catalogModelsCache.find(function (item) { return item.slug === slug; });
           return {
             slug: slug,
-            downloads: getModelCurrentDownloads(m)
+            downloads: buildTableDownloadsSavePayload(m)
           };
         });
 
@@ -12854,12 +13196,7 @@
             youtubeShorts: youtubeShorts,
             youtubeVideos: youtubeVideos,
             youtubeId: youtubeShorts[0] || youtubeVideos[0] || '',
-            downloads: {
-              makerworld: dlMakerworld.value.trim(),
-              printables: dlPrintables.value.trim(),
-              thangs: dlThangs.value.trim(),
-              cults3d: dlCults3d.value.trim()
-            },
+            downloads: getAllEditorDownloadsPayload(),
             products: modelProducts,
             mainImage: generatedWebP.main,
             thumbImage: generatedWebP.thumb,
