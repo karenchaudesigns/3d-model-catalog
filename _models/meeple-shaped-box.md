@@ -44,10 +44,10 @@ tags:
   - "gamingaccessories"
   - "boardgamestorage"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/146264-meeple-shaped-box-compatible-with-carcassonne"
   printables: "https://www.printables.com/model/712743-meeple-shaped-box-compatible-with-carcassonne"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/988560?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/game/meeple-shaped-box-compatible-with-carcassonne"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

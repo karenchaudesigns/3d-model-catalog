@@ -40,7 +40,7 @@ tags:
   - "glueless"
   - "pinback"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1628118-glueless-pin-mounting-slot-design-your-own-badge"
   printables: "https://www.printables.com/model/1350142-glueless-pin-mounting-slot-design-your-own-glueles"
   thangs: ""
   cults3d: ""

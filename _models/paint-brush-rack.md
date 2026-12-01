@@ -36,10 +36,10 @@ tags:
   - "paintbrushorganizer"
   - "artstorage"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1348076-bristles-down-paint-brush-holder"
   printables: "https://www.printables.com/model/546305-paint-brush-rack"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/909082?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/art/paint-brush-rack"
 youtube_shorts:
   - "UcwQ7rw-pG4"
 youtube_videos: []

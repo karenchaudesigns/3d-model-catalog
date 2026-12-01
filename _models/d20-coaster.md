@@ -37,8 +37,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/556114-d20-coaster"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/920019?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/home/d20-coaster-karenchaudesigns"
 youtube_shorts:
   - "GIk3R-WAuMw"
 youtube_videos: []

@@ -46,8 +46,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/666268-small-gift-box-w-insert-for-up-to-8-aa-batteries"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/971228?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/various/small-gift-box-w-insert-for-up-to-8-aa-batteries"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

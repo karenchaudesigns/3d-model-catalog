@@ -33,10 +33,10 @@ tags:
   - "mathematicalpi"
   - "latticepie"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1201320-miniature-pie-pi-themed-lattice-crust-math-p"
   printables: "https://www.printables.com/model/861413-lattice-pie-with-pi-symbols-pi-themed-pie-for-pi-d"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/home/lattice-pie-with-pi-symbols-pi-themed-pie-for-pi-day"
 youtube_shorts:
   - "XGmsR5MUVNU"
   - "pewTbBignXQ"

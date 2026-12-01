@@ -34,7 +34,7 @@ downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/689581-boxes-style-c-basic-box-ribbon-gift-box"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/various/boxes-style-c-basic-box-ribbon-gift-box"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

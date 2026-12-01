@@ -45,7 +45,7 @@ downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/546290-cute-personalized-unicorn-heart-monogram-charm-let"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/fashion/cute-personalized-unicorn-heart-monogram-charm-letters-a-z-blank"
 youtube_shorts: []
 youtube_videos:
   - "trD0dy0kwxw"

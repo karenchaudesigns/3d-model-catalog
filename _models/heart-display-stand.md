@@ -36,8 +36,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/943757-heart-display-stand-holder-for-photos-cards-notes"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/1060949?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/home/heart-display-stand-holder-for-photos-cards-notes-and-more-cute-love-them"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

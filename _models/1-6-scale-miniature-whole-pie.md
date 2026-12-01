@@ -37,8 +37,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/943774-16-scale-miniature-whole-pie-as-seen-on-youtube-au"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/1060149?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/game/1-6-scale-miniature-whole-pie-as-seen-on-youtube-autodesk-fusion-360-tutorial"
 youtube_shorts: []
 youtube_videos:
   - "42lBDBxT8Yc"

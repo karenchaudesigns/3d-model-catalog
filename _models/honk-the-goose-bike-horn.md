@@ -43,7 +43,7 @@ tags:
   - "squeakquel"
   - "squeakytoy"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1865678-tpu-squeaky-toy-goose"
   printables: "https://www.printables.com/model/1394473-honk-the-goose-bike-horn-tpu-squeaky-toy-animal"
   thangs: ""
   cults3d: ""

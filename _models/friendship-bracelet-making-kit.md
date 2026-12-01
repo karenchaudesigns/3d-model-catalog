@@ -46,10 +46,10 @@ tags:
   - "ponybeads"
   - "tray"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/778944-friendship-bracelet-maker-trays-bead-needles"
   printables: "https://www.printables.com/model/689695-friendship-bracelet-making-kit-design-and-make-you"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/936544?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/art/friendship-bracelet-making-tool-2-bead-pattern-designer-pony-letter-beads"
 youtube_shorts:
   - "x9BTFuRO6GQ"
   - "jB_kHtG01lg"

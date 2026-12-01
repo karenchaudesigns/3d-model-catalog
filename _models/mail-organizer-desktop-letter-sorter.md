@@ -44,8 +44,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/545149-mail-organizer-desktop-letter-sorter"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/907251?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/home/mail-organizer-desktop-letter-sorter"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

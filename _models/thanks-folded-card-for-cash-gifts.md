@@ -49,8 +49,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/943790-thanks-folded-card-for-cash-gifts-fits-cash-envelo"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/975780?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/home/thanks-folded-card-for-cash-gifts-fits-cash-envelopes-from-the-bank-sized"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

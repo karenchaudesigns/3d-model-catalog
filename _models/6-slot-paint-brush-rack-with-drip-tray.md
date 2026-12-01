@@ -42,8 +42,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/554421-6-slot-paint-brush-rack-with-drip-tray-extended-br"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/916706?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/art/6-slot-paint-brush-rack-with-drip-tray-extended-brush-sizes"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

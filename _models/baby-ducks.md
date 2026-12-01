@@ -52,10 +52,10 @@ tags:
   - "tinyduck"
   - "karenduck"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/716264-baby-ducks-multi-color-3mf-free-to-a-good-home"
   printables: "https://www.printables.com/model/986068-baby-ducks-multi-color-3mf-included-free-to-a-good"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/1121799?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/art/baby-ducks-multi-color-3mf-included-free-to-a-good-home"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

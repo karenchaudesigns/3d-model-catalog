@@ -40,7 +40,7 @@ downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/638141-graduated-paint-brush-racks"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/tool/graduated-paint-brush-racks"
 youtube_shorts:
   - "JabHbpX0kOc"
 youtube_videos: []

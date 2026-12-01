@@ -30,7 +30,7 @@ tags:
   - "candycorn"
   - "halloweencandy"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/729176-articulated-kawaii-candy-corn-halloween-flexi-toy"
   printables: "https://www.printables.com/model/1038811-articulated-kawaii-candy-corn-halloween-flexi-fidg"
   thangs: ""
   cults3d: ""

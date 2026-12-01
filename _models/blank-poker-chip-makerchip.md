@@ -49,10 +49,10 @@ tags:
   - "promo"
   - "makerchip"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/794673-blank-poker-chip-makerchip-fits-1-sticker"
   printables: "https://www.printables.com/model/943752-blank-poker-chip-makerchip-fits-1-sticker-label-go"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/1057945?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/game/blank-poker-chip-makerchip-fits-1-sticker-label-good-for-qr-codes-logos"
 youtube_shorts:
   - "NhM4bzMiG7w"
 youtube_videos: []

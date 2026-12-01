@@ -37,10 +37,10 @@ tags:
   - "productivitytool"
   - "priorities"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/146332-desktop-backlog-modular-task-board-wip-limit-3"
   printables: "https://www.printables.com/model/562845-versatile-productivity-tool-desktop-backlog-andor-"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/923047?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/home/versatile-productivity-tool-desktop-backlog-and-or-modular-task-board"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

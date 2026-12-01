@@ -30,10 +30,10 @@ tags:
   - "singlecolor"
   - "fullmoon"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/786075-articulated-moon-flexible-fidget-toy"
   printables: "https://www.printables.com/model/546251-articulated-moon-flexible-fidget-toy"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/game/articulated-moon-flexible-fidget-toy"
 youtube_shorts:
   - "-M0k1IFCxOE"
 youtube_videos: []

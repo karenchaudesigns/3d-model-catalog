@@ -32,7 +32,7 @@ tags:
   - "tpustrap"
   - "tpuribbon"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1908495-custom-tpu-strap-ribbon-generator-parametric"
   printables: "https://www.printables.com/model/1452926-tpu-straps-ribbons"
   thangs: ""
   cults3d: ""

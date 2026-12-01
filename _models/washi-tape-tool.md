@@ -34,10 +34,10 @@ tags:
   - "washi tape"
   - "craft"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1348074-washi-tape-tool-decorative-washi-tape-cutter"
   printables: "https://www.printables.com/model/546271-washi-tape-tool-cut-washi-tape-into-fun-shapes-and"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/908680?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/tool/washi-tape-tool-cut-washi-tape-into-fun-shapes-and-patterns-straight-edge"
 youtube_shorts:
   - "bCoseiuAyY8"
 youtube_videos: []

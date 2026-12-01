@@ -37,7 +37,7 @@ tags:
   - "boxes"
   - "ribbongiftbox"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/896435-small-ribbon-gift-box-w-insert-for-batteries"
   printables: "https://www.printables.com/model/689542-boxes-style-a-sized-for-aa-batteries-basic-box-rib"
   thangs: ""
   cults3d: ""

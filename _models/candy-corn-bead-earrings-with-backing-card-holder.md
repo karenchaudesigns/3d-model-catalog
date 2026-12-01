@@ -58,10 +58,10 @@ tags:
   - "queensize"
   - "partysize"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/729132-candy-corn-beads-earrings-w-backing-card-holder"
   printables: "https://www.printables.com/model/977018-candy-corn-bead-earrings-with-backing-card-holder"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/jewelry/candy-corn-beads-multiple-styles-make-your-own-halloween-jewelry"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

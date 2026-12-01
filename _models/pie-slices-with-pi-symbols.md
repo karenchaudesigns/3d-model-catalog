@@ -33,10 +33,10 @@ tags:
   - "pieslice"
   - "march14"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/589923-p-pi-day-pie-slice-magnets-march-magnets"
   printables: "https://www.printables.com/model/862528-pie-slices-with-pi-symbols-pi-themed-pie-for-pi-da"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/home/pie-slices-with-pi-symbols-pi-themed-pie-for-pi-day-fun-stackable-magnets"
 youtube_shorts:
   - "vKFsmdNSHO8"
 youtube_videos: []

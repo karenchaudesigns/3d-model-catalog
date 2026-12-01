@@ -45,8 +45,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/645968-thanks-folded-card-3x5-thank-you-card-greeting-car"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/960441?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/various/thanks-folded-card-3-x5-thank-you-card-greeting-card-tent-sign-decor-karenchaudesigns"
 youtube_shorts:
   - "cWQCwPIHMRM"
   - "wKnjLmHnII4"

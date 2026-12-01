@@ -34,9 +34,9 @@ tags:
   - "classicgame"
   - "familygame"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1271999-easter-eggs-ring-toss-game"
   printables: "https://www.printables.com/model/825406-ring-toss-game-set-easter-eggs-edition"
-  thangs: ""
+  thangs: "https://than.gs/m/1046547?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "v045Q5xVfiI"

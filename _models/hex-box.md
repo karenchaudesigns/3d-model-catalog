@@ -30,10 +30,10 @@ tags:
   - "hex"
   - "organizers"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/733568-hex-box-travel-container-fits-layer-connections"
   printables: "https://www.printables.com/model/906910-hex-box-travel-container-to-bring-layer-connection"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/1052486?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/tool/hex-box-travel-container-to-bring-layer-connections-tiles-to-rmrrf-mrrf-3d"
 youtube_shorts:
   - "4MC888qVPCQ"
 youtube_videos: []

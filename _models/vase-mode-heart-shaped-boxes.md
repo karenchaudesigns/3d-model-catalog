@@ -45,10 +45,10 @@ tags:
   - "heartshapedbox"
   - "vasemodebox"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1060463-heart-shaped-boxes-vase-mode-3-sizes"
   printables: "https://www.printables.com/model/763218-vase-mode-heart-shaped-boxes"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/997535?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/tool/vase-mode-heart-shaped-boxes"
 youtube_shorts:
   - "YWam7AkHSxg"
   - "HzrmEb4ihb8"

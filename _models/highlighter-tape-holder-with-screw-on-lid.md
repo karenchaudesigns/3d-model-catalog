@@ -52,8 +52,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/944709-highlighter-tape-holder-with-screw-on-lid-5-rolls"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/936576?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/tool/highlighter-tape-holder-with-screw-on-lid-5-rolls-of-8mm-width-craft-tape-wa"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

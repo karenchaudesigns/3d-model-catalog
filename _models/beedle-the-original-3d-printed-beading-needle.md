@@ -36,7 +36,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/943588-beedle-the-original-3d-printed-beading-needle-bead"
-  thangs: ""
+  thangs: "https://than.gs/m/971987?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "x9BTFuRO6GQ"

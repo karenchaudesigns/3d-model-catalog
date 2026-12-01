@@ -45,7 +45,7 @@ downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/960688-somewhat-realistic-hand-model-includes-kawaii-face"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/art/hand-model-sculpted-somewhat-realistic"
 youtube_shorts: []
 youtube_videos:
   - "4XcHzY97t9o"

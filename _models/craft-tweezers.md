@@ -46,10 +46,10 @@ tags:
   - "jewelrytool"
   - "crafttool"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1345204-craft-tweezers-great-for-crafting-w-pony-beads"
   printables: "https://www.printables.com/model/1384085-craft-tweezers-great-for-crafting-w-pony-beads"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/1386800?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/tool/craft-tweezers-great-for-crafting-w-pony-beads"
 youtube_shorts:
   - "PEhX6Wm0XR4"
 youtube_videos: []

@@ -36,10 +36,10 @@ tags:
   - "customization"
   - "deskhole"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/146301-decorative-functional-desk-grommets"
   printables: "https://www.printables.com/model/565486-decorative-functional-desk-grommets"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/home/decorative-functional-desk-grommets"
 youtube_shorts:
   - "RZddovdPTco"
   - "Rt2oOtWiWFw"

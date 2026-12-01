@@ -34,10 +34,10 @@ tags:
   - "refrigeratormagnets"
   - "marchmagnets"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/589876-kawaii-bunny-magnet-cute-easter-decor"
   printables: "https://www.printables.com/model/943820-march-magnets-day-11-marchmagnets-kawaii-bunny-w-o"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/various/march-magnets-day-11-marchmagnets-kawaii-bunny-w-optional-magnet-hole"
 youtube_shorts:
   - "gcP1HVSdnjU"
 youtube_videos: []

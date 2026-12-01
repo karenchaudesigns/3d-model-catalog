@@ -35,7 +35,7 @@ tags:
   - "tealightcandleholder"
   - "makerchips"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1221878-cauldron-pot-fits-makerchips-tealight-candle"
   printables: "https://www.printables.com/model/1418745-cauldron-pot"
   thangs: ""
   cults3d: ""

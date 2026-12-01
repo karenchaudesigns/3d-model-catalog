@@ -30,7 +30,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/943532-multi-color-d20-coaster-tabletop-gaming-accessorie"
-  thangs: ""
+  thangs: "https://than.gs/m/923448?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "GIk3R-WAuMw"

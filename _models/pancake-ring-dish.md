@@ -53,7 +53,7 @@ tags:
   - "ringdish"
   - "pancakes"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1709363-cute-jewelry-holder-stack-of-pancakes-on-a-plate"
   printables: "https://www.printables.com/model/1402238-pancake-ring-dish-functional-food-themed-gift-box"
   thangs: ""
   cults3d: ""

@@ -38,10 +38,10 @@ tags:
   - "ponybead"
   - "kidscrafts"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/785995-pony-bead-standard-6mm-x-9mm"
   printables: "https://www.printables.com/model/973992-pony-bead-standard-6mm-x-9mm-beads-for-friendship"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/977223?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/fashion/pony-bead-standard-6mm-x-9mm-beads-for-friendship-bracelets-and-other-beaded"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

@@ -41,9 +41,9 @@ tags:
   - "gummies"
   - "chewy"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/734201-tpu-gummy-bears-squeaky-toys"
   printables: "https://www.printables.com/model/976900-gummy-bears-includes-3mf-to-make-a-tpu-squeaky-toy"
-  thangs: ""
+  thangs: "https://than.gs/m/1124922?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []

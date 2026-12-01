@@ -39,10 +39,10 @@ tags:
   - "officeorganization"
   - "bins"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/146317-desk-trash-recycling-bins-hidden-side-pocket"
   printables: "https://www.printables.com/model/563791-versatile-office-bins-storage-organization-trash-r"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/home/versatile-office-bins-storage-organization-trash-recycling"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

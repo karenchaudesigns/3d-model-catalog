@@ -55,7 +55,7 @@ downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/548898-auto-accessories-w-velcro-securely-transport-cake-"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/game/auto-accessories-w-velcro-securely-transport-cake-pizza-and-other-precious-c"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

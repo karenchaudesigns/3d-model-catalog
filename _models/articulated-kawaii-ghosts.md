@@ -27,10 +27,10 @@ tags:
   - "kawaii"
   - "ghosts"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1882786-articulated-kawaii-ghosts-halloween-flexi-toys"
   printables: "https://www.printables.com/model/1038764-articulated-kawaii-ghosts-halloween-flexi-fidget-t"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/953647?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/game/articulated-kawaii-ghosts-various-styles-halloween-keychain-magnet-print"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

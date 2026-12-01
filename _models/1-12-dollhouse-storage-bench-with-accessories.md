@@ -34,7 +34,7 @@ downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/592925-112-dollhouse-storage-bench-with-accessories-inspi"
   thangs: ""
-  cults3d: ""
+  cults3d: "https://cults3d.com/en/3d-model/game/1-12-dollhouse-storage-bench-with-accessories-inspired-by-ikea-smastad"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

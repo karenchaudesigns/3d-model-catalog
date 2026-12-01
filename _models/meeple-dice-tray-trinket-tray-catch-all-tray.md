@@ -37,8 +37,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/554400-meeple-dice-tray-trinket-tray-catch-all-tray-board"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/917413?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/game/meeple-dice-tray-trinket-tray-catch-all-tray-board-game-room-decoration"
 youtube_shorts:
   - "GfFIhoy1tKY"
 youtube_videos: []

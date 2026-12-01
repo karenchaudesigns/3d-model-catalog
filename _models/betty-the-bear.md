@@ -33,10 +33,10 @@ tags:
   - "tpu95a"
   - "gummybears"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1683086-betty-the-bear-fun-squishy-tpu-gummy-bear-toy"
   printables: "https://www.printables.com/model/1379149-betty-the-bear-fun-squishy-tpu-gummy-bear-toy"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/1391141?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/art/betty-the-bear-fun-squishy-tpu-gummy-bear-toy"
 youtube_shorts:
   - "gTQI8PY_RYE"
 youtube_videos: []

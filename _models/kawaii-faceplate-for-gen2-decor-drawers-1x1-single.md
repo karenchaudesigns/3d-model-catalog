@@ -25,9 +25,9 @@ tags:
   - "smile"
   - "decordrawers"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/715614-kawaii-faceplates-for-gen2-decor-drawers-2-sizes"
   printables: "https://www.printables.com/model/1042894-kawaii-faceplate-for-gen2-decor-drawers-1x1-single"
-  thangs: ""
+  thangs: "https://than.gs/m/1157749?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []

@@ -38,10 +38,10 @@ tags:
   - "thankful"
   - "thankyoucard"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/896348-thanks-gift-card-holder-folded-card-3-x5"
   printables: "https://www.printables.com/model/655158-thanks-gift-card-holder-folded-card-3x5-thank-you"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/960853?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/art/thanks-gift-card-holder-folded-card-3-x5-thank-you-card-greeting-card-a"
 youtube_shorts:
   - "cWQCwPIHMRM"
   - "wKnjLmHnII4"

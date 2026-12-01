@@ -24,10 +24,10 @@ tags:
   - "meeples"
   - "boardgamepiece"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/146254-meeple-board-game-piece"
   printables: "https://www.printables.com/model/710660-meeple-board-game-piece"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/987794?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/game/meeple-board-game-piece"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

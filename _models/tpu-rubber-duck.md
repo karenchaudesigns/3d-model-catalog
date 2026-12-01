@@ -34,10 +34,10 @@ tags:
   - "ducks"
   - "spooldesigns"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/579410-tpu-rubber-duck-compatible-with-the-squeaker"
   printables: "https://www.printables.com/model/968685-tpu-rubber-duck-compatible-with-the-squeaker-by-sp"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/1116386?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/game/tpu-rubber-duck-compatible-with-the-squeaker-by-spooldesigns-3d-print-your"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

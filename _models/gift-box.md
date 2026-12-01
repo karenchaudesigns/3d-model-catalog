@@ -33,7 +33,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/943763-gift-box-holds-6-heart-display-stands"
-  thangs: ""
+  thangs: "https://than.gs/m/1063345?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []

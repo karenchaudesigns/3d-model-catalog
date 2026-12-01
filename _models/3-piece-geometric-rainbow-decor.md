@@ -40,8 +40,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/549627-3-piece-geometric-rainbow-decor"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/916317?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/home/3-piece-geometric-rainbow-decor"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

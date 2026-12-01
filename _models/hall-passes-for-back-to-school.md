@@ -42,8 +42,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/973971-hall-passes-for-back-to-school-multiple-styles-pen"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/931169?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/fashion/hall-passes-for-back-to-school-multiple-styles-pencil-holder-display-stand"
 youtube_shorts:
   - "rTx1ZXHVxP0"
 youtube_videos: []

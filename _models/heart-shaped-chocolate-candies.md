@@ -50,8 +50,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/763197-heart-shaped-chocolate-candies-plain-drizzle-love"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/1004178?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/art/chocolate-hearts"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
