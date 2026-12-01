@@ -651,7 +651,7 @@ layout: default
       </div>
       <ul class="tag-list" aria-label="Model tags" style="margin-bottom:0;">
         {% for tag in page.tags %}
-          <li class="tag-badge">#{{ tag }}</li>
+          <li><a href="{{ '/tag/?tag=' | relative_url }}{{ tag | uri_escape }}" class="tag-badge">#{{ tag }}</a></li>
         {% endfor %}
       </ul>
     </section>
