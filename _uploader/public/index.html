@@ -2876,6 +2876,212 @@
       display: flex;
     }
 
+    /* Related Models Graph View */
+    .graph-view-container {
+      display: none;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .graph-view-container.is-visible {
+      display: flex;
+    }
+
+    .graph-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 0.7rem 1rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .graph-toolbar-left,
+    .graph-toolbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .graph-hint {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .graph-connect-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.22rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent-terracotta);
+      border: 1px solid var(--accent-terracotta);
+    }
+
+    .graph-edge-inspector {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: var(--bg-surface);
+      border: 1.5px solid var(--accent-terracotta);
+      border-radius: var(--radius-md);
+      padding: 0.65rem 1rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .graph-edge-inspector.is-visible {
+      display: flex;
+    }
+
+    .graph-edge-title {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .graph-edge-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .graph-canvas-wrap {
+      position: relative;
+      width: 100%;
+      height: 640px;
+      overflow: auto;
+      background: var(--bg-surface);
+      background-image: radial-gradient(var(--border-subtle) 1px, transparent 1px);
+      background-size: 22px 22px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+    }
+
+    .graph-stage {
+      position: relative;
+      min-width: 100%;
+      min-height: 100%;
+    }
+
+    #related-graph-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: auto;
+    }
+
+    .graph-edge-hit {
+      stroke: transparent;
+      stroke-width: 16;
+      cursor: pointer;
+    }
+
+    .graph-edge-line {
+      stroke: var(--accent-terracotta);
+      stroke-width: 2.5;
+      stroke-opacity: 0.7;
+      pointer-events: none;
+      transition: stroke-width 0.15s ease, stroke-opacity 0.15s ease;
+    }
+
+    .graph-edge-group:hover .graph-edge-line,
+    .graph-edge-group.is-selected .graph-edge-line {
+      stroke-width: 4;
+      stroke-opacity: 1;
+    }
+
+    .graph-edge-group.is-selected .graph-edge-line {
+      stroke: hsl(210, 90%, 52%);
+    }
+
+    .graph-nodes-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .graph-node {
+      position: absolute;
+      width: 164px;
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 0.45rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: var(--shadow-card);
+      cursor: grab;
+      user-select: none;
+      pointer-events: auto;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .graph-node:hover {
+      border-color: var(--accent-terracotta);
+      box-shadow: 0 4px 14px hsla(24, 20%, 14%, 0.14);
+      z-index: 4;
+    }
+
+    .graph-node.is-dragging {
+      cursor: grabbing;
+      z-index: 10;
+      box-shadow: 0 8px 22px hsla(24, 20%, 14%, 0.22);
+    }
+
+    .graph-node.is-connected {
+      border-color: hsla(16, 68%, 52%, 0.55);
+    }
+
+    .graph-node.is-connect-source {
+      border-color: hsl(210, 90%, 52%);
+      box-shadow: 0 0 0 3px hsla(210, 90%, 52%, 0.25);
+      z-index: 6;
+    }
+
+    .graph-node-thumb {
+      width: 38px;
+      height: 38px;
+      border-radius: 6px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--bg-primary);
+    }
+
+    .graph-node-meta {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .graph-node-title {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .graph-node-count {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      color: var(--text-muted);
+      margin-top: 0.1rem;
+    }
+
     .model-thumbnail-grid.is-hidden {
       display: none;
     }
@@ -5357,6 +5563,10 @@
               <span aria-hidden="true">&#9776;</span>
               <span>Links Table View</span>
             </button>
+            <button type="button" class="view-switch-btn" id="btn-view-graph" role="tab" aria-selected="false" title="Interactive graph of filtered models and their related connections">
+              <span aria-hidden="true">&#10687;</span>
+              <span>Graph</span>
+            </button>
           </div>
           
         </div>
@@ -5584,6 +5794,48 @@
           </table>
         </div>
       </div>
+
+      <!-- View 4: Related Models Graph View -->
+      <div class="graph-view-container" id="existing-models-graph-view">
+        <div class="graph-toolbar">
+          <div class="graph-toolbar-left">
+            <span class="graph-hint">Click a model, then click another model to link them. Drag nodes to arrange. Click any line to delete or reassign.</span>
+            <span class="graph-connect-pill" id="graph-connect-status" style="display:none;"></span>
+          </div>
+          <div class="graph-toolbar-right">
+            <label class="catalog-filter-chip" style="padding:0.25rem 0.6rem;font-size:0.78rem;" title="Only display models that have at least one connection">
+              <input type="checkbox" id="chk-graph-connected-only">
+              <span>Show Connected Only</span>
+            </label>
+            <button type="button" class="btn-catalog-action" id="btn-graph-autolayout">Auto-Layout</button>
+            <span class="links-table-status" id="graph-view-status" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="graph-edge-inspector" id="graph-edge-inspector">
+          <div class="graph-edge-title" id="graph-edge-label">Connection</div>
+          <div class="graph-edge-actions">
+            <label style="font-size:0.76rem;color:var(--text-secondary);display:flex;align-items:center;gap:0.35rem;">
+              <span>Keep:</span>
+              <select class="catalog-select-control" id="graph-reassign-anchor" aria-label="Model to keep when reassigning"></select>
+            </label>
+            <label style="font-size:0.76rem;color:var(--text-secondary);display:flex;align-items:center;gap:0.35rem;">
+              <span>Reassign to:</span>
+              <select class="catalog-select-control" id="graph-reassign-target" aria-label="New related model"></select>
+            </label>
+            <button type="button" class="btn-catalog-action" id="btn-graph-reassign-edge">Reassign</button>
+            <button type="button" class="btn-catalog-action" id="btn-graph-delete-edge" style="border-color:var(--danger);color:var(--danger);">Delete Connection</button>
+            <button type="button" class="btn-ghost" id="btn-graph-close-inspector" style="padding:0.25rem 0.55rem;font-size:0.76rem;">Done</button>
+          </div>
+        </div>
+
+        <div class="graph-canvas-wrap" id="related-graph-canvas-wrap">
+          <div class="graph-stage" id="related-graph-stage">
+            <svg id="related-graph-svg"></svg>
+            <div class="graph-nodes-layer" id="related-graph-nodes"></div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Collapsible Live Jekyll Markdown Inspector -->
@@ -5685,11 +5937,13 @@
       var statusBox = document.getElementById('status-box');
       var existingModelsList = document.getElementById('existing-models-list');
       var existingModelsTableView = document.getElementById('existing-models-table-view');
+      var existingModelsGraphView = document.getElementById('existing-models-graph-view');
       var existingModelsTableBody = document.getElementById('existing-models-table-body');
       var btnViewGrid = document.getElementById('btn-view-grid');
       var btnViewCompact = document.getElementById('btn-view-compact');
       var btnViewList = document.getElementById('btn-view-list');
       var btnViewTable = document.getElementById('btn-view-table');
+      var btnViewGraph = document.getElementById('btn-view-graph');
       var filterLinksAll = document.getElementById('filter-links-all');
       var filterLinksMissing = document.getElementById('filter-links-missing');
       var filterLinksComplete = document.getElementById('filter-links-complete');
@@ -5790,7 +6044,11 @@
       var catalogSortMode = 'date-desc';
       var catalogSecondarySortMode = 'name-asc';
 
-      var libraryViewMode = 'grid'; // 'grid', 'table', or 'matrix'
+      var libraryViewMode = 'grid'; // 'grid', 'compact', 'list', 'table', 'matrix', or 'graph'
+      var graphNodePositions = {}; // { [slug]: { x, y } }
+      var graphConnectSourceSlug = null;
+      var graphSelectedEdge = null; // { a, b }
+      var graphShowConnectedOnly = false;
       var linksFilterMode = 'all'; // 'all', 'missing', or 'complete'
       var tableLinkDrafts = {}; // { [slug]: { makerworld, printables, thangs, cults3d } }
       var matrixDrafts = {}; // { [slug]: { title, extended_title, tagline, description, tags, printSettings, products } }
@@ -9529,6 +9787,8 @@
           libraryViewMode = 'matrix';
         } else if (mode === 'table') {
           libraryViewMode = 'table';
+        } else if (mode === 'graph') {
+          libraryViewMode = 'graph';
         } else if (mode === 'compact') {
           libraryViewMode = 'compact';
         } else if (mode === 'list') {
@@ -9541,6 +9801,7 @@
         var isList = libraryViewMode === 'list';
         var isMatrix = libraryViewMode === 'matrix';
         var isTable = libraryViewMode === 'table';
+        var isGraph = libraryViewMode === 'graph';
         var isCatalogCards = isGrid || isCompact || isList;
 
         btnViewGrid.classList.toggle('is-active', isGrid);
@@ -9559,6 +9820,10 @@
         }
         btnViewTable.classList.toggle('is-active', isTable);
         btnViewTable.setAttribute('aria-selected', isTable ? 'true' : 'false');
+        if (btnViewGraph) {
+          btnViewGraph.classList.toggle('is-active', isGraph);
+          btnViewGraph.setAttribute('aria-selected', isGraph ? 'true' : 'false');
+        }
 
         existingModelsList.classList.toggle('is-hidden', !isCatalogCards);
         existingModelsList.classList.toggle('mode-compact', isCompact);
@@ -9568,8 +9833,11 @@
           existingModelsMatrixView.classList.toggle('is-visible', isMatrix);
         }
         existingModelsTableView.classList.toggle('is-visible', isTable);
+        if (existingModelsGraphView) {
+          existingModelsGraphView.classList.toggle('is-visible', isGraph);
+        }
 
-        btnNavLibrary.classList.toggle('is-active', isCatalogCards);
+        btnNavLibrary.classList.toggle('is-active', isCatalogCards || isGraph);
         if (btnNavMatrix) btnNavMatrix.classList.toggle('is-active', isMatrix);
         btnNavTable.classList.toggle('is-active', isTable);
 
@@ -9581,6 +9849,8 @@
           renderMatrixTable();
         } else if (isTable) {
           renderExistingModelsTable();
+        } else if (isGraph) {
+          renderRelatedGraphView();
         }
       }
 
@@ -10327,6 +10597,9 @@
         navModelCount.textContent = catalogModelsCache.length;
         renderExistingModelsTable();
         renderMatrixTable();
+        if (libraryViewMode === 'graph') {
+          renderRelatedGraphView();
+        }
         syncCatalogSelectionBar();
 
         if (!catalogModelsCache.length) {
@@ -10693,6 +10966,436 @@
         setLibraryViewMode('table');
         renderExistingModelsTable();
       });
+
+      if (btnViewGraph) {
+        btnViewGraph.addEventListener('click', function () {
+          setLibraryViewMode('graph');
+        });
+      }
+
+      /* Related Models Graph View Logic */
+      var relatedGraphStage = document.getElementById('related-graph-stage');
+      var relatedGraphSvg = document.getElementById('related-graph-svg');
+      var relatedGraphNodes = document.getElementById('related-graph-nodes');
+      var graphConnectStatus = document.getElementById('graph-connect-status');
+      var graphViewStatus = document.getElementById('graph-view-status');
+      var graphEdgeInspector = document.getElementById('graph-edge-inspector');
+      var graphEdgeLabel = document.getElementById('graph-edge-label');
+      var graphReassignAnchor = document.getElementById('graph-reassign-anchor');
+      var graphReassignTarget = document.getElementById('graph-reassign-target');
+      var btnGraphReassignEdge = document.getElementById('btn-graph-reassign-edge');
+      var btnGraphDeleteEdge = document.getElementById('btn-graph-delete-edge');
+      var btnGraphCloseInspector = document.getElementById('btn-graph-close-inspector');
+      var btnGraphAutoLayout = document.getElementById('btn-graph-autolayout');
+      var chkGraphConnectedOnly = document.getElementById('chk-graph-connected-only');
+
+      function updateGraphConnectBadge(modelMap) {
+        if (!graphConnectStatus) return;
+        if (graphConnectSourceSlug && modelMap[graphConnectSourceSlug]) {
+          var src = modelMap[graphConnectSourceSlug];
+          graphConnectStatus.style.display = 'inline-flex';
+          graphConnectStatus.textContent = 'Linking from "' + (src.title || src.slug) + '" — click another model to connect (or click again to cancel)';
+        } else {
+          graphConnectStatus.style.display = 'none';
+          graphConnectStatus.textContent = '';
+        }
+      }
+
+      function setGraphStatus(msg, isError) {
+        if (!graphViewStatus) return;
+        graphViewStatus.className = 'links-table-status' + (isError ? ' is-error' : (msg ? ' is-success' : ''));
+        graphViewStatus.textContent = msg || '';
+      }
+
+      function mutateRelatedConnection(payload) {
+        setGraphStatus('Saving...', false);
+        return fetch('/api/models/related', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        })
+          .then(function (r) {
+            return r.json().then(function (b) { return { ok: r.ok, body: b }; });
+          })
+          .then(function (res) {
+            if (!res.ok || res.body.error) {
+              setGraphStatus('⚠ ' + (res.body.error || 'Failed to update connection.'), true);
+              return;
+            }
+            var updatedMap = {};
+            (res.body.updatedModels || []).forEach(function (u) {
+              updatedMap[u.slug] = u;
+            });
+            catalogModelsCache = catalogModelsCache.map(function (m) {
+              return updatedMap[m.slug] ? updatedMap[m.slug] : m;
+            });
+            setGraphStatus('✓ Saved!', false);
+            renderRelatedGraphView();
+          })
+          .catch(function (err) {
+            setGraphStatus('⚠ ' + err.message, true);
+          });
+      }
+
+      function computeGraphAutoLayout(models, edges, stageWidth) {
+        var connectedSet = {};
+        edges.forEach(function (e) {
+          connectedSet[e.a] = true;
+          connectedSet[e.b] = true;
+        });
+
+        var connectedModels = models.filter(function (m) { return connectedSet[m.slug]; });
+        var isolatedModels = models.filter(function (m) { return !connectedSet[m.slug]; });
+
+        var nodeW = 164;
+        var nodeH = 56;
+        var padX = 28;
+        var padY = 28;
+        var cols = Math.max(3, Math.floor((stageWidth - padX * 2) / (nodeW + 24)));
+
+        var curY = padY;
+        if (connectedModels.length > 0) {
+          var cx = Math.max(stageWidth / 2, 340);
+          var ringRadius = Math.max(140, Math.min(260, connectedModels.length * 24));
+          var cy = padY + ringRadius + nodeH / 2;
+          connectedModels.forEach(function (m, idx) {
+            var angle = (2 * Math.PI * idx) / connectedModels.length - Math.PI / 2;
+            graphNodePositions[m.slug] = {
+              x: Math.round(cx + ringRadius * Math.cos(angle) - nodeW / 2),
+              y: Math.round(cy + ringRadius * Math.sin(angle) - nodeH / 2)
+            };
+          });
+          curY = cy + ringRadius + nodeH + 36;
+        }
+
+        isolatedModels.forEach(function (m, idx) {
+          var col = idx % cols;
+          var row = Math.floor(idx / cols);
+          graphNodePositions[m.slug] = {
+            x: padX + col * (nodeW + 24),
+            y: curY + row * (nodeH + 22)
+          };
+        });
+      }
+
+      function renderGraphEdgeInspector(visibleModels, modelMap, visibleSet) {
+        if (!graphEdgeInspector) return;
+        if (!graphSelectedEdge || !visibleSet[graphSelectedEdge.a] || !visibleSet[graphSelectedEdge.b]) {
+          graphEdgeInspector.classList.remove('is-visible');
+          return;
+        }
+        var mA = modelMap[graphSelectedEdge.a];
+        var mB = modelMap[graphSelectedEdge.b];
+        if (!mA || !mB) {
+          graphEdgeInspector.classList.remove('is-visible');
+          return;
+        }
+
+        graphEdgeInspector.classList.add('is-visible');
+        graphEdgeLabel.textContent = (mA.title || mA.slug) + ' ↔ ' + (mB.title || mB.slug);
+
+        var prevAnchor = graphReassignAnchor.value;
+        graphReassignAnchor.innerHTML =
+          '<option value="' + mA.slug + '">' + escapeHtmlText(mA.title || mA.slug) + '</option>' +
+          '<option value="' + mB.slug + '">' + escapeHtmlText(mB.title || mB.slug) + '</option>';
+        if (prevAnchor === mA.slug || prevAnchor === mB.slug) {
+          graphReassignAnchor.value = prevAnchor;
+        }
+
+        function refreshReassignTargets() {
+          var anchor = graphReassignAnchor.value;
+          var other = anchor === graphSelectedEdge.a ? graphSelectedEdge.b : graphSelectedEdge.a;
+          var anchorModel = modelMap[anchor];
+          var existingRel = {};
+          if (anchorModel && Array.isArray(anchorModel.related_models)) {
+            anchorModel.related_models.forEach(function (s) { existingRel[s] = true; });
+          }
+          var options = visibleModels
+            .filter(function (m) {
+              return m.slug !== anchor && m.slug !== other && !existingRel[m.slug];
+            })
+            .map(function (m) {
+              return '<option value="' + m.slug + '">' + escapeHtmlText(m.title || m.slug) + '</option>';
+            });
+          graphReassignTarget.innerHTML = options.length
+            ? options.join('')
+            : '<option value="">(No other filtered models)</option>';
+          if (btnGraphReassignEdge) btnGraphReassignEdge.disabled = options.length === 0;
+        }
+
+        graphReassignAnchor.onchange = refreshReassignTargets;
+        refreshReassignTargets();
+      }
+
+      function renderRelatedGraphView() {
+        if (!relatedGraphStage || !relatedGraphSvg || !relatedGraphNodes) return;
+
+        var filtered = getFilteredAndSortedCatalogModels();
+        var modelMap = {};
+        filtered.forEach(function (m) { modelMap[m.slug] = m; });
+
+        var filteredSet = {};
+        filtered.forEach(function (m) { filteredSet[m.slug] = true; });
+
+        // Build unique undirected edges among filtered models
+        var edgeKeySet = {};
+        var allEdges = [];
+        filtered.forEach(function (m) {
+          (m.related_models || []).forEach(function (relSlug) {
+            if (!filteredSet[relSlug] || relSlug === m.slug) return;
+            var a = m.slug < relSlug ? m.slug : relSlug;
+            var b = m.slug < relSlug ? relSlug : m.slug;
+            var key = a + '::' + b;
+            if (!edgeKeySet[key]) {
+              edgeKeySet[key] = true;
+              allEdges.push({ a: a, b: b });
+            }
+          });
+        });
+
+        var visibleModels = filtered;
+        if (graphShowConnectedOnly) {
+          var hasEdge = {};
+          allEdges.forEach(function (e) {
+            hasEdge[e.a] = true;
+            hasEdge[e.b] = true;
+          });
+          visibleModels = filtered.filter(function (m) { return hasEdge[m.slug]; });
+        }
+
+        var visibleSet = {};
+        visibleModels.forEach(function (m) { visibleSet[m.slug] = true; });
+
+        var wrapEl = document.getElementById('related-graph-canvas-wrap');
+        var stageWidth = Math.max(wrapEl ? wrapEl.clientWidth - 4 : 960, 760);
+
+        var needsLayout = visibleModels.some(function (m) { return !graphNodePositions[m.slug]; });
+        if (needsLayout) {
+          computeGraphAutoLayout(visibleModels, allEdges, stageWidth);
+        }
+
+        var maxX = stageWidth;
+        var maxY = 620;
+        visibleModels.forEach(function (m) {
+          var pos = graphNodePositions[m.slug] || { x: 24, y: 24 };
+          if (pos.x + 190 > maxX) maxX = pos.x + 190;
+          if (pos.y + 84 > maxY) maxY = pos.y + 84;
+        });
+
+        relatedGraphStage.style.width = maxX + 'px';
+        relatedGraphStage.style.height = maxY + 'px';
+        relatedGraphSvg.setAttribute('viewBox', '0 0 ' + maxX + ' ' + maxY);
+
+        var degCount = {};
+        allEdges.forEach(function (e) {
+          degCount[e.a] = (degCount[e.a] || 0) + 1;
+          degCount[e.b] = (degCount[e.b] || 0) + 1;
+        });
+
+        // Render SVG edges
+        relatedGraphSvg.innerHTML = allEdges
+          .map(function (e) {
+            var pA = graphNodePositions[e.a] || { x: 0, y: 0 };
+            var pB = graphNodePositions[e.b] || { x: 0, y: 0 };
+            var x1 = pA.x + 82;
+            var y1 = pA.y + 28;
+            var x2 = pB.x + 82;
+            var y2 = pB.y + 28;
+            var isSel = graphSelectedEdge &&
+              ((graphSelectedEdge.a === e.a && graphSelectedEdge.b === e.b) ||
+               (graphSelectedEdge.a === e.b && graphSelectedEdge.b === e.a));
+            return (
+              '<g class="graph-edge-group' + (isSel ? ' is-selected' : '') + '" data-edge-a="' + e.a + '" data-edge-b="' + e.b + '">' +
+              '<line class="graph-edge-hit" x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '"></line>' +
+              '<line class="graph-edge-line" x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '"></line>' +
+              '</g>'
+            );
+          })
+          .join('');
+
+        if (visibleModels.length === 0) {
+          relatedGraphNodes.innerHTML = '<div style="padding:2rem;text-align:center;color:var(--text-muted);font-size:0.86rem;">No models to display in graph view.</div>';
+        } else {
+          relatedGraphNodes.innerHTML = visibleModels
+            .map(function (m) {
+              var pos = graphNodePositions[m.slug] || { x: 24, y: 24 };
+              var cur = getModelCurrentMatrix(m);
+              var thumbUrl = m.thumbnail_image || m.cover_image || '';
+              var count = degCount[m.slug] || 0;
+              var cls = 'graph-node' +
+                (count > 0 ? ' is-connected' : '') +
+                (graphConnectSourceSlug === m.slug ? ' is-connect-source' : '');
+              return (
+                '<div class="' + cls + '" data-node-slug="' + m.slug + '" style="left:' + pos.x + 'px;top:' + pos.y + 'px;" title="' + escapeHtmlText(cur.title || m.slug) + '">' +
+                (thumbUrl
+                  ? '<img class="graph-node-thumb" src="' + thumbUrl + '" alt="" loading="lazy">'
+                  : '<div class="graph-node-thumb"></div>') +
+                '<div class="graph-node-meta">' +
+                '<div class="graph-node-title">' + escapeHtmlText(cur.title || m.slug) + '</div>' +
+                '<div class="graph-node-count">' + count + (count === 1 ? ' link' : ' links') + '</div>' +
+                '</div>' +
+                '</div>'
+              );
+            })
+            .join('');
+        }
+
+        updateGraphConnectBadge(modelMap);
+        renderGraphEdgeInspector(visibleModels, modelMap, visibleSet);
+      }
+
+      function updateSvgLinesForSlug(slug) {
+        if (!relatedGraphSvg) return;
+        var pos = graphNodePositions[slug];
+        if (!pos) return;
+        var cx = pos.x + 82;
+        var cy = pos.y + 28;
+        relatedGraphSvg.querySelectorAll('.graph-edge-group').forEach(function (g) {
+          var a = g.getAttribute('data-edge-a');
+          var b = g.getAttribute('data-edge-b');
+          if (a !== slug && b !== slug) return;
+          var lines = g.querySelectorAll('line');
+          lines.forEach(function (ln) {
+            if (a === slug) {
+              ln.setAttribute('x1', cx);
+              ln.setAttribute('y1', cy);
+            } else {
+              ln.setAttribute('x2', cx);
+              ln.setAttribute('y2', cy);
+            }
+          });
+        });
+      }
+
+      if (relatedGraphNodes) {
+        relatedGraphNodes.addEventListener('mousedown', function (e) {
+          var nodeEl = e.target.closest('.graph-node');
+          if (!nodeEl || e.button !== 0) return;
+          e.preventDefault();
+          var slug = nodeEl.getAttribute('data-node-slug');
+          var startX = e.clientX;
+          var startY = e.clientY;
+          var origPos = graphNodePositions[slug] || { x: parseInt(nodeEl.style.left, 10) || 0, y: parseInt(nodeEl.style.top, 10) || 0 };
+          var moved = false;
+
+          function onMove(ev) {
+            var dx = ev.clientX - startX;
+            var dy = ev.clientY - startY;
+            if (!moved && Math.abs(dx) + Math.abs(dy) > 5) {
+              moved = true;
+              nodeEl.classList.add('is-dragging');
+            }
+            if (!moved) return;
+            var nx = Math.max(8, origPos.x + dx);
+            var ny = Math.max(8, origPos.y + dy);
+            graphNodePositions[slug] = { x: nx, y: ny };
+            nodeEl.style.left = nx + 'px';
+            nodeEl.style.top = ny + 'px';
+            updateSvgLinesForSlug(slug);
+          }
+
+          function onUp() {
+            document.removeEventListener('mousemove', onMove);
+            document.removeEventListener('mouseup', onUp);
+            nodeEl.classList.remove('is-dragging');
+
+            if (!moved) {
+              // Handle click-to-connect
+              graphSelectedEdge = null;
+              if (!graphConnectSourceSlug) {
+                graphConnectSourceSlug = slug;
+                renderRelatedGraphView();
+              } else if (graphConnectSourceSlug === slug) {
+                graphConnectSourceSlug = null;
+                renderRelatedGraphView();
+              } else {
+                var src = graphConnectSourceSlug;
+                graphConnectSourceSlug = null;
+                mutateRelatedConnection({
+                  action: 'connect',
+                  sourceSlug: src,
+                  targetSlug: slug
+                });
+              }
+            }
+          }
+
+          document.addEventListener('mousemove', onMove);
+          document.addEventListener('mouseup', onUp);
+        });
+      }
+
+      if (relatedGraphSvg) {
+        relatedGraphSvg.addEventListener('click', function (e) {
+          var edgeGroup = e.target.closest('.graph-edge-group');
+          if (edgeGroup) {
+            e.stopPropagation();
+            graphConnectSourceSlug = null;
+            graphSelectedEdge = {
+              a: edgeGroup.getAttribute('data-edge-a'),
+              b: edgeGroup.getAttribute('data-edge-b')
+            };
+            renderRelatedGraphView();
+            return;
+          }
+          if (graphConnectSourceSlug || graphSelectedEdge) {
+            graphConnectSourceSlug = null;
+            graphSelectedEdge = null;
+            renderRelatedGraphView();
+          }
+        });
+      }
+
+      if (btnGraphDeleteEdge) {
+        btnGraphDeleteEdge.addEventListener('click', function () {
+          if (!graphSelectedEdge) return;
+          var edge = graphSelectedEdge;
+          graphSelectedEdge = null;
+          mutateRelatedConnection({
+            action: 'disconnect',
+            sourceSlug: edge.a,
+            targetSlug: edge.b
+          });
+        });
+      }
+
+      if (btnGraphReassignEdge) {
+        btnGraphReassignEdge.addEventListener('click', function () {
+          if (!graphSelectedEdge || !graphReassignAnchor || !graphReassignTarget) return;
+          var anchor = graphReassignAnchor.value;
+          var oldTarget = anchor === graphSelectedEdge.a ? graphSelectedEdge.b : graphSelectedEdge.a;
+          var newTarget = graphReassignTarget.value;
+          if (!newTarget) return;
+          graphSelectedEdge = { a: anchor, b: newTarget };
+          mutateRelatedConnection({
+            action: 'reassign',
+            sourceSlug: anchor,
+            targetSlug: oldTarget,
+            newTargetSlug: newTarget
+          });
+        });
+      }
+
+      if (btnGraphCloseInspector) {
+        btnGraphCloseInspector.addEventListener('click', function () {
+          graphSelectedEdge = null;
+          renderRelatedGraphView();
+        });
+      }
+
+      if (btnGraphAutoLayout) {
+        btnGraphAutoLayout.addEventListener('click', function () {
+          graphNodePositions = {};
+          renderRelatedGraphView();
+        });
+      }
+
+      if (chkGraphConnectedOnly) {
+        chkGraphConnectedOnly.addEventListener('change', function () {
+          graphShowConnectedOnly = Boolean(chkGraphConnectedOnly.checked);
+          renderRelatedGraphView();
+        });
+      }
 
       [filterLinksAll, filterLinksMissing, filterLinksComplete].forEach(function (btn) {
         btn.addEventListener('click', function () {

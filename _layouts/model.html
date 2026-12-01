@@ -657,8 +657,72 @@ layout: default
     </section>
   {% endif %}
 
-  <!-- Recommended Models Section: Promotes related models based on shared tags, same category, and fan favorites -->
+  <!-- Directly Linked Related Models Section -->
   {% assign all_catalog_models = site.models | where_exp: "item", "item.hidden != true" %}
+  {% if page.related_models and page.related_models.size > 0 %}
+    {% assign direct_related_models = "" | split: "" %}
+    {% for rel_slug in page.related_models %}
+      {% assign rel_match = all_catalog_models | where: "slug", rel_slug | first %}
+      {% if rel_match and rel_match.slug != page.slug %}
+        {% assign direct_related_models = direct_related_models | push: rel_match %}
+      {% endif %}
+    {% endfor %}
+    {% if direct_related_models.size > 0 %}
+      <section class="model-recommendations-section model-related-section" id="model-related-models" aria-labelledby="related-models-heading">
+        <div class="recommendations-header">
+          <span class="eyebrow">Connected Designs</span>
+          <h2 class="section-title" id="related-models-heading">Related Models</h2>
+          <p class="recommendations-subtitle">Designs directly related to {{ page.title }}.</p>
+        </div>
+        <div class="model-recommendations-grid">
+          {% for m in direct_related_models %}
+            {% assign m_cat = site.catalog_categories | where: "slug", m.category | first %}
+            {% if m.thumbnail_image %}
+              {% assign m_thumb = m.thumbnail_image %}
+            {% elsif m.shortname %}
+              {% assign m_thumb = '/images/models/' | append: m.shortname | append: '/3d-model-' | append: m.shortname | append: '-thumb.webp' %}
+            {% else %}
+              {% assign m_thumb = m.cover_image %}
+            {% endif %}
+            <article class="model-thumb-card">
+              <a href="{{ m.url | relative_url }}" class="model-thumb-link" id="related-model-{{ m.slug }}">
+                <div class="model-thumb-media">
+                  <img src="{{ m_thumb | relative_url }}" alt="{{ m.title | escape }} — 3D model thumbnail" width="600" height="600" loading="lazy" decoding="async" class="model-thumb-img">
+                </div>
+                <div class="model-thumb-body">
+                  <div class="model-card-meta-row">
+                    <span class="model-card-category">{{ m_cat.title | default: m.category }}</span>
+                    {% if m.fan_favorite == true %}
+                      <span class="fan-favorite-badge">⭐ Fan Favorite</span>
+                    {% endif %}
+                    {% if m.makerworld_exclusive == true %}
+                      <span class="exclusive-badge">MakerWorld Exclusive</span>
+                    {% endif %}
+                    {% if m.premium == true %}
+                      <span class="premium-badge">💎 Premium</span>
+                    {% endif %}
+                  </div>
+                  <h3 class="model-card-title">{{ m.title }}</h3>
+                  {% if m.extended_title and m.extended_title != "" %}
+                    <p class="model-card-extended-title">{{ m.extended_title }}</p>
+                  {% endif %}
+                  {% if m.tags and m.tags.size > 0 %}
+                    <div class="model-card-tags" style="margin-top:auto;padding-top:0.4rem;">
+                      {% for tag in m.tags limit:3 %}
+                        <span class="mini-tag">#{{ tag }}</span>
+                      {% endfor %}
+                    </div>
+                  {% endif %}
+                </div>
+              </a>
+            </article>
+          {% endfor %}
+        </div>
+      </section>
+    {% endif %}
+  {% endif %}
+
+  <!-- Recommended Models Section: Promotes related models based on shared tags, same category, and fan favorites -->
   <section class="model-recommendations-section" id="model-recommendations" aria-labelledby="recommendations-heading">
     <div class="recommendations-header">
       <span class="eyebrow">Explore More Prints</span>
@@ -975,6 +1039,13 @@ layout: default
 
       var currentSlug = {{ page.slug | jsonify }};
       var currentCategory = {{ page.category | jsonify }};
+      var relatedSlugs = {{ page.related_models | default: empty | jsonify }};
+      var relatedSlugMap = {};
+      if (Array.isArray(relatedSlugs)) {
+        relatedSlugs.forEach(function (rs) {
+          if (rs) relatedSlugMap[String(rs)] = true;
+        });
+      }
       var currentTags = [
         {% for t in page.tags %}
           {{ t | jsonify }}{% unless forloop.last %},{% endunless %}
@@ -988,7 +1059,7 @@ layout: default
       });
 
       var candidates = catalog.filter(function (m) {
-        return m.slug !== currentSlug;
+        return m.slug !== currentSlug && !relatedSlugMap[m.slug];
       });
 
       function getSharedTags(m) {

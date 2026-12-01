@@ -122,6 +122,7 @@ function parseModelMarkdown(filename) {
     youtube_shorts: [],
     youtube_videos: [],
     youtube_id: '',
+    related_models: [],
     products: [],
     description: '',
     printSettings: ''
@@ -167,6 +168,7 @@ function parseModelMarkdown(filename) {
         currentKey === 'tags' ||
         currentKey === 'youtube_shorts' ||
         currentKey === 'youtube_videos' ||
+        currentKey === 'related_models' ||
         currentKey === 'redirect_from')
     ) {
       result[currentKey].push(yamlUnquote(listMatch[1]));
@@ -199,6 +201,7 @@ function parseModelMarkdown(filename) {
         key === 'tags' ||
         key === 'youtube_shorts' ||
         key === 'youtube_videos' ||
+        key === 'related_models' ||
         key === 'products' ||
         key === 'redirect_from'
       ) {
@@ -422,6 +425,8 @@ function saveAndDeployModel(req, res) {
       youtubeShorts = [],
       youtubeVideos = [],
       youtubeId = '',
+      related_models = null,
+      relatedModels = null,
       products = null,
       downloads = {},
       mainImage = null,
@@ -680,6 +685,30 @@ function saveAndDeployModel(req, res) {
     }
 
     yamlLines.push(`youtube_id: ${yamlQuote(primaryYoutubeId)}`);
+
+    let finalRelatedModels = [];
+    const rawRelatedInput = related_models !== null ? related_models : relatedModels;
+    if (Array.isArray(rawRelatedInput)) {
+      const seenRel = new Set();
+      finalRelatedModels = rawRelatedInput
+        .map((s) => String(s || '').trim())
+        .filter((s) => s && s !== shortname && !seenRel.has(s) && seenRel.add(s));
+    } else if (isEdit && originalSlug) {
+      const origFileRel = `${originalSlug}.md`;
+      const origPathRel = path.join(MODELS_DIR, origFileRel);
+      if (fs.existsSync(origPathRel)) {
+        const parsedOrigRel = parseModelMarkdown(origFileRel);
+        if (Array.isArray(parsedOrigRel.related_models)) {
+          finalRelatedModels = parsedOrigRel.related_models;
+        }
+      }
+    }
+    if (finalRelatedModels.length > 0) {
+      yamlLines.push('related_models:');
+      finalRelatedModels.forEach((relSlug) => {
+        yamlLines.push(`  - ${yamlQuote(relSlug)}`);
+      });
+    }
 
     let finalProducts;
     if (Array.isArray(products)) {
@@ -1187,6 +1216,17 @@ function updateModelFieldsOnDisk(slug, fields = {}) {
     }
   }
 
+  // Related models
+  let finalRelatedModels = Array.isArray(existing.related_models) ? existing.related_models.slice() : [];
+  if (fields.related_models !== undefined) {
+    const rawRel = Array.isArray(fields.related_models) ? fields.related_models : [];
+    const cleanSelf = String(slug || '').replace(/\.md$/, '').trim();
+    const seenRel = new Set();
+    finalRelatedModels = rawRel
+      .map((s) => String(s || '').trim())
+      .filter((s) => s && s !== cleanSelf && !seenRel.has(s) && seenRel.add(s));
+  }
+
   // Description & Print Settings
   const description = fields.description !== undefined ? String(fields.description) : existing.description;
   const printSettings = fields.printSettings !== undefined ? String(fields.printSettings) : (fields.print_settings !== undefined ? String(fields.print_settings) : existing.printSettings);
@@ -1265,6 +1305,13 @@ function updateModelFieldsOnDisk(slug, fields = {}) {
 
   yamlLines.push(`youtube_id: ${yamlQuote(existing.youtube_id || '')}`);
 
+  if (finalRelatedModels.length > 0) {
+    yamlLines.push('related_models:');
+    finalRelatedModels.forEach((relSlug) => {
+      yamlLines.push(`  - ${yamlQuote(relSlug)}`);
+    });
+  }
+
   if (Array.isArray(finalProducts) && finalProducts.length > 0) {
     yamlLines.push('products:');
     finalProducts.forEach((p) => {
@@ -1332,6 +1379,89 @@ app.post('/api/models/bulk-update', (req, res) => {
       updatedCount: updatedModels.length,
       models: updatedModels,
       ...deployResult
+    });
+  } catch (err) {
+    return res.status(500).json({ error: err.message });
+  }
+});
+
+/**
+ * POST /api/models/related — Create, delete, or reassign bidirectional related_models links
+ */
+app.post('/api/models/related', (req, res) => {
+  try {
+    const action = String(req.body.action || '').trim();
+    const sourceSlug = String(req.body.sourceSlug || '').replace(/\.md$/, '').trim();
+    const targetSlug = String(req.body.targetSlug || '').replace(/\.md$/, '').trim();
+    const newTargetSlug = String(req.body.newTargetSlug || '').replace(/\.md$/, '').trim();
+
+    if (!['connect', 'disconnect', 'reassign'].includes(action)) {
+      return res.status(400).json({ error: 'Invalid action. Use connect, disconnect, or reassign.' });
+    }
+    if (!sourceSlug || !targetSlug || sourceSlug === targetSlug) {
+      return res.status(400).json({ error: 'Valid distinct sourceSlug and targetSlug are required.' });
+    }
+    if (action === 'reassign' && (!newTargetSlug || newTargetSlug === sourceSlug || newTargetSlug === targetSlug)) {
+      return res.status(400).json({ error: 'Valid newTargetSlug distinct from sourceSlug and targetSlug is required.' });
+    }
+
+    const loadModel = (slug) => {
+      const fn = `${slug}.md`;
+      const fp = path.join(MODELS_DIR, fn);
+      if (!fs.existsSync(fp)) {
+        throw new Error(`Model "${slug}" not found in _models/.`);
+      }
+      return parseModelMarkdown(fn);
+    };
+
+    const normalizeRelated = (arr, selfSlug) => {
+      const seen = new Set();
+      return (Array.isArray(arr) ? arr : [])
+        .map((s) => String(s || '').trim())
+        .filter((s) => s && s !== selfSlug && !seen.has(s) && seen.add(s));
+    };
+
+    const source = loadModel(sourceSlug);
+    const target = loadModel(targetSlug);
+    const pending = new Map();
+
+    const getList = (slug, initial) => {
+      if (!pending.has(slug)) {
+        pending.set(slug, normalizeRelated(initial, slug));
+      }
+      return pending.get(slug);
+    };
+
+    const addLink = (aSlug, aInitial, bSlug, bInitial) => {
+      const listA = getList(aSlug, aInitial);
+      if (!listA.includes(bSlug)) listA.push(bSlug);
+      const listB = getList(bSlug, bInitial);
+      if (!listB.includes(aSlug)) listB.push(aSlug);
+    };
+
+    const removeLink = (aSlug, aInitial, bSlug, bInitial) => {
+      pending.set(aSlug, getList(aSlug, aInitial).filter((s) => s !== bSlug));
+      pending.set(bSlug, getList(bSlug, bInitial).filter((s) => s !== aSlug));
+    };
+
+    if (action === 'connect') {
+      addLink(sourceSlug, source.related_models, targetSlug, target.related_models);
+    } else if (action === 'disconnect') {
+      removeLink(sourceSlug, source.related_models, targetSlug, target.related_models);
+    } else if (action === 'reassign') {
+      const newTarget = loadModel(newTargetSlug);
+      removeLink(sourceSlug, source.related_models, targetSlug, target.related_models);
+      addLink(sourceSlug, source.related_models, newTargetSlug, newTarget.related_models);
+    }
+
+    const updatedModels = [];
+    for (const [slug, relList] of pending.entries()) {
+      updatedModels.push(updateModelFieldsOnDisk(slug, { related_models: relList }));
+    }
+
+    return res.json({
+      ok: true,
+      updatedModels
     });
   } catch (err) {
     return res.status(500).json({ error: err.message });
