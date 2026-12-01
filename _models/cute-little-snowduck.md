@@ -50,12 +50,10 @@ tags:
   - "bird"
   - "snowbird"
   - "animal"
-  - "cute"
   - "ducks"
   - "cold"
   - "ducking"
   - "decoration"
-  - "decor"
 downloads:
   makerworld: "https://makerworld.com/en/models/1998350-cute-little-snowduck-winter-duck-decor"
   printables: ""

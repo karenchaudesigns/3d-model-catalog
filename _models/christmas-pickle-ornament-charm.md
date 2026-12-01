@@ -44,13 +44,10 @@ tags:
   - "gold"
   - "novelty"
   - "mini"
-  - "miniature"
   - "keychain"
-  - "food"
   - "snack"
   - "pickles"
   - "accessory"
-  - "decor"
 downloads:
   makerworld: "https://makerworld.com/en/models/2022333-christmas-pickle-ornament-charm-earrings-beads"
   printables: ""

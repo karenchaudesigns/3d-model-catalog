@@ -29,7 +29,6 @@ tags:
   - "accessories"
   - "backpack"
   - "necklace"
-  - "charm"
   - "holiday"
   - "holidays"
   - "flexible"

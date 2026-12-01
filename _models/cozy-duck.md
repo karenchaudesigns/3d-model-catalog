@@ -44,7 +44,6 @@ tags:
   - "beanie"
   - "scarf"
   - "cold"
-  - "winter"
   - "theme"
   - "adorable"
 downloads:

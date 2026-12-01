@@ -35,7 +35,6 @@ tags:
   - "jingle"
   - "bells"
   - "gift"
-  - "cute"
   - "adorable"
   - "seasonal"
   - "collectible"
