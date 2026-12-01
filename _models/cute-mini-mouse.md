@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:14:00.318Z"
-updated_at: "2026-11-30T23:58:29.896Z"
+updated_at: "2026-12-01T18:36:17.847Z"
 thumbnail_image: "/images/models/cute-mini-mouse/3d-model-cute-mini-mouse-thumb.webp"
 cover_image: "/images/models/cute-mini-mouse/3d-model-cute-mini-mouse-main.webp"
 gallery_images:
@@ -60,6 +60,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "friendly-chickens"
+  - "baby-ducks"
 ---
 I'm not a fan of mice, but when I was asked to make 3D printed mice to replace mouse tokens for a board game, I set out to design ones that were so cute that even I would find adorable.
 

@@ -12,9 +12,11 @@ tagline: "My cutest creation so far this year! Enjoy!"
 shortname: "baby-ducks"
 category: "gifts-decor"
 fan_favorite: true
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T18:36:17.851Z"
 thumbnail_image: "/images/models/baby-ducks/3d-model-baby-ducks-thumb.webp"
 cover_image: "/images/models/baby-ducks/3d-model-baby-ducks-main.webp"
 gallery_images:
@@ -57,6 +59,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "cute-mini-mouse"
+  - "friendly-chickens"
 ---
 ### Recommended Print Settings
 

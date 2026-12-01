@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T22:29:06.758Z"
-updated_at: "2026-11-30T23:53:37.307Z"
+updated_at: "2026-12-01T18:34:53.560Z"
 thumbnail_image: "/images/models/wish-the-birthday-cake-duck/3d-model-wish-the-birthday-cake-duck-thumb.webp"
 cover_image: "/images/models/wish-the-birthday-cake-duck/3d-model-wish-the-birthday-cake-duck-main.webp"
 gallery_images:
@@ -47,6 +47,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "cute-little-duck-with-gift-box-and-gift-bow"
 ---
 Meet Wish the birthday cake duck! 
 

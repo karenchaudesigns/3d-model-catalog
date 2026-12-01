@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:10:14.411Z"
-updated_at: "2026-11-30T23:53:37.325Z"
+updated_at: "2026-12-01T18:34:53.562Z"
 thumbnail_image: "/images/models/cute-little-duck-with-gift-box-and-gift-bow/3d-model-cute-little-duck-with-gift-box-and-gift-bow-thumb.webp"
 cover_image: "/images/models/cute-little-duck-with-gift-box-and-gift-bow/3d-model-cute-little-duck-with-gift-box-and-gift-bow-main.webp"
 gallery_images:
@@ -42,5 +42,7 @@ youtube_shorts:
   - "urLKw8JYsTY"
 youtube_videos: []
 youtube_id: "urLKw8JYsTY"
+related_models:
+  - "wish-the-birthday-cake-duck"
 ---
 Looking for a cute model to print as a gift? Print a plate of these Cute Little Ducks! There's one that's holding a gift box with a bow on it, and another that has an additional bow on its head!

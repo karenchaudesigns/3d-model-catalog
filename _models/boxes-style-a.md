@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:14:46.112Z"
+updated_at: "2026-12-01T18:34:22.755Z"
 thumbnail_image: "/images/models/boxes-style-a/3d-model-boxes-style-a-thumb.webp"
 cover_image: "/images/models/boxes-style-a/3d-model-boxes-style-a-main.webp"
 gallery_images: []
@@ -47,6 +47,7 @@ youtube_id: ""
 related_models:
   - "boxes-style-b"
   - "boxes-style-c"
+  - "small-gift-box-w-insert-for-up-to-8-aa-batteries"
 products:
   - name: "1/4\" ribbon"
     url: "https://amzn.to/47S6IOS](https://amzn.to/47S6IOS"

@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:03:03.382Z"
+updated_at: "2026-12-01T18:39:04.342Z"
 thumbnail_image: "/images/models/vase-mode-meeple-shaped-box/3d-model-vase-mode-meeple-shaped-box-thumb.webp"
 cover_image: "/images/models/vase-mode-meeple-shaped-box/3d-model-vase-mode-meeple-shaped-box-main.webp"
 gallery_images: []
@@ -41,6 +41,8 @@ youtube_id: ""
 related_models:
   - "meeple-board-game-piece"
   - "meeple-dice-tray-trinket-tray-catch-all-tray"
+  - "meeple-shaped-box-with-flange"
+  - "meeple-shaped-box"
 ---
 A box in the shape of a meeple to be printed in vase mode.
 

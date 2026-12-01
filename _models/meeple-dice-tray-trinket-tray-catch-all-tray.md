@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:03:03.380Z"
+updated_at: "2026-12-01T18:39:04.338Z"
 thumbnail_image: "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-thumb.webp"
 cover_image: "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-main.webp"
 gallery_images:
@@ -46,6 +46,8 @@ youtube_id: "GfFIhoy1tKY"
 related_models:
   - "meeple-board-game-piece"
   - "vase-mode-meeple-shaped-box"
+  - "meeple-shaped-box-with-flange"
+  - "meeple-shaped-box"
 ---
 *Dice tray in the shape of a meeple board game piece!*
 

@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:55:20.697Z"
-updated_at: "2026-12-01T00:59:41.454Z"
+updated_at: "2026-12-01T18:38:41.966Z"
 thumbnail_image: "/images/models/shamrocks/3d-model-shamrocks-thumb.webp"
 cover_image: "/images/models/shamrocks/3d-model-shamrocks-main.webp"
 gallery_images:
@@ -44,5 +44,7 @@ youtube_shorts:
 youtube_videos:
   - "tk1rpy3Ummg"
 youtube_id: "KgKR8IqFZxQ"
+related_models:
+  - "kawaii-shamrock-magnet"
 ---
 Get ready for St. Patrick's Day with these shamrock designs! Great for fridge magnets and other accessories!

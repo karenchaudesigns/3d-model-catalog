@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:03:02.189Z"
+updated_at: "2026-12-01T18:39:04.336Z"
 thumbnail_image: "/images/models/meeple-board-game-piece/3d-model-meeple-board-game-piece-thumb.webp"
 cover_image: "/images/models/meeple-board-game-piece/3d-model-meeple-board-game-piece-main.webp"
 gallery_images:
@@ -34,6 +34,8 @@ youtube_id: ""
 related_models:
   - "vase-mode-meeple-shaped-box"
   - "meeple-dice-tray-trinket-tray-catch-all-tray"
+  - "meeple-shaped-box-with-flange"
+  - "meeple-shaped-box"
 ---
 Lost a meeple for a board game or want to upgrade your game with meeples printed in your favorite filament? Make these!
 

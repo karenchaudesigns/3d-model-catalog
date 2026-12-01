@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T18:35:54.374Z"
 thumbnail_image: "/images/models/tpu-yarn/3d-model-tpu-yarn-thumb.webp"
 cover_image: "/images/models/tpu-yarn/3d-model-tpu-yarn-main.webp"
 gallery_images:
@@ -50,6 +50,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "tpu-straps-ribbons"
 ---
 I thought it would be a fun experiment that fit into the “Fall into Knitting” contest theme to make 3D printable “yarn” that you can knit!
 

@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T18:38:41.969Z"
 thumbnail_image: "/images/models/kawaii-shamrock-magnet/3d-model-kawaii-shamrock-magnet-thumb.webp"
 cover_image: "/images/models/kawaii-shamrock-magnet/3d-model-kawaii-shamrock-magnet-main.webp"
 gallery_images:
@@ -52,6 +52,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "shamrocks"
 ---
 This is a cute shamrock I designed as a magnet for my March Magnets project in 2024. It features a kawaii (cute) smiling face. On the back, there is an indentation to glue a magnet – make sure the magnet is at least 2mm thick to clear the border!
 

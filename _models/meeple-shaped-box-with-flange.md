@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T23:05:24.406Z"
-updated_at: "2026-11-30T23:05:24.406Z"
+updated_at: "2026-12-01T18:39:04.334Z"
 thumbnail_image: "/images/models/meeple-shaped-box-with-flange/3d-model-meeple-shaped-box-with-flange-thumb.webp"
 cover_image: "/images/models/meeple-shaped-box-with-flange/3d-model-meeple-shaped-box-with-flange-main.webp"
 gallery_images:
@@ -55,6 +55,11 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "meeple-board-game-piece"
+  - "meeple-dice-tray-trinket-tray-catch-all-tray"
+  - "meeple-shaped-box"
+  - "vase-mode-meeple-shaped-box"
 ---
 This meeple shaped box has a flange on the bottom for gripping to open the box if you prefer a tighter fit.
 

@@ -12,9 +12,11 @@ tagline: "Various sizes and lengths of straps/ribbons you can print out of TPU!"
 shortname: "tpu-straps-ribbons"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T18:35:54.372Z"
 thumbnail_image: "/images/models/tpu-straps-ribbons/3d-model-tpu-straps-ribbons-thumb.webp"
 cover_image: "/images/models/tpu-straps-ribbons/3d-model-tpu-straps-ribbons-main.webp"
 gallery_images:
@@ -38,6 +40,8 @@ youtube_shorts:
   - "g-Yr01CC-5U"
 youtube_videos: []
 youtube_id: "g-Yr01CC-5U"
+related_models:
+  - "tpu-yarn"
 ---
 #### Inspiration and education credit:
 - 3D Printing Nerd, MakeGood: https://youtu.be/-DEqF-AeDVY
