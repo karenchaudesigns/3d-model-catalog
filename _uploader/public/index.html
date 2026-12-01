@@ -3050,6 +3050,16 @@
       pointer-events: none;
     }
 
+    .graph-marquee-box {
+      position: absolute;
+      display: none;
+      pointer-events: none;
+      border: 1.5px dashed hsl(150, 75%, 38%);
+      background: hsla(150, 75%, 38%, 0.12);
+      border-radius: 4px;
+      z-index: 15;
+    }
+
     .graph-node {
       position: absolute;
       width: 64px;
@@ -5821,12 +5831,13 @@
           <div class="graph-stage" id="related-graph-stage">
             <svg id="related-graph-svg"></svg>
             <div class="graph-nodes-layer" id="related-graph-nodes"></div>
+            <div class="graph-marquee-box" id="graph-marquee-box"></div>
           </div>
         </div>
 
         <aside class="graph-floating-panel" aria-label="Graph controls">
           <div class="graph-floating-section">
-            <span class="graph-hint">Click 2 models to link, or Shift+click / Multi-Select to link a group. Drag to move. Click a line to edit.</span>
+            <span class="graph-hint">Click 2 models to link, or drag on grid / Shift+click / Multi-Select to link a group. Drag nodes to move. Click a line to edit.</span>
             <span class="graph-connect-pill" id="graph-connect-status" style="display:none;"></span>
             <label class="catalog-filter-chip" style="padding:0.25rem 0.6rem;font-size:0.78rem;" title="Select multiple models and link all combinations between them">
               <input type="checkbox" id="chk-graph-multiselect">
@@ -11009,6 +11020,8 @@
       var relatedGraphStage = document.getElementById('related-graph-stage');
       var relatedGraphSvg = document.getElementById('related-graph-svg');
       var relatedGraphNodes = document.getElementById('related-graph-nodes');
+      var graphMarqueeBox = document.getElementById('graph-marquee-box');
+      var graphSuppressNextSvgClick = false;
       var graphConnectStatus = document.getElementById('graph-connect-status');
       var graphViewStatus = document.getElementById('graph-view-status');
       var graphEdgeInspector = document.getElementById('graph-edge-inspector');
@@ -11471,8 +11484,100 @@
         });
       }
 
+      if (relatedGraphStage) {
+        relatedGraphStage.addEventListener('mousedown', function (e) {
+          if (e.button !== 0) return;
+          if (e.target.closest('.graph-node') || e.target.closest('.graph-edge-group')) return;
+          e.preventDefault();
+
+          var initRect = relatedGraphStage.getBoundingClientRect();
+          var startX = e.clientX - initRect.left;
+          var startY = e.clientY - initRect.top;
+          var baseSelection = (e.shiftKey || e.ctrlKey || e.metaKey)
+            ? new Set(graphMultiSelectedSlugs)
+            : new Set();
+          var dragging = false;
+          var lastBox = null;
+
+          function getOverlappingSlugs(box) {
+            var slugs = [];
+            if (!relatedGraphNodes) return slugs;
+            relatedGraphNodes.querySelectorAll('.graph-node').forEach(function (nodeEl) {
+              var slug = nodeEl.getAttribute('data-node-slug');
+              var pos = graphNodePositions[slug] || {
+                x: parseInt(nodeEl.style.left, 10) || 0,
+                y: parseInt(nodeEl.style.top, 10) || 0
+              };
+              var nLeft = pos.x;
+              var nTop = pos.y;
+              var nRight = nLeft + graphNodeSize;
+              var nBottom = nTop + graphNodeSize;
+              if (nLeft < box.right && nRight > box.left && nTop < box.bottom && nBottom > box.top) {
+                slugs.push(slug);
+              }
+            });
+            return slugs;
+          }
+
+          function onMove(ev) {
+            var rect = relatedGraphStage.getBoundingClientRect();
+            var curX = Math.max(0, Math.min(rect.width, ev.clientX - rect.left));
+            var curY = Math.max(0, Math.min(rect.height, ev.clientY - rect.top));
+            if (!dragging && Math.abs(curX - startX) + Math.abs(curY - startY) > 5) {
+              dragging = true;
+            }
+            if (!dragging) return;
+
+            var left = Math.min(startX, curX);
+            var top = Math.min(startY, curY);
+            var width = Math.abs(curX - startX);
+            var height = Math.abs(curY - startY);
+            lastBox = { left: left, top: top, right: left + width, bottom: top + height };
+
+            if (graphMarqueeBox) {
+              graphMarqueeBox.style.display = 'block';
+              graphMarqueeBox.style.left = left + 'px';
+              graphMarqueeBox.style.top = top + 'px';
+              graphMarqueeBox.style.width = width + 'px';
+              graphMarqueeBox.style.height = height + 'px';
+            }
+
+            if (relatedGraphNodes) {
+              var hitSet = new Set(getOverlappingSlugs(lastBox));
+              relatedGraphNodes.querySelectorAll('.graph-node').forEach(function (nodeEl) {
+                var s = nodeEl.getAttribute('data-node-slug');
+                nodeEl.classList.toggle('is-multi-selected', baseSelection.has(s) || hitSet.has(s));
+              });
+            }
+          }
+
+          function onUp() {
+            document.removeEventListener('mousemove', onMove);
+            document.removeEventListener('mouseup', onUp);
+            if (graphMarqueeBox) graphMarqueeBox.style.display = 'none';
+
+            if (dragging && lastBox) {
+              graphSuppressNextSvgClick = true;
+              graphConnectSourceSlug = null;
+              graphSelectedEdge = null;
+              var nextSel = new Set(baseSelection);
+              getOverlappingSlugs(lastBox).forEach(function (s) { nextSel.add(s); });
+              graphMultiSelectedSlugs = nextSel;
+              renderRelatedGraphView();
+            }
+          }
+
+          document.addEventListener('mousemove', onMove);
+          document.addEventListener('mouseup', onUp);
+        });
+      }
+
       if (relatedGraphSvg) {
         relatedGraphSvg.addEventListener('click', function (e) {
+          if (graphSuppressNextSvgClick) {
+            graphSuppressNextSvgClick = false;
+            return;
+          }
           var edgeGroup = e.target.closest('.graph-edge-group');
           if (edgeGroup) {
             e.stopPropagation();
