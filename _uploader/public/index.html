@@ -11062,36 +11062,96 @@
       }
 
       function computeGraphAutoLayout(models, edges, stageWidth) {
-        var connectedSet = {};
-        edges.forEach(function (e) {
-          connectedSet[e.a] = true;
-          connectedSet[e.b] = true;
-        });
-
-        var connectedModels = models.filter(function (m) { return connectedSet[m.slug]; });
-        var isolatedModels = models.filter(function (m) { return !connectedSet[m.slug]; });
-
         var nodeW = 64;
         var nodeH = 64;
         var padX = 28;
         var padY = 28;
-        var cols = Math.max(4, Math.floor((stageWidth - padX * 2) / (nodeW + 26)));
+        var clusterGap = 36;
 
+        var modelSlugSet = {};
+        models.forEach(function (m) { modelSlugSet[m.slug] = true; });
+
+        var adj = {};
+        edges.forEach(function (e) {
+          if (!modelSlugSet[e.a] || !modelSlugSet[e.b]) return;
+          if (!adj[e.a]) adj[e.a] = [];
+          if (!adj[e.b]) adj[e.b] = [];
+          adj[e.a].push(e.b);
+          adj[e.b].push(e.a);
+        });
+
+        var visited = {};
+        var components = [];
+        var isolatedModels = [];
+
+        models.forEach(function (m) {
+          if (visited[m.slug]) return;
+          if (!adj[m.slug] || adj[m.slug].length === 0) {
+            visited[m.slug] = true;
+            isolatedModels.push(m);
+            return;
+          }
+          var queue = [m.slug];
+          var comp = [];
+          visited[m.slug] = true;
+          while (queue.length > 0) {
+            var cur = queue.shift();
+            comp.push(cur);
+            (adj[cur] || []).forEach(function (nbr) {
+              if (!visited[nbr]) {
+                visited[nbr] = true;
+                queue.push(nbr);
+              }
+            });
+          }
+          components.push(comp);
+        });
+
+        var boxes = components.map(function (comp) {
+          var k = comp.length;
+          var locals = [];
+          if (k === 2) {
+            locals.push({ slug: comp[0], x: 0, y: 0 });
+            locals.push({ slug: comp[1], x: 110, y: 0 });
+            return { w: 174, h: nodeH, locals: locals };
+          }
+          var r = Math.max(76, Math.ceil((k * 108) / (2 * Math.PI)));
+          comp.forEach(function (slug, idx) {
+            var angle = (2 * Math.PI * idx) / k - Math.PI / 2;
+            locals.push({
+              slug: slug,
+              x: Math.round(r + r * Math.cos(angle)),
+              y: Math.round(r + r * Math.sin(angle))
+            });
+          });
+          return { w: 2 * r + nodeW, h: 2 * r + nodeH, locals: locals };
+        });
+
+        var curX = padX;
         var curY = padY;
-        if (connectedModels.length > 0) {
-          var cx = Math.max(stageWidth / 2, 340);
-          var ringRadius = Math.max(120, Math.min(260, connectedModels.length * 18));
-          var cy = padY + ringRadius + nodeH / 2;
-          connectedModels.forEach(function (m, idx) {
-            var angle = (2 * Math.PI * idx) / connectedModels.length - Math.PI / 2;
-            graphNodePositions[m.slug] = {
-              x: Math.round(cx + ringRadius * Math.cos(angle) - nodeW / 2),
-              y: Math.round(cy + ringRadius * Math.sin(angle) - nodeH / 2)
+        var rowH = 0;
+
+        boxes.forEach(function (box) {
+          if (curX > padX && curX + box.w > stageWidth - padX) {
+            curX = padX;
+            curY += rowH + clusterGap;
+            rowH = 0;
+          }
+          box.locals.forEach(function (loc) {
+            graphNodePositions[loc.slug] = {
+              x: curX + loc.x,
+              y: curY + loc.y
             };
           });
-          curY = cy + ringRadius + nodeH + 36;
+          curX += box.w + clusterGap;
+          if (box.h > rowH) rowH = box.h;
+        });
+
+        if (boxes.length > 0) {
+          curY += rowH + clusterGap;
         }
 
+        var cols = Math.max(4, Math.floor((stageWidth - padX * 2) / (nodeW + 26)));
         isolatedModels.forEach(function (m, idx) {
           var col = idx % cols;
           var row = Math.floor(idx / cols);
