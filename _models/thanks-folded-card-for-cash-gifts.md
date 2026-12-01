@@ -12,9 +12,11 @@ tagline: "This is sized to fit US bank notes. It fits inside the pictured cash e
 shortname: "thanks-folded-card-for-cash-gifts"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:22:32.626Z"
 thumbnail_image: "/images/models/thanks-folded-card-for-cash-gifts/3d-model-thanks-folded-card-for-cash-gifts-thumb.webp"
 cover_image: "/images/models/thanks-folded-card-for-cash-gifts/3d-model-thanks-folded-card-for-cash-gifts-main.webp"
 gallery_images: []
@@ -52,6 +54,11 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "thanks-gift-card-holder-folded-card-3-x5"
+  - "thanks-folded-card-3-x5"
+  - "make-your-own-table-tents-custom-folded-signs"
+  - "stripes-thank-you-folded-card-3-x5"
 products:
   - name: "Envelopes"
     url: "https://amzn.to/3GPkdDD"

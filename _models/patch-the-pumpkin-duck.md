@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:06:18.591Z"
+updated_at: "2026-12-01T01:21:51.972Z"
 thumbnail_image: "/images/models/patch-the-pumpkin-duck/3d-model-patch-the-pumpkin-duck-thumb.webp"
 cover_image: "/images/models/patch-the-pumpkin-duck/3d-model-patch-the-pumpkin-duck-main.webp"
 gallery_images: []
@@ -46,6 +46,8 @@ youtube_videos:
 youtube_id: "4XcHzY97t9o"
 related_models:
   - "cute-fall-pumpkins-with-vine"
+  - "mini-pumpkins"
+  - "articulated-kawaii-pumpkin"
 ---
 Meet Patch, the pumpkin duck! Collect Patch and the other themed ducks from my Ducks collection!
 

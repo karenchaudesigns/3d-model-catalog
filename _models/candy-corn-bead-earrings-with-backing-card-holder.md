@@ -12,9 +12,11 @@ tagline: "Design your own Halloween earrings with the fun size and queen size ca
 shortname: "candy-corn-bead-earrings-with-backing-card-holder"
 category: "seasonal"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:12:43.233Z"
 thumbnail_image: "/images/models/candy-corn-bead-earrings-with-backing-card-holder/3d-model-candy-corn-bead-earrings-with-backing-card-holder-thumb.webp"
 cover_image: "/images/models/candy-corn-bead-earrings-with-backing-card-holder/3d-model-candy-corn-bead-earrings-with-backing-card-holder-main.webp"
 gallery_images:
@@ -63,6 +65,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "pony-bead"
 ---
 Have some fun this Halloween season with some candy corn earrings!
 

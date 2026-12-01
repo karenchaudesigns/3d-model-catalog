@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:40:18.091Z"
-updated_at: "2026-11-30T23:55:10.847Z"
+updated_at: "2026-12-01T01:16:27.126Z"
 thumbnail_image: "/images/models/easter-bunny-duck-holding-an-egg/3d-model-easter-bunny-duck-holding-an-egg-thumb.webp"
 cover_image: "/images/models/easter-bunny-duck-holding-an-egg/3d-model-easter-bunny-duck-holding-an-egg-main.webp"
 gallery_images:
@@ -52,5 +52,7 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "cute-little-hatching-duck"
 ---
 

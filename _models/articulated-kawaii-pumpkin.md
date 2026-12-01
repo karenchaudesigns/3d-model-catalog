@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:05:05.744Z"
+updated_at: "2026-12-01T01:21:51.969Z"
 thumbnail_image: "/images/models/articulated-kawaii-pumpkin/3d-model-articulated-kawaii-pumpkin-thumb.webp"
 cover_image: "/images/models/articulated-kawaii-pumpkin/3d-model-articulated-kawaii-pumpkin-main.webp"
 gallery_images: []
@@ -36,6 +36,9 @@ youtube_id: ""
 related_models:
   - "articulated-kawaii-ghosts"
   - "articulated-kawaii-candy-corn"
+  - "mini-pumpkins"
+  - "cute-fall-pumpkins-with-vine"
+  - "patch-the-pumpkin-duck"
 products:
   - name: "Keychain with clips"
     url: "https://amzn.to/45NMF2P"

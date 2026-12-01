@@ -12,9 +12,11 @@ tagline: "Quick vase mode heart-shaped box to hold some sweets or small gifts!"
 shortname: "vase-mode-heart-shaped-boxes"
 category: "seasonal"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:15:49.203Z"
 thumbnail_image: "/images/models/vase-mode-heart-shaped-boxes/3d-model-vase-mode-heart-shaped-boxes-thumb.webp"
 cover_image: "/images/models/vase-mode-heart-shaped-boxes/3d-model-vase-mode-heart-shaped-boxes-main.webp"
 gallery_images:
@@ -53,6 +55,10 @@ youtube_shorts:
 youtube_videos:
   - "KyLwzzhmVkU"
 youtube_id: "YWam7AkHSxg"
+related_models:
+  - "cute-valentine-s-day-heart-candy-box"
+  - "heart-shaped-candy-cups-spiral-vase-mode"
+  - "heart-shaped-chocolate-candies"
 ---
 ### Demos
 

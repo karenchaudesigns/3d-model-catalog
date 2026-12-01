@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:21:51.967Z"
 thumbnail_image: "/images/models/mini-pumpkins/3d-model-mini-pumpkins-thumb.webp"
 cover_image: "/images/models/mini-pumpkins/3d-model-mini-pumpkins-main.webp"
 gallery_images:
@@ -48,6 +48,10 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "articulated-kawaii-pumpkin"
+  - "cute-fall-pumpkins-with-vine"
+  - "patch-the-pumpkin-duck"
 ---
 Decorate your space for the season with these cute mini pumpkins!
 

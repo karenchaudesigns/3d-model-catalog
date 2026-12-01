@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T20:49:30.126Z"
-updated_at: "2026-11-30T23:55:10.852Z"
+updated_at: "2026-12-01T01:18:09.412Z"
 thumbnail_image: "/images/models/cute-little-ski-duck/3d-model-cute-little-ski-duck-thumb.webp"
 cover_image: "/images/models/cute-little-ski-duck/3d-model-cute-little-ski-duck-main.webp"
 gallery_images:
@@ -53,6 +53,9 @@ youtube_shorts:
   - "p6xyW5f8zE0"
 youtube_videos: []
 youtube_id: "p6xyW5f8zE0"
+related_models:
+  - "cute-little-snowduck"
+  - "cozy-duck"
 ---
 Some ducks are going fast and some are in pizza position to slow down. Careful not to have them tumble! 😂
 

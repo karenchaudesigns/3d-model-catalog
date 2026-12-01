@@ -12,9 +12,11 @@ tagline: "Celebrate the Mid-Autumn Festival (aka Moon Festival), a Chinese holid
 shortname: "mooncake-coasters"
 category: "seasonal"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:21:17.244Z"
 thumbnail_image: "/images/models/mooncake-coasters/3d-model-mooncake-coasters-thumb.webp"
 cover_image: "/images/models/mooncake-coasters/3d-model-mooncake-coasters-main.webp"
 gallery_images:
@@ -51,6 +53,8 @@ youtube_shorts:
   - "7RbfplRf3gQ"
 youtube_videos: []
 youtube_id: "Tzk3KVVlH4A"
+related_models:
+  - "tray"
 ---
 Celebrate the Mid-Autumn Festival, a Chinese holiday I like to call "Moon Cake Day" with these coaster designs inspired by the designs on mooncakes!
 Remix the templates to create your own traditional mooncake designs or get creative and come up with a non-traditional design!

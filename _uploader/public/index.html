@@ -2879,37 +2879,53 @@
     /* Related Models Graph View */
     .graph-view-container {
       display: none;
+      position: relative;
       flex-direction: column;
-      gap: 0.75rem;
     }
 
     .graph-view-container.is-visible {
       display: flex;
     }
 
-    .graph-toolbar {
+    .graph-floating-panel {
+      position: absolute;
+      top: 12px;
+      right: 20px;
+      z-index: 20;
+      width: 235px;
+      max-height: calc(100% - 24px);
+      overflow-y: auto;
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 0.75rem;
+      flex-direction: column;
+      gap: 0.55rem;
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-md);
-      padding: 0.7rem 1rem;
-      box-shadow: var(--shadow-card);
+      padding: 0.75rem;
+      box-shadow: 0 8px 24px hsla(24, 20%, 14%, 0.16);
+      backdrop-filter: blur(8px);
     }
 
-    .graph-toolbar-left,
-    .graph-toolbar-right {
+    .graph-floating-section {
       display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.55rem;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .graph-floating-panel .catalog-filter-chip {
+      width: 100%;
+      justify-content: flex-start;
+    }
+
+    .graph-floating-panel .btn-catalog-action,
+    .graph-floating-panel .btn-ghost {
+      width: 100%;
+      text-align: center;
     }
 
     .graph-hint {
-      font-size: 0.78rem;
+      font-size: 0.72rem;
+      line-height: 1.35;
       color: var(--text-secondary);
     }
 
@@ -2917,10 +2933,11 @@
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      padding: 0.22rem 0.65rem;
-      border-radius: 999px;
-      font-size: 0.74rem;
+      padding: 0.3rem 0.55rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.72rem;
       font-weight: 700;
+      line-height: 1.3;
       background: var(--accent-soft);
       color: var(--accent-terracotta);
       border: 1px solid var(--accent-terracotta);
@@ -2928,15 +2945,10 @@
 
     .graph-edge-inspector {
       display: none;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      background: var(--bg-surface);
-      border: 1.5px solid var(--accent-terracotta);
-      border-radius: var(--radius-md);
-      padding: 0.65rem 1rem;
-      box-shadow: var(--shadow-card);
+      flex-direction: column;
+      gap: 0.5rem;
+      padding-top: 0.55rem;
+      border-top: 1px solid var(--border-subtle);
     }
 
     .graph-edge-inspector.is-visible {
@@ -2944,16 +2956,29 @@
     }
 
     .graph-edge-title {
-      font-size: 0.84rem;
+      font-size: 0.76rem;
       font-weight: 700;
       color: var(--text-primary);
+      word-break: break-word;
     }
 
     .graph-edge-actions {
       display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.5rem;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .graph-edge-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+    }
+
+    .graph-edge-field .catalog-select-control {
+      width: 100%;
+      min-width: 0;
     }
 
     .graph-canvas-wrap {
@@ -5791,12 +5816,17 @@
 
       <!-- View 4: Related Models Graph View -->
       <div class="graph-view-container" id="existing-models-graph-view">
-        <div class="graph-toolbar">
-          <div class="graph-toolbar-left">
-            <span class="graph-hint">Click 2 models to link, or use Shift+click / Multi-Select to link all combinations in a group. Drag to arrange. Click any line to delete or reassign.</span>
-            <span class="graph-connect-pill" id="graph-connect-status" style="display:none;"></span>
+        <div class="graph-canvas-wrap" id="related-graph-canvas-wrap">
+          <div class="graph-stage" id="related-graph-stage">
+            <svg id="related-graph-svg"></svg>
+            <div class="graph-nodes-layer" id="related-graph-nodes"></div>
           </div>
-          <div class="graph-toolbar-right">
+        </div>
+
+        <aside class="graph-floating-panel" aria-label="Graph controls">
+          <div class="graph-floating-section">
+            <span class="graph-hint">Click 2 models to link, or Shift+click / Multi-Select to link a group. Drag to move. Click a line to edit.</span>
+            <span class="graph-connect-pill" id="graph-connect-status" style="display:none;"></span>
             <label class="catalog-filter-chip" style="padding:0.25rem 0.6rem;font-size:0.78rem;" title="Select multiple models and link all combinations between them">
               <input type="checkbox" id="chk-graph-multiselect">
               <span>Multi-Select</span>
@@ -5810,31 +5840,24 @@
             <button type="button" class="btn-catalog-action" id="btn-graph-autolayout">Auto-Layout</button>
             <span class="links-table-status" id="graph-view-status" aria-live="polite"></span>
           </div>
-        </div>
 
-        <div class="graph-edge-inspector" id="graph-edge-inspector">
-          <div class="graph-edge-title" id="graph-edge-label">Connection</div>
-          <div class="graph-edge-actions">
-            <label style="font-size:0.76rem;color:var(--text-secondary);display:flex;align-items:center;gap:0.35rem;">
-              <span>Keep:</span>
-              <select class="catalog-select-control" id="graph-reassign-anchor" aria-label="Model to keep when reassigning"></select>
-            </label>
-            <label style="font-size:0.76rem;color:var(--text-secondary);display:flex;align-items:center;gap:0.35rem;">
-              <span>Reassign to:</span>
-              <select class="catalog-select-control" id="graph-reassign-target" aria-label="New related model"></select>
-            </label>
-            <button type="button" class="btn-catalog-action" id="btn-graph-reassign-edge">Reassign</button>
-            <button type="button" class="btn-catalog-action" id="btn-graph-delete-edge" style="border-color:var(--danger);color:var(--danger);">Delete Connection</button>
-            <button type="button" class="btn-ghost" id="btn-graph-close-inspector" style="padding:0.25rem 0.55rem;font-size:0.76rem;">Done</button>
+          <div class="graph-edge-inspector" id="graph-edge-inspector">
+            <div class="graph-edge-title" id="graph-edge-label">Connection</div>
+            <div class="graph-edge-actions">
+              <label class="graph-edge-field">
+                <span>Keep:</span>
+                <select class="catalog-select-control" id="graph-reassign-anchor" aria-label="Model to keep when reassigning"></select>
+              </label>
+              <label class="graph-edge-field">
+                <span>Reassign to:</span>
+                <select class="catalog-select-control" id="graph-reassign-target" aria-label="New related model"></select>
+              </label>
+              <button type="button" class="btn-catalog-action" id="btn-graph-reassign-edge">Reassign</button>
+              <button type="button" class="btn-catalog-action" id="btn-graph-delete-edge" style="border-color:var(--danger);color:var(--danger);">Delete Connection</button>
+              <button type="button" class="btn-ghost" id="btn-graph-close-inspector" style="padding:0.25rem 0.55rem;font-size:0.76rem;">Done</button>
+            </div>
           </div>
-        </div>
-
-        <div class="graph-canvas-wrap" id="related-graph-canvas-wrap">
-          <div class="graph-stage" id="related-graph-stage">
-            <svg id="related-graph-svg"></svg>
-            <div class="graph-nodes-layer" id="related-graph-nodes"></div>
-          </div>
-        </div>
+        </aside>
       </div>
     </section>
 

@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:05:57.408Z"
-updated_at: "2026-11-30T23:55:10.848Z"
+updated_at: "2026-12-01T01:24:05.971Z"
 thumbnail_image: "/images/models/cute-little-duck-carolers/3d-model-cute-little-duck-carolers-thumb.webp"
 cover_image: "/images/models/cute-little-duck-carolers/3d-model-cute-little-duck-carolers-main.webp"
 gallery_images:
@@ -52,5 +52,10 @@ youtube_shorts:
   - "AJwvkWHEBEE"
 youtube_videos: []
 youtube_id: "AJwvkWHEBEE"
+related_models:
+  - "cute-little-duck-in-a-fir-tree"
+  - "cute-little-santa-duck"
+  - "cute-little-gingerbread-ducks"
+  - "cute-little-reinduck"
 ---
 I spent so much time on sculpting and tweaking this model, but it's possibly the cutest thing I've designed 😍 Print a plate of these cute little duck carolers to enjoy and share with your friends and family this Christmas season!

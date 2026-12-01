@@ -12,9 +12,11 @@ tagline: "Quick and easy folded thank you card"
 shortname: "thanks-folded-card-3-x5"
 category: "gifts-decor"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:22:32.628Z"
 thumbnail_image: "/images/models/thanks-folded-card-3-x5/3d-model-thanks-folded-card-3-x5-thumb.webp"
 cover_image: "/images/models/thanks-folded-card-3-x5/3d-model-thanks-folded-card-3-x5-main.webp"
 gallery_images: []
@@ -50,6 +52,11 @@ youtube_shorts:
   - "wKnjLmHnII4"
 youtube_videos: []
 youtube_id: "cWQCwPIHMRM"
+related_models:
+  - "thanks-gift-card-holder-folded-card-3-x5"
+  - "thanks-folded-card-for-cash-gifts"
+  - "make-your-own-table-tents-custom-folded-signs"
+  - "stripes-thank-you-folded-card-3-x5"
 ---
 This is a folded thank you card (folded size: 3"x5") with "thanks" on the front of it.
 

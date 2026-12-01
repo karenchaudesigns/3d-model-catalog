@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T19:49:30.840Z"
-updated_at: "2026-11-30T23:55:10.858Z"
+updated_at: "2026-12-01T01:24:05.975Z"
 thumbnail_image: "/images/models/cute-little-reinduck/3d-model-cute-little-reinduck-thumb.webp"
 cover_image: "/images/models/cute-little-reinduck/3d-model-cute-little-reinduck-main.webp"
 gallery_images:
@@ -50,6 +50,11 @@ youtube_shorts:
   - "Ik9mAcRnCVc"
 youtube_videos: []
 youtube_id: "Ik9mAcRnCVc"
+related_models:
+  - "cute-little-duck-in-a-fir-tree"
+  - "cute-little-duck-carolers"
+  - "cute-little-santa-duck"
+  - "cute-little-gingerbread-ducks"
 ---
 This reindeer-duck hybrid is easy to print – enjoy! 🦌🦆
 

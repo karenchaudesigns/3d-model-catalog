@@ -12,9 +12,11 @@ tagline: "Cut out a pin mounting slot in your model using the provided model as 
 shortname: "glueless-pin-mounting-slot"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:23:02.047Z"
 thumbnail_image: "/images/models/glueless-pin-mounting-slot/3d-model-glueless-pin-mounting-slot-thumb.webp"
 cover_image: "/images/models/glueless-pin-mounting-slot/3d-model-glueless-pin-mounting-slot-main.webp"
 gallery_images:
@@ -47,6 +49,10 @@ youtube_shorts:
 youtube_videos:
   - "xV2IVZjPh_g"
 youtube_id: "pcu7eJo32qg"
+related_models:
+  - "glizzy-the-hotdog-lizard"
+  - "kawaii-pepper-pin-and-box"
+  - "kawaii-cute-mountain-box-pin"
 ---
 If you attended 3DPrintopia 2024, MRRF 2024, or MRRF 2025, I may have given you a pin that I made with this glueless pin mounting slot design!
 

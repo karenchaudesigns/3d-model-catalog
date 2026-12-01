@@ -12,9 +12,11 @@ tagline: "Easily hang your brushes with bristles down -- great for drying, stori
 shortname: "6-slot-paint-brush-rack-with-drip-tray"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:22:15.172Z"
 thumbnail_image: "/images/models/6-slot-paint-brush-rack-with-drip-tray/3d-model-6-slot-paint-brush-rack-with-drip-tray-thumb.webp"
 cover_image: "/images/models/6-slot-paint-brush-rack-with-drip-tray/3d-model-6-slot-paint-brush-rack-with-drip-tray-main.webp"
 gallery_images:
@@ -45,6 +47,10 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "paint-brush-rack"
+  - "graduated-paint-brush-racks"
+  - "paint-brush-holder-compatible-with-gridfinity"
 products:
   - name: "6pc brush set"
     description: "Fits this 6-pc set of acrylic/oil/watercolor brushes"

@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:23:02.049Z"
 thumbnail_image: "/images/models/glizzy-the-hotdog-lizard/3d-model-glizzy-the-hotdog-lizard-thumb.webp"
 cover_image: "/images/models/glizzy-the-hotdog-lizard/3d-model-glizzy-the-hotdog-lizard-main.webp"
 gallery_images:
@@ -80,6 +80,10 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "glueless-pin-mounting-slot"
+  - "kawaii-pepper-pin-and-box"
+  - "kawaii-cute-mountain-box-pin"
 ---
 This is Glizzy the Hotdog Lizard – learn more about Glizzy on [https://www.karenchaudesigns.com/3d/glizzy](https://www.karenchaudesigns.com/3d/glizzy)
 

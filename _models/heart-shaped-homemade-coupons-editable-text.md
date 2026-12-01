@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:13:10.821Z"
 thumbnail_image: "/images/models/heart-shaped-homemade-coupons-editable-text/3d-model-heart-shaped-homemade-coupons-editable-text-thumb.webp"
 cover_image: "/images/models/heart-shaped-homemade-coupons-editable-text/3d-model-heart-shaped-homemade-coupons-editable-text-main.webp"
 gallery_images:
@@ -50,6 +50,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "cute-valentine-s-day-heart-candy-box"
 ---
 I've created a starter set of coupons that are ready to print.
 

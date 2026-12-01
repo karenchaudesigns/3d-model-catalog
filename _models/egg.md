@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:20:45.961Z"
 thumbnail_image: "/images/models/egg/3d-model-egg-thumb.webp"
 cover_image: "/images/models/egg/3d-model-egg-main.webp"
 gallery_images:
@@ -42,6 +42,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "decorative-egg-w-swirl-tpu-squeaky-toy-decor"
 ---
 This is a model of an egg with a flat bottom so that it can be displayed upright on a flat surface easily.
 

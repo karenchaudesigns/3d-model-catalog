@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:06:18.590Z"
+updated_at: "2026-12-01T01:21:51.971Z"
 thumbnail_image: "/images/models/cute-fall-pumpkins-with-vine/3d-model-cute-fall-pumpkins-with-vine-thumb.webp"
 cover_image: "/images/models/cute-fall-pumpkins-with-vine/3d-model-cute-fall-pumpkins-with-vine-main.webp"
 gallery_images:
@@ -42,6 +42,8 @@ youtube_videos:
 youtube_id: "4XcHzY97t9o"
 related_models:
   - "patch-the-pumpkin-duck"
+  - "mini-pumpkins"
+  - "articulated-kawaii-pumpkin"
 products:
   - name: "Magnets"
     url: "https://amzn.to/3Pw5kLD"

@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:20:45.959Z"
 thumbnail_image: "/images/models/decorative-egg-w-swirl-tpu-squeaky-toy-decor/3d-model-decorative-egg-w-swirl-tpu-squeaky-toy-decor-thumb.webp"
 cover_image: "/images/models/decorative-egg-w-swirl-tpu-squeaky-toy-decor/3d-model-decorative-egg-w-swirl-tpu-squeaky-toy-decor-main.webp"
 gallery_images:
@@ -48,6 +48,8 @@ youtube_shorts:
   - "2k7TiuB70eQ"
 youtube_videos: []
 youtube_id: "2k7TiuB70eQ"
+related_models:
+  - "egg"
 ---
 This is a model of an egg with a decorative twist! With its 24 swirls from the top to the bottom, it stands with a stylized design ready to decorate your mantel, desk or party table!
 

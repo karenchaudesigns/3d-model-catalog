@@ -12,9 +12,11 @@ tagline: "This design is inspired by mini cupcake liners (aka baking cups/liners
 shortname: "heart-shaped-candy-cups-spiral-vase-mode"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:15:49.200Z"
 thumbnail_image: "/images/models/heart-shaped-candy-cups-spiral-vase-mode/3d-model-heart-shaped-candy-cups-spiral-vase-mode-thumb.webp"
 cover_image: "/images/models/heart-shaped-candy-cups-spiral-vase-mode/3d-model-heart-shaped-candy-cups-spiral-vase-mode-main.webp"
 gallery_images:
@@ -55,6 +57,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "heart-shaped-chocolate-candies"
+  - "vase-mode-heart-shaped-boxes"
 ---
 This design is inspired by mini cupcake liners (aka baking cups/liners, candy cups) that come in a box of chocolates.
 

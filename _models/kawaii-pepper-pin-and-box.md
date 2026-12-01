@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: true
 hidden: false
 created_at: "2026-11-30T23:33:15.364Z"
-updated_at: "2026-12-01T00:23:44.029Z"
+updated_at: "2026-12-01T01:23:02.051Z"
 thumbnail_image: "/images/models/kawaii-pepper-pin-and-box/3d-model-kawaii-pepper-pin-and-box-thumb.webp"
 cover_image: "/images/models/kawaii-pepper-pin-and-box/3d-model-kawaii-pepper-pin-and-box-main.webp"
 gallery_images:
@@ -51,6 +51,8 @@ youtube_videos: []
 youtube_id: "TR5qS8iJEvg"
 related_models:
   - "kawaii-cute-mountain-box-pin"
+  - "glueless-pin-mounting-slot"
+  - "glizzy-the-hotdog-lizard"
 ---
 As seen at MRRF 2026!
 

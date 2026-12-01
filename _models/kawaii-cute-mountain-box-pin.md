@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: true
 hidden: false
 created_at: "2026-11-30T23:10:04.798Z"
-updated_at: "2026-12-01T00:23:44.027Z"
+updated_at: "2026-12-01T01:23:02.053Z"
 thumbnail_image: "/images/models/kawaii-cute-mountain-box-pin/3d-model-kawaii-cute-mountain-box-pin-thumb.webp"
 cover_image: "/images/models/kawaii-cute-mountain-box-pin/3d-model-kawaii-cute-mountain-box-pin-main.webp"
 gallery_images:
@@ -55,6 +55,8 @@ youtube_videos: []
 youtube_id: ""
 related_models:
   - "kawaii-pepper-pin-and-box"
+  - "glueless-pin-mounting-slot"
+  - "glizzy-the-hotdog-lizard"
 ---
 Boxes
 Cute container to hold little gifts or trinkets

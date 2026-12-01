@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T20:00:39.853Z"
-updated_at: "2026-11-30T23:53:37.333Z"
+updated_at: "2026-12-01T01:18:09.414Z"
 thumbnail_image: "/images/models/cozy-duck/3d-model-cozy-duck-thumb.webp"
 cover_image: "/images/models/cozy-duck/3d-model-cozy-duck-main.webp"
 gallery_images:
@@ -56,6 +56,9 @@ youtube_shorts:
   - "u-DcGXHardo"
 youtube_videos: []
 youtube_id: "u-DcGXHardo"
+related_models:
+  - "cute-little-snowduck"
+  - "cute-little-ski-duck"
 ---
 I sculpted this duck for my 12 Days of Christmas series, where I'm challenging myself to design cute little ducks to spark joy this season ✨
 

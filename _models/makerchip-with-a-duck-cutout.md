@@ -12,9 +12,11 @@ tagline: "Multipurpose MakerChip! Print Baby Ducks at 15mm tall to snap in! Use 
 shortname: "makerchip-with-a-duck-cutout"
 category: "useful-prints"
 fan_favorite: true
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:13:35.429Z"
 thumbnail_image: "/images/models/makerchip-with-a-duck-cutout/3d-model-makerchip-with-a-duck-cutout-thumb.webp"
 cover_image: "/images/models/makerchip-with-a-duck-cutout/3d-model-makerchip-with-a-duck-cutout-main.webp"
 gallery_images:
@@ -55,6 +57,8 @@ youtube_shorts:
   - "ODT0deDvtCw"
 youtube_videos: []
 youtube_id: "ODT0deDvtCw"
+related_models:
+  - "giant-poker-chip-makerchip-box-w-insert"
 ---
 I made these MakerChips with a duck cutout that fit 15mm tall [Baby Ducks](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home)
 

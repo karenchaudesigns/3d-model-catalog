@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:16:50.738Z"
 thumbnail_image: "/images/models/tpu-squeaky-toy-jellied-cranberry-sauce/3d-model-tpu-squeaky-toy-jellied-cranberry-sauce-thumb.webp"
 cover_image: "/images/models/tpu-squeaky-toy-jellied-cranberry-sauce/3d-model-tpu-squeaky-toy-jellied-cranberry-sauce-main.webp"
 gallery_images:
@@ -56,6 +56,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "jellied-cranberry-sauce-tealight-lamp-cover"
+  - "tin-can-pencil-cup-vase"
 ---
 ### 3 sizes available: small (50%), medium (75%), large (100%)
 

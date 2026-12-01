@@ -12,9 +12,11 @@ tagline: "Classiest way to include AAA batteries as a gift. Basic and ribbon-com
 shortname: "boxes-style-b"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:14:46.110Z"
 thumbnail_image: "/images/models/boxes-style-b/3d-model-boxes-style-b-thumb.webp"
 cover_image: "/images/models/boxes-style-b/3d-model-boxes-style-b-main.webp"
 gallery_images: []
@@ -37,6 +39,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "boxes-style-a"
+  - "boxes-style-c"
 products:
   - name: "1/4\" ribbon"
     url: "https://amzn.to/47S6IOS](https://amzn.to/47S6IOS"

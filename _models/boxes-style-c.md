@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:14:46.113Z"
 thumbnail_image: "/images/models/boxes-style-c/3d-model-boxes-style-c-thumb.webp"
 cover_image: "/images/models/boxes-style-c/3d-model-boxes-style-c-main.webp"
 gallery_images: []
@@ -38,6 +38,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "boxes-style-b"
+  - "boxes-style-a"
 products:
   - name: "1/4\" ribbon"
     url: "https://amzn.to/47S6IOS](https://amzn.to/47S6IOS"

@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:06:00.081Z"
+updated_at: "2026-12-01T01:17:22.351Z"
 thumbnail_image: "/images/models/washi-tape-holder-travel-stationery-organizer/3d-model-washi-tape-holder-travel-stationery-organizer-thumb.webp"
 cover_image: "/images/models/washi-tape-holder-travel-stationery-organizer/3d-model-washi-tape-holder-travel-stationery-organizer-main.webp"
 gallery_images:
@@ -42,6 +42,7 @@ youtube_videos: []
 youtube_id: ""
 related_models:
   - "washi-tape-tool"
+  - "highlighter-tape-holder-with-screw-on-lid"
 ---
 *Keep your washi tape organized at your desk and on the go!*
 

@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:15:29.753Z"
 thumbnail_image: "/images/models/friendship-bracelet-making-kit/3d-model-friendship-bracelet-making-kit-thumb.webp"
 cover_image: "/images/models/friendship-bracelet-making-kit/3d-model-friendship-bracelet-making-kit-main.webp"
 gallery_images:
@@ -56,6 +56,10 @@ youtube_shorts:
 youtube_videos:
   - "kWQ345mqXp8"
 youtube_id: "x9BTFuRO6GQ"
+related_models:
+  - "craft-tweezers"
+  - "pony-bead"
+  - "beedle-the-original-3d-printed-beading-needle"
 products:
   - name: "1mm elastic cord"
     url: "https://amzn.to/3tzrG6z"

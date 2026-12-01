@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T19:27:52.124Z"
-updated_at: "2026-11-30T23:58:29.891Z"
+updated_at: "2026-12-01T01:18:09.410Z"
 thumbnail_image: "/images/models/cute-little-snowduck/3d-model-cute-little-snowduck-thumb.webp"
 cover_image: "/images/models/cute-little-snowduck/3d-model-cute-little-snowduck-main.webp"
 gallery_images:
@@ -64,5 +64,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "cute-little-ski-duck"
+  - "cozy-duck"
 ---
 This snowman-duck hybrid is easy to print – enjoy! ⛄❄️

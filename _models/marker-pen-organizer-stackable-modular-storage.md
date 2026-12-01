@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:12:54.937Z"
 thumbnail_image: "/images/models/marker-pen-organizer-stackable-modular-storage/3d-model-marker-pen-organizer-stackable-modular-storage-thumb.webp"
 cover_image: "/images/models/marker-pen-organizer-stackable-modular-storage/3d-model-marker-pen-organizer-stackable-modular-storage-main.webp"
 gallery_images:
@@ -70,6 +70,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "mail-organizer-desktop-letter-sorter"
 ---
 Are your markers and pens cluttering your workspace?
 Print these organizers to store them beautifully while having convenient access to them!

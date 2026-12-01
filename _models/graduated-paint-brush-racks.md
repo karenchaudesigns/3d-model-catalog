@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:05:42.023Z"
+updated_at: "2026-12-01T01:22:15.175Z"
 thumbnail_image: "/images/models/graduated-paint-brush-racks/3d-model-graduated-paint-brush-racks-thumb.webp"
 cover_image: "/images/models/graduated-paint-brush-racks/3d-model-graduated-paint-brush-racks-main.webp"
 gallery_images:
@@ -48,6 +48,7 @@ youtube_id: "JabHbpX0kOc"
 related_models:
   - "paint-brush-holder-compatible-with-gridfinity"
   - "paint-brush-rack"
+  - "6-slot-paint-brush-rack-with-drip-tray"
 ---
 I designed this paint brush rack so that I can hang my brushes bristles side down so they can dry properly and prevent water deteriorating the glue in the ferrule.
 

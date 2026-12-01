@@ -12,9 +12,11 @@ tagline: "2 fit options; Designed to hold 6 heart display stands for a quick & c
 shortname: "gift-box"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:13:23.892Z"
 thumbnail_image: "/images/models/gift-box/3d-model-gift-box-thumb.webp"
 cover_image: "/images/models/gift-box/3d-model-gift-box-main.webp"
 gallery_images: []
@@ -36,6 +38,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "heart-display-stand"
 ---
 This box is designed to hold 6 pieces of the heart display stand for a quick and cute FUNctional 3D printed gift set!
 

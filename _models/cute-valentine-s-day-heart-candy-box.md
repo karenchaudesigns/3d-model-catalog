@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:13:10.823Z"
 thumbnail_image: "/images/models/cute-valentine-s-day-heart-candy-box/3d-model-cute-valentine-s-day-heart-candy-box-thumb.webp"
 cover_image: "/images/models/cute-valentine-s-day-heart-candy-box/3d-model-cute-valentine-s-day-heart-candy-box-main.webp"
 gallery_images:
@@ -53,6 +53,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "vase-mode-heart-shaped-boxes"
+  - "heart-shaped-homemade-coupons-editable-text"
 ---
 **11 ready-to-print phrases!**
 

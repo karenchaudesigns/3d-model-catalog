@@ -12,9 +12,11 @@ tagline: "Screw-on lid for compartment to keep small accessories -- great for ad
 shortname: "highlighter-tape-holder-with-screw-on-lid"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:17:22.349Z"
 thumbnail_image: "/images/models/highlighter-tape-holder-with-screw-on-lid/3d-model-highlighter-tape-holder-with-screw-on-lid-thumb.webp"
 cover_image: "/images/models/highlighter-tape-holder-with-screw-on-lid/3d-model-highlighter-tape-holder-with-screw-on-lid-main.webp"
 gallery_images: []
@@ -55,6 +57,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "washi-tape-holder-travel-stationery-organizer"
 ---
 Keep your tape organized at your desk and on the go!
 

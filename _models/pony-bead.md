@@ -12,9 +12,11 @@ tagline: "Pony beads are great for kids crafting activities! Print them as filam
 shortname: "pony-bead"
 category: "useful-prints"
 fan_favorite: true
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:15:29.755Z"
 thumbnail_image: "/images/models/pony-bead/3d-model-pony-bead-thumb.webp"
 cover_image: "/images/models/pony-bead/3d-model-pony-bead-main.webp"
 gallery_images:
@@ -43,6 +45,11 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "candy-corn-bead-earrings-with-backing-card-holder"
+  - "craft-tweezers"
+  - "friendship-bracelet-making-kit"
+  - "beedle-the-original-3d-printed-beading-needle"
 ---
 ### Recommended Print Settings
 

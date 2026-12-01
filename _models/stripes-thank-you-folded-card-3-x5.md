@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:50:39.315Z"
-updated_at: "2026-11-30T22:50:39.315Z"
+updated_at: "2026-12-01T01:22:32.630Z"
 thumbnail_image: "/images/models/stripes-thank-you-folded-card-3-x5/3d-model-stripes-thank-you-folded-card-3-x5-thumb.webp"
 cover_image: "/images/models/stripes-thank-you-folded-card-3-x5/3d-model-stripes-thank-you-folded-card-3-x5-main.webp"
 gallery_images: []
@@ -45,6 +45,11 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "thanks-gift-card-holder-folded-card-3-x5"
+  - "thanks-folded-card-for-cash-gifts"
+  - "thanks-folded-card-3-x5"
+  - "make-your-own-table-tents-custom-folded-signs"
 ---
 This is a folded thank you card (folded size: 3"x5") with "THANK YOU" and horizontal stripes on the front of it.
 

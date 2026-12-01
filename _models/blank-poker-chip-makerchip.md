@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:13:49.470Z"
 thumbnail_image: "/images/models/blank-poker-chip-makerchip/3d-model-blank-poker-chip-makerchip-thumb.webp"
 cover_image: "/images/models/blank-poker-chip-makerchip/3d-model-blank-poker-chip-makerchip-main.webp"
 gallery_images: []
@@ -57,6 +57,8 @@ youtube_shorts:
   - "NhM4bzMiG7w"
 youtube_videos: []
 youtube_id: "NhM4bzMiG7w"
+related_models:
+  - "giant-poker-chip-makerchip-box-w-insert"
 products:
   - name: "1\" labels"
     url: "https://amzn.to/3V1Tziw"

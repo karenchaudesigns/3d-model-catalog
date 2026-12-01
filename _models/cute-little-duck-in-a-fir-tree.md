@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T19:55:02.494Z"
-updated_at: "2026-11-30T23:55:10.856Z"
+updated_at: "2026-12-01T01:24:05.969Z"
 thumbnail_image: "/images/models/cute-little-duck-in-a-fir-tree/3d-model-cute-little-duck-in-a-fir-tree-thumb.webp"
 cover_image: "/images/models/cute-little-duck-in-a-fir-tree/3d-model-cute-little-duck-in-a-fir-tree-main.webp"
 gallery_images:
@@ -53,6 +53,11 @@ youtube_shorts:
   - "uvre837ITfI"
 youtube_videos: []
 youtube_id: "uvre837ITfI"
+related_models:
+  - "cute-little-duck-carolers"
+  - "cute-little-santa-duck"
+  - "cute-little-gingerbread-ducks"
+  - "cute-little-reinduck"
 ---
 On the first day of Christmas, my printer printed me…
 ✨a cute little duck in a fir tree! 🎄

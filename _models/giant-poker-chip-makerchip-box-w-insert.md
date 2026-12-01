@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:13:49.468Z"
 thumbnail_image: "/images/models/giant-poker-chip-makerchip-box-w-insert/3d-model-giant-poker-chip-makerchip-box-w-insert-thumb.webp"
 cover_image: "/images/models/giant-poker-chip-makerchip-box-w-insert/3d-model-giant-poker-chip-makerchip-box-w-insert-main.webp"
 gallery_images:
@@ -52,5 +52,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "makerchip-with-a-duck-cutout"
+  - "blank-poker-chip-makerchip"
 ---
 I designed this box to pack my MakerChips, pins and other 3D prints to bring to 3D Printopia 2024. It holds about 50 MakerChips! Use it with the insert to organize chips you're giving out or collecting into 7 stacks. Take out the insert to store larger items – enjoy!

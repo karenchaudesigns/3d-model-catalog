@@ -11,9 +11,12 @@ extended_title: ""
 tagline: "Sick of stacks of snail mail and seeking a slim solution? Stop stacking and start sorting!"
 shortname: "mail-organizer-desktop-letter-sorter"
 category: "useful-prints"
+fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:12:54.938Z"
 thumbnail_image: "/images/models/mail-organizer-desktop-letter-sorter/3d-model-mail-organizer-desktop-letter-sorter-thumb.webp"
 cover_image: "/images/models/mail-organizer-desktop-letter-sorter/3d-model-mail-organizer-desktop-letter-sorter-main.webp"
 gallery_images:
@@ -46,6 +49,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "marker-pen-organizer-stackable-modular-storage"
 ---
 I designed this mail sorter to keep incoming mail organized.
 

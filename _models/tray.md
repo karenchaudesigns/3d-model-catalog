@@ -12,9 +12,11 @@ tagline: "This tray design is inspired by the trays holding mooncakes. I designe
 shortname: "tray"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:21:17.242Z"
 thumbnail_image: "/images/models/tray/3d-model-tray-thumb.webp"
 cover_image: "/images/models/tray/3d-model-tray-main.webp"
 gallery_images: []
@@ -36,5 +38,7 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "mooncake-coasters"
 ---
 This tray fits 8 mooncake coasters

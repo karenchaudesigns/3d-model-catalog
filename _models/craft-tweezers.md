@@ -12,9 +12,11 @@ tagline: "Great for crafting with my pony beads and friendship bracelet maker --
 shortname: "craft-tweezers"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:15:29.751Z"
 thumbnail_image: "/images/models/craft-tweezers/3d-model-craft-tweezers-thumb.webp"
 cover_image: "/images/models/craft-tweezers/3d-model-craft-tweezers-main.webp"
 gallery_images:
@@ -52,6 +54,10 @@ youtube_shorts:
   - "PEhX6Wm0XR4"
 youtube_videos: []
 youtube_id: "PEhX6Wm0XR4"
+related_models:
+  - "friendship-bracelet-making-kit"
+  - "pony-bead"
+  - "beedle-the-original-3d-printed-beading-needle"
 ---
 These craft tweezers come in handy for grabbing small items with precision.
 
