@@ -2984,7 +2984,8 @@
     .graph-canvas-wrap {
       position: relative;
       width: 100%;
-      height: 640px;
+      height: calc(100vh - 170px);
+      min-height: 520px;
       overflow: auto;
       background: var(--bg-surface);
       background-image: radial-gradient(var(--border-subtle) 1px, transparent 1px);
@@ -5837,6 +5838,11 @@
               <input type="checkbox" id="chk-graph-connected-only">
               <span>Show Connected Only</span>
             </label>
+            <div style="display:flex;align-items:center;gap:0.35rem;">
+              <button type="button" class="btn-catalog-action" id="btn-graph-size-down" title="Decrease thumbnail size" style="width:auto;flex:0 0 32px;padding:0.25rem 0;">−</button>
+              <span id="graph-size-label" style="flex:1;text-align:center;font-size:0.74rem;font-family:var(--font-mono);color:var(--text-secondary);">64px</span>
+              <button type="button" class="btn-catalog-action" id="btn-graph-size-up" title="Increase thumbnail size" style="width:auto;flex:0 0 32px;padding:0.25rem 0;">+</button>
+            </div>
             <button type="button" class="btn-catalog-action" id="btn-graph-autolayout">Auto-Layout</button>
             <span class="links-table-status" id="graph-view-status" aria-live="polite"></span>
           </div>
@@ -6069,6 +6075,7 @@
 
       var libraryViewMode = 'grid'; // 'grid', 'compact', 'list', 'table', 'matrix', or 'graph'
       var graphNodePositions = {}; // { [slug]: { x, y } }
+      var graphNodeSize = 64;
       var graphConnectSourceSlug = null;
       var graphSelectedEdge = null; // { a, b }
       var graphShowConnectedOnly = false;
@@ -11012,6 +11019,9 @@
       var btnGraphDeleteEdge = document.getElementById('btn-graph-delete-edge');
       var btnGraphCloseInspector = document.getElementById('btn-graph-close-inspector');
       var btnGraphAutoLayout = document.getElementById('btn-graph-autolayout');
+      var btnGraphSizeDown = document.getElementById('btn-graph-size-down');
+      var btnGraphSizeUp = document.getElementById('btn-graph-size-up');
+      var graphSizeLabel = document.getElementById('graph-size-label');
       var chkGraphConnectedOnly = document.getElementById('chk-graph-connected-only');
       var chkGraphMultiselect = document.getElementById('chk-graph-multiselect');
       var btnGraphLinkGroup = document.getElementById('btn-graph-link-group');
@@ -11066,14 +11076,15 @@
       }
 
       function computeEdgeEndpoints(pA, pB) {
-        var ax = pA.x + 32;
-        var ay = pA.y + 32;
-        var bx = pB.x + 32;
-        var by = pB.y + 32;
+        var half = graphNodeSize / 2;
+        var ax = pA.x + half;
+        var ay = pA.y + half;
+        var bx = pB.x + half;
+        var by = pB.y + half;
         var dx = bx - ax;
         var dy = by - ay;
         var dist = Math.hypot(dx, dy) || 1;
-        var r = Math.min(35, dist / 2);
+        var r = Math.min(half + 3, dist / 2);
         var ux = dx / dist;
         var uy = dy / dist;
         return {
@@ -11085,8 +11096,8 @@
       }
 
       function computeGraphAutoLayout(models, edges, stageWidth) {
-        var nodeW = 64;
-        var nodeH = 64;
+        var nodeW = graphNodeSize;
+        var nodeH = graphNodeSize;
         var padX = 28;
         var padY = 28;
         var clusterGap = 36;
@@ -11134,11 +11145,12 @@
           var k = comp.length;
           var locals = [];
           if (k === 2) {
+            var pairStep = nodeW + 46;
             locals.push({ slug: comp[0], x: 0, y: 0 });
-            locals.push({ slug: comp[1], x: 110, y: 0 });
-            return { w: 174, h: nodeH, locals: locals };
+            locals.push({ slug: comp[1], x: pairStep, y: 0 });
+            return { w: nodeW * 2 + 46, h: nodeH, locals: locals };
           }
-          var r = Math.max(76, Math.ceil((k * 108) / (2 * Math.PI)));
+          var r = Math.max(nodeW + 12, Math.ceil((k * (nodeW + 44)) / (2 * Math.PI)));
           comp.forEach(function (slug, idx) {
             var angle = (2 * Math.PI * idx) / k - Math.PI / 2;
             locals.push({
@@ -11282,11 +11294,12 @@
         }
 
         var maxX = stageWidth;
-        var maxY = 620;
+        var maxY = Math.max(wrapEl ? wrapEl.clientHeight - 4 : 620, 520);
+        var boundPad = graphNodeSize + 26;
         visibleModels.forEach(function (m) {
           var pos = graphNodePositions[m.slug] || { x: 24, y: 24 };
-          if (pos.x + 90 > maxX) maxX = pos.x + 90;
-          if (pos.y + 90 > maxY) maxY = pos.y + 90;
+          if (pos.x + boundPad > maxX) maxX = pos.x + boundPad;
+          if (pos.y + boundPad > maxY) maxY = pos.y + boundPad;
         });
 
         relatedGraphStage.style.width = maxX + 'px';
@@ -11334,7 +11347,7 @@
                 (graphMultiSelectedSlugs.has(m.slug) ? ' is-multi-selected' : '');
               var tooltip = (cur.title || m.slug) + ' (' + count + (count === 1 ? ' link' : ' links') + ')';
               return (
-                '<div class="' + cls + '" data-node-slug="' + m.slug + '" style="left:' + pos.x + 'px;top:' + pos.y + 'px;" title="' + escapeHtmlText(tooltip) + '">' +
+                '<div class="' + cls + '" data-node-slug="' + m.slug + '" style="left:' + pos.x + 'px;top:' + pos.y + 'px;width:' + graphNodeSize + 'px;height:' + graphNodeSize + 'px;" title="' + escapeHtmlText(tooltip) + '">' +
                 (coverUrl
                   ? '<img class="graph-node-thumb" src="' + coverUrl + '" alt="' + escapeHtmlText(cur.title || m.slug) + '" loading="lazy">'
                   : '<div class="graph-node-thumb"></div>') +
@@ -11343,6 +11356,10 @@
             })
             .join('');
         }
+
+        if (graphSizeLabel) graphSizeLabel.textContent = graphNodeSize + 'px';
+        if (btnGraphSizeDown) btnGraphSizeDown.disabled = graphNodeSize <= 40;
+        if (btnGraphSizeUp) btnGraphSizeUp.disabled = graphNodeSize >= 128;
 
         updateGraphConnectBadge(modelMap);
         renderGraphEdgeInspector(visibleModels, modelMap, visibleSet);
@@ -11514,6 +11531,22 @@
 
       if (btnGraphAutoLayout) {
         btnGraphAutoLayout.addEventListener('click', function () {
+          graphNodePositions = {};
+          renderRelatedGraphView();
+        });
+      }
+
+      if (btnGraphSizeDown) {
+        btnGraphSizeDown.addEventListener('click', function () {
+          graphNodeSize = Math.max(40, graphNodeSize - 12);
+          graphNodePositions = {};
+          renderRelatedGraphView();
+        });
+      }
+
+      if (btnGraphSizeUp) {
+        btnGraphSizeUp.addEventListener('click', function () {
+          graphNodeSize = Math.min(128, graphNodeSize + 12);
           graphNodePositions = {};
           renderRelatedGraphView();
         });

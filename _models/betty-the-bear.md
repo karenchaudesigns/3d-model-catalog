@@ -12,9 +12,11 @@ tagline: "Fun model for your translucent filament! Use TPU for a squishy gummy c
 shortname: "betty-the-bear"
 category: "gifts-decor"
 fan_favorite: true
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:24:43.179Z"
 thumbnail_image: "/images/models/betty-the-bear/3d-model-betty-the-bear-thumb.webp"
 cover_image: "/images/models/betty-the-bear/3d-model-betty-the-bear-main.webp"
 gallery_images: []
@@ -39,6 +41,8 @@ youtube_shorts:
   - "gTQI8PY_RYE"
 youtube_videos: []
 youtube_id: "gTQI8PY_RYE"
+related_models:
+  - "gummy-bears"
 products:
   - name: "Overture HS-TPU translucent filament"
     url: "https://overture3d.com/products/overture-high-speed-tpu-3d-printer-filament-1-75mm?variant=46971914486014&aff=35"

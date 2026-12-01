@@ -12,9 +12,11 @@ tagline: "Print gummy bears in your favorite colors! Option to make into a squea
 shortname: "gummy-bears"
 category: "gifts-decor"
 fan_favorite: true
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:24:43.177Z"
 thumbnail_image: "/images/models/gummy-bears/3d-model-gummy-bears-thumb.webp"
 cover_image: "/images/models/gummy-bears/3d-model-gummy-bears-main.webp"
 gallery_images:
@@ -46,6 +48,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "betty-the-bear"
 ---
 ### Print it as a squeaky toy:
 
