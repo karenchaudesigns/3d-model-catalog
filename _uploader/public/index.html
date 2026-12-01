@@ -11154,6 +11154,10 @@
           components.push(comp);
         });
 
+        components.sort(function (a, b) {
+          return b.length - a.length;
+        });
+
         var boxes = components.map(function (comp) {
           var k = comp.length;
           var locals = [];
