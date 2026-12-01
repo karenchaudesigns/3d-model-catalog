@@ -11429,6 +11429,17 @@
           var startX = e.clientX;
           var startY = e.clientY;
           var origPos = graphNodePositions[slug] || { x: parseInt(nodeEl.style.left, 10) || 0, y: parseInt(nodeEl.style.top, 10) || 0 };
+          var dragGroup = [];
+          if (graphMultiSelectedSlugs.has(slug) && graphMultiSelectedSlugs.size > 1) {
+            relatedGraphNodes.querySelectorAll('.graph-node').forEach(function (el) {
+              var s = el.getAttribute('data-node-slug');
+              if (!graphMultiSelectedSlugs.has(s)) return;
+              var p = graphNodePositions[s] || { x: parseInt(el.style.left, 10) || 0, y: parseInt(el.style.top, 10) || 0 };
+              dragGroup.push({ slug: s, el: el, origX: p.x, origY: p.y });
+            });
+          } else {
+            dragGroup.push({ slug: slug, el: nodeEl, origX: origPos.x, origY: origPos.y });
+          }
           var moved = false;
 
           function onMove(ev) {
@@ -11436,21 +11447,23 @@
             var dy = ev.clientY - startY;
             if (!moved && Math.abs(dx) + Math.abs(dy) > 5) {
               moved = true;
-              nodeEl.classList.add('is-dragging');
+              dragGroup.forEach(function (item) { item.el.classList.add('is-dragging'); });
             }
             if (!moved) return;
-            var nx = Math.max(8, origPos.x + dx);
-            var ny = Math.max(8, origPos.y + dy);
-            graphNodePositions[slug] = { x: nx, y: ny };
-            nodeEl.style.left = nx + 'px';
-            nodeEl.style.top = ny + 'px';
-            updateSvgLinesForSlug(slug);
+            dragGroup.forEach(function (item) {
+              var nx = Math.max(8, item.origX + dx);
+              var ny = Math.max(8, item.origY + dy);
+              graphNodePositions[item.slug] = { x: nx, y: ny };
+              item.el.style.left = nx + 'px';
+              item.el.style.top = ny + 'px';
+              updateSvgLinesForSlug(item.slug);
+            });
           }
 
           function onUp(ev) {
             document.removeEventListener('mousemove', onMove);
             document.removeEventListener('mouseup', onUp);
-            nodeEl.classList.remove('is-dragging');
+            dragGroup.forEach(function (item) { item.el.classList.remove('is-dragging'); });
 
             if (!moved) {
               graphSelectedEdge = null;

@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T19:15:38.609Z"
 thumbnail_image: "/images/models/tpu-squeaky-toy-knife/3d-model-tpu-squeaky-toy-knife-thumb.webp"
 cover_image: "/images/models/tpu-squeaky-toy-knife/3d-model-tpu-squeaky-toy-knife-main.webp"
 gallery_images:
@@ -53,6 +53,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "honk-the-goose-bike-horn"
 ---
 Make your own squeaky knife with my models and 3D print [“The Squeaker!”](https://makerworld.com/en/models/579374#profileId-500144) designed by [SpoolDesigns](https://makerworld.com/en/@SpoolDesigns).
 

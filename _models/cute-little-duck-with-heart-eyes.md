@@ -12,9 +12,11 @@ tagline: "Spread some joy with this cute little duck with big heart eyes!"
 shortname: "cute-little-duck-with-heart-eyes"
 category: "seasonal"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T19:15:52.009Z"
 thumbnail_image: "/images/models/cute-little-duck-with-heart-eyes/3d-model-cute-little-duck-with-heart-eyes-thumb.webp"
 cover_image: "/images/models/cute-little-duck-with-heart-eyes/3d-model-cute-little-duck-with-heart-eyes-main.webp"
 gallery_images:
@@ -59,6 +61,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "cute-little-duck-holding-a-heart"
 ---
 ### Recommended Print Settings
 

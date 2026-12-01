@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:32:22.466Z"
-updated_at: "2026-11-30T23:53:37.321Z"
+updated_at: "2026-12-01T19:15:52.007Z"
 thumbnail_image: "/images/models/cute-little-duck-holding-a-heart/3d-model-cute-little-duck-holding-a-heart-thumb.webp"
 cover_image: "/images/models/cute-little-duck-holding-a-heart/3d-model-cute-little-duck-holding-a-heart-main.webp"
 gallery_images:
@@ -48,5 +48,7 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "cute-little-duck-with-heart-eyes"
 ---
 

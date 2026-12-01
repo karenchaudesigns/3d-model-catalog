@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T19:15:38.607Z"
 thumbnail_image: "/images/models/honk-the-goose-bike-horn/3d-model-honk-the-goose-bike-horn-thumb.webp"
 cover_image: "/images/models/honk-the-goose-bike-horn/3d-model-honk-the-goose-bike-horn-main.webp"
 gallery_images:
@@ -51,6 +51,8 @@ youtube_shorts:
   - "Muyyhd9zo8k"
 youtube_videos: []
 youtube_id: "Muyyhd9zo8k"
+related_models:
+  - "tpu-squeaky-toy-knife"
 ---
 Okay, *this* might be my cutest design so far! Thanks to the Bike Gear contest for the inspiration and motivation for me to design this fun TPU squeaky toy goose bike horn – enjoy!
 

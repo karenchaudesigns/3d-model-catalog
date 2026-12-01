@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:06:34.116Z"
+updated_at: "2026-12-01T19:16:43.703Z"
 thumbnail_image: "/images/models/lattice-pie-with-pi-symbols/3d-model-lattice-pie-with-pi-symbols-thumb.webp"
 cover_image: "/images/models/lattice-pie-with-pi-symbols/3d-model-lattice-pie-with-pi-symbols-main.webp"
 gallery_images: []
@@ -47,6 +47,7 @@ related_models:
   - "whipped-cream-pie-with-pi-symbols"
   - "pie-slices-with-pi-symbols"
   - "pi-day-pie"
+  - "1-6-scale-miniature-whole-pie"
 products:
   - name: "Magnets with adhesive"
     url: "https://amzn.to/49TaubS"

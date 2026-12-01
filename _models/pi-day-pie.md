@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:06:40.204Z"
+updated_at: "2026-12-01T19:16:43.705Z"
 thumbnail_image: "/images/models/pi-day-pie/3d-model-pi-day-pie-thumb.webp"
 cover_image: "/images/models/pi-day-pie/3d-model-pi-day-pie-main.webp"
 gallery_images:
@@ -50,6 +50,8 @@ related_models:
   - "lattice-pie-with-pi-symbols"
   - "pie-with-pi-symbols"
   - "whipped-cream-pie-with-pi-symbols"
+  - "1-6-scale-miniature-whole-pie"
+  - "pie-slices-with-pi-symbols"
 ---
 Get ready for Pi Day (3.14) with a 3D printed pi-themed pie!
 

@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:56:46.030Z"
-updated_at: "2026-12-01T01:06:35.122Z"
+updated_at: "2026-12-01T19:16:43.700Z"
 thumbnail_image: "/images/models/pie-with-pi-symbols/3d-model-pie-with-pi-symbols-thumb.webp"
 cover_image: "/images/models/pie-with-pi-symbols/3d-model-pie-with-pi-symbols-main.webp"
 gallery_images:
@@ -49,6 +49,7 @@ related_models:
   - "whipped-cream-pie-with-pi-symbols"
   - "pie-slices-with-pi-symbols"
   - "pi-day-pie"
+  - "1-6-scale-miniature-whole-pie"
 ---
 Get ready for Pi Day on March 14th with this pi-themed pie design!
 

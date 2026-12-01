@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T23:53:37.341Z"
+updated_at: "2026-12-01T19:16:43.702Z"
 thumbnail_image: "/images/models/1-6-scale-miniature-whole-pie/3d-model-1-6-scale-miniature-whole-pie-thumb.webp"
 cover_image: "/images/models/1-6-scale-miniature-whole-pie/3d-model-1-6-scale-miniature-whole-pie-main.webp"
 gallery_images: []
@@ -43,5 +43,11 @@ youtube_shorts: []
 youtube_videos:
   - "42lBDBxT8Yc"
 youtube_id: "42lBDBxT8Yc"
+related_models:
+  - "whipped-cream-pie-with-pi-symbols"
+  - "pie-with-pi-symbols"
+  - "lattice-pie-with-pi-symbols"
+  - "pi-day-pie"
+  - "pie-slices-with-pi-symbols"
 ---
 
