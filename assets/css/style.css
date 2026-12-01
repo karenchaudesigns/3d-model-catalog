@@ -20,8 +20,8 @@
   /* Platform colors */
   --color-makerworld: hsl(150, 100%, 33%);
   --color-printables: hsl(16, 95%, 56%);
-  --color-thangs: hsl(215, 28%, 17%);
-  --color-cults3d: hsl(243, 75%, 59%);
+  --color-thangs: hsl(222, 84%, 49%);
+  --color-cults3d: hsl(268, 78%, 53%);
 
   --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-display: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -1106,15 +1106,15 @@ a {
 }
 
 .platform-pill.platform-pill-thangs.is-active {
-  background-color: hsl(215, 32%, 24%);
-  border-color: hsl(215, 32%, 24%);
-  box-shadow: 0 1px 4px rgba(32, 45, 62, 0.28);
+  background-color: hsl(222, 84%, 49%);
+  border-color: hsl(222, 84%, 49%);
+  box-shadow: 0 1px 4px rgba(20, 82, 230, 0.28);
 }
 
 .platform-pill.platform-pill-cults3d.is-active {
-  background-color: hsl(243, 70%, 54%);
-  border-color: hsl(243, 70%, 54%);
-  box-shadow: 0 1px 4px rgba(66, 61, 214, 0.28);
+  background-color: hsl(268, 73%, 49%);
+  border-color: hsl(268, 73%, 49%);
+  box-shadow: 0 1px 4px rgba(119, 34, 218, 0.28);
 }
 
 [data-theme="dark"] .platform-pill.is-active {
@@ -1188,23 +1188,23 @@ a {
 }
 
 .platform-badge-thangs {
-  color: hsl(215, 45%, 30%);
-  background-color: hsl(215, 30%, 90%);
+  color: hsl(222, 80%, 42%);
+  background-color: hsl(222, 85%, 94%);
 }
 
 [data-theme="dark"] .platform-badge-thangs {
-  color: hsl(215, 45%, 85%);
-  background-color: hsl(215, 35%, 22%);
+  color: hsl(222, 90%, 82%);
+  background-color: hsl(222, 55%, 22%);
 }
 
 .platform-badge-cults3d {
-  color: hsl(243, 65%, 40%);
-  background-color: hsl(243, 75%, 93%);
+  color: hsl(268, 70%, 44%);
+  background-color: hsl(268, 80%, 94%);
 }
 
 [data-theme="dark"] .platform-badge-cults3d {
-  color: hsl(243, 75%, 88%);
-  background-color: hsl(243, 45%, 24%);
+  color: hsl(268, 85%, 86%);
+  background-color: hsl(268, 48%, 24%);
 }
 
 /* ==========================================================================
