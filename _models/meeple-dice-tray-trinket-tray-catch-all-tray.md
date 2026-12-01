@@ -1,20 +1,15 @@
 ---
-model_id: 554400
-permalink: /model/554400-meeple-dice-tray-trinket-tray-catch-all-tray/
-redirect_from:
-  - /models/meeple-dice-tray-trinket-tray-catch-all-tray/
-  - /models/meeple-dice-tray-trinket-tray-catch-all-tray
-  - /model/554400/
-  - /model/554400
 title: "Meeple dice tray / trinket tray / catch-all tray"
 extended_title: "Board game room decoration"
 tagline: "This dice tray in the shape of a meeple board game piece is both functional and decorative!"
 shortname: "meeple-dice-tray-trinket-tray-catch-all-tray"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:03:03.380Z"
 thumbnail_image: "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-thumb.webp"
 cover_image: "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-main.webp"
 gallery_images:
@@ -48,6 +43,9 @@ youtube_shorts:
   - "GfFIhoy1tKY"
 youtube_videos: []
 youtube_id: "GfFIhoy1tKY"
+related_models:
+  - "meeple-board-game-piece"
+  - "vase-mode-meeple-shaped-box"
 ---
 *Dice tray in the shape of a meeple board game piece!*
 

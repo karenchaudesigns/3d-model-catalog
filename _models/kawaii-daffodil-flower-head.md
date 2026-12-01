@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T23:01:24.795Z"
-updated_at: "2026-11-30T23:56:17.786Z"
+updated_at: "2026-12-01T01:00:36.702Z"
 thumbnail_image: "/images/models/kawaii-daffodil-flower-head/3d-model-kawaii-daffodil-flower-head-thumb.webp"
 cover_image: "/images/models/kawaii-daffodil-flower-head/3d-model-kawaii-daffodil-flower-head-main.webp"
 gallery_images: []
@@ -41,5 +41,7 @@ youtube_shorts:
   - "RnaYbyrzL4s"
 youtube_videos: []
 youtube_id: "RnaYbyrzL4s"
+related_models:
+  - "kawaii-tulip-flower-head"
 ---
 Multi-color kawaii daffodil with optional indentation on the back for a magnet at least 2mm thick.

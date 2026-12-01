@@ -1,19 +1,15 @@
 ---
-model_id: 546271
-permalink: /model/546271-washi-tape-tool/
-redirect_from:
-  - /models/washi-tape-tool/
-  - /models/washi-tape-tool
-  - /model/546271/
-  - /model/546271
 title: "Washi tape tool"
 extended_title: "straight edge, zig zag edge, arrows, chevrons"
 tagline: "Cut washi tape into fun shapes and patterns!"
 shortname: "washi-tape-tool"
 category: "useful-prints"
+fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:06:00.082Z"
 thumbnail_image: "/images/models/washi-tape-tool/3d-model-washi-tape-tool-thumb.webp"
 cover_image: "/images/models/washi-tape-tool/3d-model-washi-tape-tool-main.webp"
 gallery_images:
@@ -46,6 +42,8 @@ youtube_shorts:
   - "bCoseiuAyY8"
 youtube_videos: []
 youtube_id: "bCoseiuAyY8"
+related_models:
+  - "washi-tape-holder-travel-stationery-organizer"
 ---
 Tear your washi tape into fun shapes!
 

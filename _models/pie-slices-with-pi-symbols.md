@@ -1,20 +1,15 @@
 ---
-model_id: 862528
-permalink: /model/862528-pie-slices-with-pi-symbols/
-redirect_from:
-  - /models/pie-slices-with-pi-symbols/
-  - /models/pie-slices-with-pi-symbols
-  - /model/862528/
-  - /model/862528
 title: "Pie Slices with Pi Symbols"
 extended_title: "Pi-themed pie for Pi Day | Fun stackable magnets"
 tagline: "Use the pieces separately or print 6 for a full pie! This pi-themed stacked magnet set is perfect for Pi Day (March 14)!"
 shortname: "pie-slices-with-pi-symbols"
 category: "gifts-decor"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:03:31.064Z"
 thumbnail_image: "/images/models/pie-slices-with-pi-symbols/3d-model-pie-slices-with-pi-symbols-thumb.webp"
 cover_image: "/images/models/pie-slices-with-pi-symbols/3d-model-pie-slices-with-pi-symbols-main.webp"
 gallery_images: []
@@ -46,6 +41,10 @@ youtube_shorts:
   - "vKFsmdNSHO8"
 youtube_videos: []
 youtube_id: "vKFsmdNSHO8"
+related_models:
+  - "whipped-cream-pie-with-pi-symbols"
+  - "pie-with-pi-symbols"
+  - "lattice-pie-with-pi-symbols"
 products:
   - name: "Magnets with adhesive"
     url: "https://amzn.to/49TaubS"

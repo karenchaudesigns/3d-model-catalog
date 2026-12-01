@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T23:01:46.373Z"
-updated_at: "2026-11-30T23:55:10.843Z"
+updated_at: "2026-12-01T00:59:57.396Z"
 thumbnail_image: "/images/models/aries-zodiac-sign-magnet/3d-model-aries-zodiac-sign-magnet-thumb.webp"
 cover_image: "/images/models/aries-zodiac-sign-magnet/3d-model-aries-zodiac-sign-magnet-main.webp"
 gallery_images: []
@@ -36,5 +36,7 @@ youtube_shorts:
   - "HVF-Ehd-V7k"
 youtube_videos: []
 youtube_id: "HVF-Ehd-V7k"
+related_models:
+  - "pisces-zodiac-sign-magnet"
 ---
 Multi-color Aries circle magnet with optional indentation on the back for a magnet at least 2mm thick.

@@ -1,11 +1,4 @@
 ---
-model_id: 1918869
-permalink: /model/1918869-shamrocks/
-redirect_from:
-  - /models/shamrocks/
-  - /models/shamrocks
-  - /model/1918869/
-  - /model/1918869
 title: "Shamrocks"
 extended_title: "March Magnets"
 tagline: "Shamrock magnets I designed for day 2 of my March Magnets design challenge."
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:55:20.697Z"
-updated_at: "2026-11-30T22:55:20.697Z"
+updated_at: "2026-12-01T00:59:41.454Z"
 thumbnail_image: "/images/models/shamrocks/3d-model-shamrocks-thumb.webp"
 cover_image: "/images/models/shamrocks/3d-model-shamrocks-main.webp"
 gallery_images:

@@ -1,11 +1,4 @@
 ---
-model_id: 1928591
-permalink: /model/1928591-tommy-the-turkey-duck/
-redirect_from:
-  - /models/tommy-the-turkey-duck/
-  - /models/tommy-the-turkey-duck
-  - /model/1928591/
-  - /model/1928591
 title: "Tommy the Turkey Duck"
 extended_title: ""
 tagline: "Meet Tommy the turkey duck! Add him to your rubber duck collection!"
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T23:05:52.560Z"
-updated_at: "2026-11-30T23:05:52.560Z"
+updated_at: "2026-12-01T01:01:53.824Z"
 thumbnail_image: "/images/models/tommy-the-turkey-duck/3d-model-tommy-the-turkey-duck-thumb.webp"
 cover_image: "/images/models/tommy-the-turkey-duck/3d-model-tommy-the-turkey-duck-main.webp"
 gallery_images: []
@@ -47,5 +40,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "tanner-the-roast-turkey-duck"
+  - "thanksgiving-duck-duo-tom-thomas-the-turkey-ducks"
 ---
 Meet Tommy the turkey duck! Add him to your rubber duck collection!

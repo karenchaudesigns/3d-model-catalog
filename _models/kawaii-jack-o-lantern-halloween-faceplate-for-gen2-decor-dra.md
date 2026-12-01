@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: true
 hidden: false
 created_at: "2026-11-30T23:22:02.589Z"
-updated_at: "2026-11-30T23:37:23.700Z"
+updated_at: "2026-12-01T00:23:55.743Z"
 thumbnail_image: "/images/models/kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra/3d-model-kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra-thumb.webp"
 cover_image: "/images/models/kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra/3d-model-kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra-main.webp"
 gallery_images: []
@@ -41,6 +41,8 @@ youtube_shorts:
   - "_XQrAb0U4is"
 youtube_videos: []
 youtube_id: "_XQrAb0U4is"
+related_models:
+  - "kawaii-halloween-friends-faceplate-set-for-gen2-decor-drawer"
 ---
 Quick swap faceplates designed for the GEN2 Decor Drawers: https://www.printables.com/model/964551-gen2-decor-drawers-standard by Jerrari
 

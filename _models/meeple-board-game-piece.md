@@ -1,20 +1,15 @@
 ---
-model_id: 710660
-permalink: /model/710660-meeple-board-game-piece/
-redirect_from:
-  - /models/meeple-board-game-piece/
-  - /models/meeple-board-game-piece
-  - /model/710660/
-  - /model/710660
 title: "Meeple - Board game piece"
 extended_title: ""
 tagline: "Board game upgrades & replacement pieces"
 shortname: "meeple-board-game-piece"
 category: "gifts-decor"
 fan_favorite: true
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:03:02.189Z"
 thumbnail_image: "/images/models/meeple-board-game-piece/3d-model-meeple-board-game-piece-thumb.webp"
 cover_image: "/images/models/meeple-board-game-piece/3d-model-meeple-board-game-piece-main.webp"
 gallery_images:
@@ -36,6 +31,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "vase-mode-meeple-shaped-box"
+  - "meeple-dice-tray-trinket-tray-catch-all-tray"
 ---
 Lost a meeple for a board game or want to upgrade your game with meeples printed in your favorite filament? Make these!
 

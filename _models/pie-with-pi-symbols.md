@@ -1,11 +1,4 @@
 ---
-model_id: 1918875
-permalink: /model/1918875-pie-with-pi-symbols/
-redirect_from:
-  - /models/pie-with-pi-symbols/
-  - /models/pie-with-pi-symbols
-  - /model/1918875/
-  - /model/1918875
 title: "Pie with pi symbols"
 extended_title: "March Magnets"
 tagline: "Pi-themed pie magnet I designed for day 4 of my March Magnets design challenge."
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:56:46.030Z"
-updated_at: "2026-11-30T22:56:46.030Z"
+updated_at: "2026-12-01T01:06:35.122Z"
 thumbnail_image: "/images/models/pie-with-pi-symbols/3d-model-pie-with-pi-symbols-thumb.webp"
 cover_image: "/images/models/pie-with-pi-symbols/3d-model-pie-with-pi-symbols-main.webp"
 gallery_images:
@@ -51,6 +44,11 @@ youtube_shorts:
 youtube_videos:
   - "tk1rpy3Ummg"
 youtube_id: "mvjcLIfjUo0"
+related_models:
+  - "lattice-pie-with-pi-symbols"
+  - "whipped-cream-pie-with-pi-symbols"
+  - "pie-slices-with-pi-symbols"
+  - "pi-day-pie"
 ---
 Get ready for Pi Day on March 14th with this pi-themed pie design!
 

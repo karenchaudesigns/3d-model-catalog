@@ -1,20 +1,15 @@
 ---
-model_id: 546251
-permalink: /model/546251-articulated-moon/
-redirect_from:
-  - /models/articulated-moon/
-  - /models/articulated-moon
-  - /model/546251/
-  - /model/546251
 title: "Articulated moon"
 extended_title: "Flexible fidget toy"
 tagline: "Print-in-place articulated moon. Super satisfying sounds, flexible and fun to fidget! Contains cute craters!"
 shortname: "articulated-moon"
 category: "gifts-decor"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:05:05.745Z"
 thumbnail_image: "/images/models/articulated-moon/3d-model-articulated-moon-thumb.webp"
 cover_image: "/images/models/articulated-moon/3d-model-articulated-moon-main.webp"
 gallery_images: []

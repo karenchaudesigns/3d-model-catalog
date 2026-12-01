@@ -1,11 +1,4 @@
 ---
-model_id: 1916398
-permalink: /model/1916398-pi-day-pie/
-redirect_from:
-  - /models/pi-day-pie/
-  - /models/pi-day-pie
-  - /model/1916398/
-  - /model/1916398
 title: "Pi Day Pie"
 extended_title: "π≈3.14159 26535 89793 23846 26433 83279 50288"
 tagline: "Memorize up to 35 digits of pi"
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:06:40.204Z"
 thumbnail_image: "/images/models/pi-day-pie/3d-model-pi-day-pie-thumb.webp"
 cover_image: "/images/models/pi-day-pie/3d-model-pi-day-pie-main.webp"
 gallery_images:
@@ -53,6 +46,10 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "lattice-pie-with-pi-symbols"
+  - "pie-with-pi-symbols"
+  - "whipped-cream-pie-with-pi-symbols"
 ---
 Get ready for Pi Day (3.14) with a 3D printed pi-themed pie!
 

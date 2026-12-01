@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T22:05:46.970Z"
-updated_at: "2026-11-30T23:53:37.312Z"
+updated_at: "2026-12-01T01:04:32.925Z"
 thumbnail_image: "/images/models/frankie-the-hotdog-duck/3d-model-frankie-the-hotdog-duck-thumb.webp"
 cover_image: "/images/models/frankie-the-hotdog-duck/3d-model-frankie-the-hotdog-duck-main.webp"
 gallery_images:
@@ -55,5 +55,7 @@ youtube_shorts:
   - "taRclaRE0qg"
 youtube_videos: []
 youtube_id: "cKwRZN5PpDU"
+related_models:
+  - "jo-the-coffee-duck"
 ---
 

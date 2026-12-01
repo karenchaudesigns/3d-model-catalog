@@ -1,20 +1,15 @@
 ---
-model_id: 638141
-permalink: /model/638141-graduated-paint-brush-racks/
-redirect_from:
-  - /models/graduated-paint-brush-racks/
-  - /models/graduated-paint-brush-racks
-  - /model/638141/
-  - /model/638141
 title: "Graduated Paint Brush Racks"
 extended_title: ""
 tagline: "Take care of your brushes by drying them with the bristles down to prevent water deteriorating the glue in the ferrule"
 shortname: "graduated-paint-brush-racks"
 category: "useful-prints"
 fan_favorite: true
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:05:42.023Z"
 thumbnail_image: "/images/models/graduated-paint-brush-racks/3d-model-graduated-paint-brush-racks-thumb.webp"
 cover_image: "/images/models/graduated-paint-brush-racks/3d-model-graduated-paint-brush-racks-main.webp"
 gallery_images:
@@ -50,6 +45,9 @@ youtube_shorts:
   - "JabHbpX0kOc"
 youtube_videos: []
 youtube_id: "JabHbpX0kOc"
+related_models:
+  - "paint-brush-holder-compatible-with-gridfinity"
+  - "paint-brush-rack"
 ---
 I designed this paint brush rack so that I can hang my brushes bristles side down so they can dry properly and prevent water deteriorating the glue in the ferrule.
 

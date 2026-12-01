@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:59:05.119Z"
-updated_at: "2026-11-30T23:56:17.788Z"
+updated_at: "2026-12-01T01:00:27.278Z"
 thumbnail_image: "/images/models/kawaii-carrot/3d-model-kawaii-carrot-thumb.webp"
 cover_image: "/images/models/kawaii-carrot/3d-model-kawaii-carrot-main.webp"
 gallery_images:
@@ -37,6 +37,9 @@ youtube_shorts:
   - "e3kkbpFCsQY"
 youtube_videos: []
 youtube_id: "e3kkbpFCsQY"
+related_models:
+  - "march-magnets-day-9"
+  - "march-magnets-day-11"
 ---
 Multi-color kawaii carrot with optional magnet hole.
 

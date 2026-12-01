@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: true
 hidden: false
 created_at: "2026-11-30T23:35:26.488Z"
-updated_at: "2026-11-30T23:37:23.693Z"
+updated_at: "2026-12-01T01:07:02.975Z"
 thumbnail_image: "/images/models/captain-duckington/3d-model-captain-duckington-thumb.webp"
 cover_image: "/images/models/captain-duckington/3d-model-captain-duckington-main.webp"
 gallery_images: []
@@ -55,6 +55,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "jules-the-cruise-ship-duck"
 ---
 Meet Captain Duckington!
 

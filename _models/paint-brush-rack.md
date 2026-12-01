@@ -1,19 +1,15 @@
 ---
-model_id: 546305
-permalink: /model/546305-paint-brush-rack/
-redirect_from:
-  - /models/paint-brush-rack/
-  - /models/paint-brush-rack
-  - /model/546305/
-  - /model/546305
 title: "Paint brush rack"
 extended_title: ""
 tagline: "Dry and store your paint brushes with the bristles down!"
 shortname: "paint-brush-rack"
 category: "useful-prints"
+fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:05:42.021Z"
 thumbnail_image: "/images/models/paint-brush-rack/3d-model-paint-brush-rack-thumb.webp"
 cover_image: "/images/models/paint-brush-rack/3d-model-paint-brush-rack-main.webp"
 gallery_images:
@@ -48,6 +44,9 @@ youtube_shorts:
   - "UcwQ7rw-pG4"
 youtube_videos: []
 youtube_id: "UcwQ7rw-pG4"
+related_models:
+  - "paint-brush-holder-compatible-with-gridfinity"
+  - "graduated-paint-brush-racks"
 products:
   - name: "Artist Paint Brush Set (Watercolor, Acrylic, Oil)"
     category: "Art Supplies"

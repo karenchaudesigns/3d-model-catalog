@@ -1,11 +1,4 @@
 ---
-model_id: 1918872
-permalink: /model/1918872-easter-eggs/
-redirect_from:
-  - /models/easter-eggs/
-  - /models/easter-eggs
-  - /model/1918872/
-  - /model/1918872
 title: "Easter Eggs"
 extended_title: "March Magnets"
 tagline: "Easter egg magnets I designed for day 3 of my March Magnets design challenge."
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:56:06.309Z"
-updated_at: "2026-11-30T22:56:06.309Z"
+updated_at: "2026-12-01T01:00:44.061Z"
 thumbnail_image: "/images/models/easter-eggs/3d-model-easter-eggs-thumb.webp"
 cover_image: "/images/models/easter-eggs/3d-model-easter-eggs-main.webp"
 gallery_images: []
@@ -53,6 +46,9 @@ youtube_shorts:
 youtube_videos:
   - "tk1rpy3Ummg"
 youtube_id: "Is_xn_lnlSQ"
+related_models:
+  - "egg-half"
+  - "march-magnets-day-11"
 ---
 Get ready for Easter with these egg-shaped designs!
 

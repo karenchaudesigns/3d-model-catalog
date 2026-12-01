@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T22:17:06.882Z"
-updated_at: "2026-11-30T23:53:37.310Z"
+updated_at: "2026-12-01T01:04:32.927Z"
 thumbnail_image: "/images/models/jo-the-coffee-duck/3d-model-jo-the-coffee-duck-thumb.webp"
 cover_image: "/images/models/jo-the-coffee-duck/3d-model-jo-the-coffee-duck-main.webp"
 gallery_images:
@@ -53,6 +53,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "frankie-the-hotdog-duck"
 ---
 ### Recommended Print Settings
 

@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:58:45.571Z"
-updated_at: "2026-11-30T23:56:17.790Z"
+updated_at: "2026-12-01T01:00:42.674Z"
 thumbnail_image: "/images/models/egg-half/3d-model-egg-half-thumb.webp"
 cover_image: "/images/models/egg-half/3d-model-egg-half-main.webp"
 gallery_images: []
@@ -31,6 +31,9 @@ youtube_shorts:
   - "dtuPvx7Wxbw"
 youtube_videos: []
 youtube_id: "dtuPvx7Wxbw"
+related_models:
+  - "march-magnets-day-11"
+  - "easter-eggs"
 ---
 Half an egg with optional magnet hole. 3mf file included.
 

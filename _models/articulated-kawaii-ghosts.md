@@ -1,11 +1,4 @@
 ---
-model_id: 1038764
-permalink: /model/1038764-articulated-kawaii-ghosts/
-redirect_from:
-  - /models/articulated-kawaii-ghosts/
-  - /models/articulated-kawaii-ghosts
-  - /model/1038764/
-  - /model/1038764
 title: "Articulated Kawaii Ghosts"
 extended_title: "Halloween flexi fidget toys / keychains"
 tagline: "Cute and fun fidget for you and your trick or treaters!"
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:04:48.106Z"
 thumbnail_image: "/images/models/articulated-kawaii-ghosts/3d-model-articulated-kawaii-ghosts-thumb.webp"
 cover_image: "/images/models/articulated-kawaii-ghosts/3d-model-articulated-kawaii-ghosts-main.webp"
 gallery_images: []
@@ -41,6 +34,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "articulated-kawaii-candy-corn"
+  - "articulated-kawaii-pumpkin"
 products:
   - name: "Keychain with clips"
     url: "https://amzn.to/45NMF2P"

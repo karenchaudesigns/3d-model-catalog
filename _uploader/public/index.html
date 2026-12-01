@@ -3061,6 +3061,12 @@
       z-index: 6;
     }
 
+    .graph-node.is-multi-selected {
+      border-color: hsl(150, 75%, 38%);
+      box-shadow: 0 0 0 3px hsla(150, 75%, 38%, 0.25);
+      z-index: 6;
+    }
+
     .graph-node-thumb {
       width: 100%;
       height: 100%;
@@ -5787,10 +5793,16 @@
       <div class="graph-view-container" id="existing-models-graph-view">
         <div class="graph-toolbar">
           <div class="graph-toolbar-left">
-            <span class="graph-hint">Click a model, then click another model to link them. Drag nodes to arrange. Click any line to delete or reassign.</span>
+            <span class="graph-hint">Click 2 models to link, or use Shift+click / Multi-Select to link all combinations in a group. Drag to arrange. Click any line to delete or reassign.</span>
             <span class="graph-connect-pill" id="graph-connect-status" style="display:none;"></span>
           </div>
           <div class="graph-toolbar-right">
+            <label class="catalog-filter-chip" style="padding:0.25rem 0.6rem;font-size:0.78rem;" title="Select multiple models and link all combinations between them">
+              <input type="checkbox" id="chk-graph-multiselect">
+              <span>Multi-Select</span>
+            </label>
+            <button type="button" class="btn-catalog-action" id="btn-graph-link-group" style="display:none;background:var(--accent-soft);border-color:var(--accent-terracotta);color:var(--accent-terracotta);font-weight:700;" disabled>Link All Selected (0)</button>
+            <button type="button" class="btn-ghost" id="btn-graph-clear-group" style="display:none;padding:0.25rem 0.55rem;font-size:0.76rem;">Clear</button>
             <label class="catalog-filter-chip" style="padding:0.25rem 0.6rem;font-size:0.78rem;" title="Only display models that have at least one connection">
               <input type="checkbox" id="chk-graph-connected-only">
               <span>Show Connected Only</span>
@@ -6037,6 +6049,8 @@
       var graphConnectSourceSlug = null;
       var graphSelectedEdge = null; // { a, b }
       var graphShowConnectedOnly = false;
+      var graphMultiSelectMode = false;
+      var graphMultiSelectedSlugs = new Set();
       var linksFilterMode = 'all'; // 'all', 'missing', or 'complete'
       var tableLinkDrafts = {}; // { [slug]: { makerworld, printables, thangs, cults3d } }
       var matrixDrafts = {}; // { [slug]: { title, extended_title, tagline, description, tags, printSettings, products } }
@@ -10976,6 +10990,9 @@
       var btnGraphCloseInspector = document.getElementById('btn-graph-close-inspector');
       var btnGraphAutoLayout = document.getElementById('btn-graph-autolayout');
       var chkGraphConnectedOnly = document.getElementById('chk-graph-connected-only');
+      var chkGraphMultiselect = document.getElementById('chk-graph-multiselect');
+      var btnGraphLinkGroup = document.getElementById('btn-graph-link-group');
+      var btnGraphClearGroup = document.getElementById('btn-graph-clear-group');
 
       function updateGraphConnectBadge(modelMap) {
         if (!graphConnectStatus) return;
@@ -11230,7 +11247,8 @@
               var count = degCount[m.slug] || 0;
               var cls = 'graph-node' +
                 (count > 0 ? ' is-connected' : '') +
-                (graphConnectSourceSlug === m.slug ? ' is-connect-source' : '');
+                (graphConnectSourceSlug === m.slug ? ' is-connect-source' : '') +
+                (graphMultiSelectedSlugs.has(m.slug) ? ' is-multi-selected' : '');
               var tooltip = (cur.title || m.slug) + ' (' + count + (count === 1 ? ' link' : ' links') + ')';
               return (
                 '<div class="' + cls + '" data-node-slug="' + m.slug + '" style="left:' + pos.x + 'px;top:' + pos.y + 'px;" title="' + escapeHtmlText(tooltip) + '">' +
@@ -11245,6 +11263,15 @@
 
         updateGraphConnectBadge(modelMap);
         renderGraphEdgeInspector(visibleModels, modelMap, visibleSet);
+        var groupCount = graphMultiSelectedSlugs.size;
+        if (btnGraphLinkGroup) {
+          btnGraphLinkGroup.style.display = groupCount > 0 ? 'inline-block' : 'none';
+          btnGraphLinkGroup.disabled = groupCount < 2;
+          btnGraphLinkGroup.textContent = 'Link All Selected (' + groupCount + ')';
+        }
+        if (btnGraphClearGroup) {
+          btnGraphClearGroup.style.display = groupCount > 0 ? 'inline-block' : 'none';
+        }
       }
 
       function updateSvgLinesForSlug(slug) {
@@ -11303,14 +11330,24 @@
             updateSvgLinesForSlug(slug);
           }
 
-          function onUp() {
+          function onUp(ev) {
             document.removeEventListener('mousemove', onMove);
             document.removeEventListener('mouseup', onUp);
             nodeEl.classList.remove('is-dragging');
 
             if (!moved) {
-              // Handle click-to-connect
               graphSelectedEdge = null;
+              if (graphMultiSelectMode || ev.shiftKey || ev.ctrlKey || ev.metaKey) {
+                graphConnectSourceSlug = null;
+                if (graphMultiSelectedSlugs.has(slug)) {
+                  graphMultiSelectedSlugs.delete(slug);
+                } else {
+                  graphMultiSelectedSlugs.add(slug);
+                }
+                renderRelatedGraphView();
+                return;
+              }
+              // Handle click-to-connect
               if (!graphConnectSourceSlug) {
                 graphConnectSourceSlug = slug;
                 renderRelatedGraphView();
@@ -11402,6 +11439,36 @@
       if (chkGraphConnectedOnly) {
         chkGraphConnectedOnly.addEventListener('change', function () {
           graphShowConnectedOnly = Boolean(chkGraphConnectedOnly.checked);
+          renderRelatedGraphView();
+        });
+      }
+
+      if (chkGraphMultiselect) {
+        chkGraphMultiselect.addEventListener('change', function () {
+          graphMultiSelectMode = Boolean(chkGraphMultiselect.checked);
+          if (graphMultiSelectMode) {
+            graphConnectSourceSlug = null;
+            graphSelectedEdge = null;
+          }
+          renderRelatedGraphView();
+        });
+      }
+
+      if (btnGraphLinkGroup) {
+        btnGraphLinkGroup.addEventListener('click', function () {
+          var slugs = Array.from(graphMultiSelectedSlugs);
+          if (slugs.length < 2) return;
+          graphMultiSelectedSlugs.clear();
+          mutateRelatedConnection({
+            action: 'connect-group',
+            slugs: slugs
+          });
+        });
+      }
+
+      if (btnGraphClearGroup) {
+        btnGraphClearGroup.addEventListener('click', function () {
+          graphMultiSelectedSlugs.clear();
           renderRelatedGraphView();
         });
       }

@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: true
 hidden: false
 created_at: "2026-11-30T23:33:15.364Z"
-updated_at: "2026-11-30T23:37:23.697Z"
+updated_at: "2026-12-01T00:23:44.029Z"
 thumbnail_image: "/images/models/kawaii-pepper-pin-and-box/3d-model-kawaii-pepper-pin-and-box-thumb.webp"
 cover_image: "/images/models/kawaii-pepper-pin-and-box/3d-model-kawaii-pepper-pin-and-box-main.webp"
 gallery_images:
@@ -49,6 +49,8 @@ youtube_shorts:
   - "U0qcXYkoLoE"
 youtube_videos: []
 youtube_id: "TR5qS8iJEvg"
+related_models:
+  - "kawaii-cute-mountain-box-pin"
 ---
 As seen at MRRF 2026!
 

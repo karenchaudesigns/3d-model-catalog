@@ -1,20 +1,15 @@
 ---
-model_id: 556114
-permalink: /model/556114-d20-coaster/
-redirect_from:
-  - /models/d20-coaster/
-  - /models/d20-coaster
-  - /model/556114/
-  - /model/556114
 title: "d20 coaster"
 extended_title: ""
 tagline: "Critical hit! Protect your games & tables with a natural 20."
 shortname: "d20-coaster"
 category: "gifts-decor"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:07:24.974Z"
 thumbnail_image: "/images/models/d20-coaster/3d-model-d20-coaster-thumb.webp"
 cover_image: "/images/models/d20-coaster/3d-model-d20-coaster-main.webp"
 gallery_images:
@@ -48,6 +43,8 @@ youtube_shorts:
   - "GIk3R-WAuMw"
 youtube_videos: []
 youtube_id: "GIk3R-WAuMw"
+related_models:
+  - "multi-color-d20-coaster"
 ---
 A coaster in the design of a 20-sided die!
 

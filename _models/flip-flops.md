@@ -1,11 +1,4 @@
 ---
-model_id: 1920289
-permalink: /model/1920289-flip-flops/
-redirect_from:
-  - /models/flip-flops/
-  - /models/flip-flops
-  - /model/1920289/
-  - /model/1920289
 title: "Flip flops"
 extended_title: "March Magnets"
 tagline: "Flip flops magnet I designed for day 16 of my March Magnets design challenge."
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:59:23.086Z"
-updated_at: "2026-11-30T22:59:23.086Z"
+updated_at: "2026-12-01T01:00:32.602Z"
 thumbnail_image: "/images/models/flip-flops/3d-model-flip-flops-thumb.webp"
 cover_image: "/images/models/flip-flops/3d-model-flip-flops-main.webp"
 gallery_images:
@@ -44,6 +37,8 @@ youtube_shorts:
   - "JLyoIJOBM5M"
 youtube_videos: []
 youtube_id: "JLyoIJOBM5M"
+related_models:
+  - "kawaii-palm-tree"
 ---
 Multi-color flip flops with optional magnet hole.
 

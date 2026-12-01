@@ -1,11 +1,4 @@
 ---
-model_id: 1042894
-permalink: /model/1042894-kawaii-faceplate-for-gen2-decor-drawers-1x1-single/
-redirect_from:
-  - /models/kawaii-faceplate-for-gen2-decor-drawers-1x1-single/
-  - /models/kawaii-faceplate-for-gen2-decor-drawers-1x1-single
-  - /model/1042894/
-  - /model/1042894
 title: "Kawaii Faceplate for GEN2 Decor Drawers 1x1 (Single)"
 extended_title: "Quick Swap"
 tagline: "Cute interchangeable drawer faceplate with built-in handles for the GEN2 Decor Drawers by Jerrari."
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:05:18.718Z"
 thumbnail_image: "/images/models/kawaii-faceplate-for-gen2-decor-drawers-1x1-single/3d-model-kawaii-faceplate-for-gen2-decor-drawers-1x1-single-thumb.webp"
 cover_image: "/images/models/kawaii-faceplate-for-gen2-decor-drawers-1x1-single/3d-model-kawaii-faceplate-for-gen2-decor-drawers-1x1-single-main.webp"
 gallery_images: []
@@ -39,6 +32,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "kawaii-faceplate-for-gen2-decor-drawers-1x0-5-slim-single"
 ---
 Quick swap faceplates designed for the [GEN2 Decor Drawers](https://www.printables.com/model/964551-gen2-decor-drawers-standard) by Jerrari
 

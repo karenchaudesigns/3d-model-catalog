@@ -1,20 +1,15 @@
 ---
-model_id: 1038710
-permalink: /model/1038710-articulated-kawaii-pumpkin/
-redirect_from:
-  - /models/articulated-kawaii-pumpkin/
-  - /models/articulated-kawaii-pumpkin
-  - /model/1038710/
-  - /model/1038710
 title: "Articulated Kawaii Pumpkin"
 extended_title: "Halloween flexi fidget toy/keychain"
 tagline: "Cute and fun fidget for you and your trick or treaters!"
 shortname: "articulated-kawaii-pumpkin"
 category: "seasonal"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:05:05.744Z"
 thumbnail_image: "/images/models/articulated-kawaii-pumpkin/3d-model-articulated-kawaii-pumpkin-thumb.webp"
 cover_image: "/images/models/articulated-kawaii-pumpkin/3d-model-articulated-kawaii-pumpkin-main.webp"
 gallery_images: []
@@ -38,6 +33,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "articulated-kawaii-ghosts"
+  - "articulated-kawaii-candy-corn"
 products:
   - name: "Keychain with clips"
     url: "https://amzn.to/45NMF2P"

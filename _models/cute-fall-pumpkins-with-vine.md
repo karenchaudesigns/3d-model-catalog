@@ -1,20 +1,15 @@
 ---
-model_id: 587616
-permalink: /model/587616-cute-fall-pumpkins-with-vine/
-redirect_from:
-  - /models/cute-fall-pumpkins-with-vine/
-  - /models/cute-fall-pumpkins-with-vine
-  - /model/587616/
-  - /model/587616
 title: "Cute fall pumpkins with vine"
 extended_title: "Autumn seasonal decor | Thanksgiving magnets | Pumpkin Spice Latte \"PSL\""
 tagline: "Cute pumpkins for the cozy season! Add any size magnet you want to the back and stick it everywhere!"
 shortname: "cute-fall-pumpkins-with-vine"
 category: "seasonal"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:06:18.590Z"
 thumbnail_image: "/images/models/cute-fall-pumpkins-with-vine/3d-model-cute-fall-pumpkins-with-vine-thumb.webp"
 cover_image: "/images/models/cute-fall-pumpkins-with-vine/3d-model-cute-fall-pumpkins-with-vine-main.webp"
 gallery_images:
@@ -45,6 +40,8 @@ youtube_shorts: []
 youtube_videos:
   - "4XcHzY97t9o"
 youtube_id: "4XcHzY97t9o"
+related_models:
+  - "patch-the-pumpkin-duck"
 products:
   - name: "Magnets"
     url: "https://amzn.to/3Pw5kLD"

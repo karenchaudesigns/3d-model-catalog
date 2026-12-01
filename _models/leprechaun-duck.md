@@ -9,7 +9,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-11-30T21:34:17.206Z"
-updated_at: "2026-11-30T23:55:10.846Z"
+updated_at: "2026-12-01T01:05:51.499Z"
 thumbnail_image: "/images/models/leprechaun-duck/3d-model-leprechaun-duck-thumb.webp"
 cover_image: "/images/models/leprechaun-duck/3d-model-leprechaun-duck-main.webp"
 gallery_images: []
@@ -48,5 +48,7 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "lucky-shamrock-coin"
 ---
 

@@ -1,11 +1,4 @@
 ---
-model_id: 1572745
-permalink: /model/1572745-cute-rubber-duck-planter-trinket-dish-set/
-redirect_from:
-  - /models/cute-rubber-duck-planter-trinket-dish-set/
-  - /models/cute-rubber-duck-planter-trinket-dish-set
-  - /model/1572745/
-  - /model/1572745
 title: "Cute Rubber Duck Planter & Trinket Dish Set"
 extended_title: ""
 tagline: "This charming duck decor set comes with a planter, pond-shaped drip tray, and matching dish for versatile decor use."
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: true
 hidden: false
 created_at: "2026-11-30T23:27:57.328Z"
-updated_at: "2026-11-30T23:27:57.328Z"
+updated_at: "2026-12-01T01:01:59.083Z"
 thumbnail_image: "/images/models/cute-rubber-duck-planter-trinket-dish-set/3d-model-cute-rubber-duck-planter-trinket-dish-set-thumb.webp"
 cover_image: "/images/models/cute-rubber-duck-planter-trinket-dish-set/3d-model-cute-rubber-duck-planter-trinket-dish-set-main.webp"
 gallery_images:
@@ -60,6 +53,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "rubber-duck-business-card-holder"
 ---
 Combining fun and functionality, this duck decor set features a rubber duck model with a smooth recessed area on the back for use as a dish or tray, a version with drainage holes for use as a planter, and a pond-shaped tray to complete the set.
 

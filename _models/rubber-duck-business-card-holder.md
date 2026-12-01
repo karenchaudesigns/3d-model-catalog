@@ -1,11 +1,4 @@
 ---
-model_id: 1731757
-permalink: /model/1731757-rubber-duck-business-card-holder/
-redirect_from:
-  - /models/rubber-duck-business-card-holder/
-  - /models/rubber-duck-business-card-holder
-  - /model/1731757/
-  - /model/1731757
 title: "Rubber Duck Business Card Holder"
 extended_title: ""
 tagline: "Have your business cards held up by these two ducks in a pond!"
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: true
 hidden: false
 created_at: "2026-11-30T23:30:52.337Z"
-updated_at: "2026-11-30T23:30:52.337Z"
+updated_at: "2026-12-01T01:01:59.086Z"
 thumbnail_image: "/images/models/rubber-duck-business-card-holder/3d-model-rubber-duck-business-card-holder-thumb.webp"
 cover_image: "/images/models/rubber-duck-business-card-holder/3d-model-rubber-duck-business-card-holder-main.webp"
 gallery_images:
@@ -60,6 +53,8 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "cute-rubber-duck-planter-trinket-dish-set"
 ---
 Features
 - This cute business card holder features two ducks in a pond!

@@ -1,11 +1,4 @@
 ---
-model_id: 1916823
-permalink: /model/1916823-paint-brush-holder-compatible-with-gridfinity/
-redirect_from:
-  - /models/paint-brush-holder-compatible-with-gridfinity/
-  - /models/paint-brush-holder-compatible-with-gridfinity
-  - /model/1916823/
-  - /model/1916823
 title: "Paint Brush Holder - Compatible with Gridfinity"
 extended_title: "Bristles Down"
 tagline: "Gridfinity-compatible paint brush holder to hang your brushes bristles down to prevent water from damaging the ferrule."
@@ -16,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-01T01:05:40.485Z"
 thumbnail_image: "/images/models/paint-brush-holder-compatible-with-gridfinity/3d-model-paint-brush-holder-compatible-with-gridfinity-thumb.webp"
 cover_image: "/images/models/paint-brush-holder-compatible-with-gridfinity/3d-model-paint-brush-holder-compatible-with-gridfinity-main.webp"
 gallery_images:
@@ -51,6 +44,9 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+related_models:
+  - "paint-brush-rack"
+  - "graduated-paint-brush-racks"
 ---
 - Save your brushes by hanging them bristles down to prevent water collecting in the ferrule.
 - Compatible with the Gridfinity system by Zack Freedman

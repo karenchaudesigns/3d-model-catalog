@@ -1231,8 +1231,20 @@ function updateModelFieldsOnDisk(slug, fields = {}) {
   const description = fields.description !== undefined ? String(fields.description) : existing.description;
   const printSettings = fields.printSettings !== undefined ? String(fields.printSettings) : (fields.print_settings !== undefined ? String(fields.print_settings) : existing.printSettings);
 
-  const yamlLines = [
-    '---',
+  const yamlLines = ['---'];
+  if (existing.model_id) {
+    yamlLines.push(`model_id: ${existing.model_id}`);
+  }
+  if (existing.permalink) {
+    yamlLines.push(`permalink: ${existing.permalink}`);
+  }
+  if (Array.isArray(existing.redirect_from) && existing.redirect_from.length > 0) {
+    yamlLines.push('redirect_from:');
+    existing.redirect_from.forEach((r) => {
+      yamlLines.push(`  - ${r}`);
+    });
+  }
+  yamlLines.push(
     `title: ${yamlQuote(cleanTitle)}`,
     `extended_title: ${yamlQuote(resolvedExtendedTitle)}`,
     `tagline: ${yamlQuote(resolvedTagline)}`,
@@ -1246,7 +1258,7 @@ function updateModelFieldsOnDisk(slug, fields = {}) {
     `updated_at: ${yamlQuote(new Date().toISOString())}`,
     `thumbnail_image: ${yamlQuote(thumbWebPath)}`,
     `cover_image: ${yamlQuote(mainWebPath)}`
-  ];
+  );
 
   if (Array.isArray(existing.gallery_images) && existing.gallery_images.length > 0) {
     yamlLines.push('gallery_images:');
@@ -1395,10 +1407,10 @@ app.post('/api/models/related', (req, res) => {
     const targetSlug = String(req.body.targetSlug || '').replace(/\.md$/, '').trim();
     const newTargetSlug = String(req.body.newTargetSlug || '').replace(/\.md$/, '').trim();
 
-    if (!['connect', 'disconnect', 'reassign'].includes(action)) {
-      return res.status(400).json({ error: 'Invalid action. Use connect, disconnect, or reassign.' });
+    if (!['connect', 'disconnect', 'reassign', 'connect-group'].includes(action)) {
+      return res.status(400).json({ error: 'Invalid action. Use connect, disconnect, reassign, or connect-group.' });
     }
-    if (!sourceSlug || !targetSlug || sourceSlug === targetSlug) {
+    if (action !== 'connect-group' && (!sourceSlug || !targetSlug || sourceSlug === targetSlug)) {
       return res.status(400).json({ error: 'Valid distinct sourceSlug and targetSlug are required.' });
     }
     if (action === 'reassign' && (!newTargetSlug || newTargetSlug === sourceSlug || newTargetSlug === targetSlug)) {
@@ -1421,8 +1433,6 @@ app.post('/api/models/related', (req, res) => {
         .filter((s) => s && s !== selfSlug && !seen.has(s) && seen.add(s));
     };
 
-    const source = loadModel(sourceSlug);
-    const target = loadModel(targetSlug);
     const pending = new Map();
 
     const getList = (slug, initial) => {
@@ -1444,14 +1454,38 @@ app.post('/api/models/related', (req, res) => {
       pending.set(bSlug, getList(bSlug, bInitial).filter((s) => s !== aSlug));
     };
 
-    if (action === 'connect') {
-      addLink(sourceSlug, source.related_models, targetSlug, target.related_models);
-    } else if (action === 'disconnect') {
-      removeLink(sourceSlug, source.related_models, targetSlug, target.related_models);
-    } else if (action === 'reassign') {
-      const newTarget = loadModel(newTargetSlug);
-      removeLink(sourceSlug, source.related_models, targetSlug, target.related_models);
-      addLink(sourceSlug, source.related_models, newTargetSlug, newTarget.related_models);
+    if (action === 'connect-group') {
+      const seenGroup = new Set();
+      const groupSlugs = (Array.isArray(req.body.slugs) ? req.body.slugs : [])
+        .map((s) => String(s || '').replace(/\.md$/, '').trim())
+        .filter((s) => s && !seenGroup.has(s) && seenGroup.add(s));
+      if (groupSlugs.length < 2) {
+        return res.status(400).json({ error: 'At least 2 distinct slugs are required for connect-group.' });
+      }
+      const loadedGroup = groupSlugs.map((s) => ({ slug: s, model: loadModel(s) }));
+      for (let i = 0; i < loadedGroup.length; i++) {
+        for (let j = i + 1; j < loadedGroup.length; j++) {
+          addLink(
+            loadedGroup[i].slug,
+            loadedGroup[i].model.related_models,
+            loadedGroup[j].slug,
+            loadedGroup[j].model.related_models
+          );
+        }
+      }
+    } else {
+      const source = loadModel(sourceSlug);
+      const target = loadModel(targetSlug);
+
+      if (action === 'connect') {
+        addLink(sourceSlug, source.related_models, targetSlug, target.related_models);
+      } else if (action === 'disconnect') {
+        removeLink(sourceSlug, source.related_models, targetSlug, target.related_models);
+      } else if (action === 'reassign') {
+        const newTarget = loadModel(newTargetSlug);
+        removeLink(sourceSlug, source.related_models, targetSlug, target.related_models);
+        addLink(sourceSlug, source.related_models, newTargetSlug, newTarget.related_models);
+      }
     }
 
     const updatedModels = [];

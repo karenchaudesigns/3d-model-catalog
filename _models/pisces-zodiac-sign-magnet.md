@@ -9,7 +9,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T23:02:05.911Z"
-updated_at: "2026-11-30T23:55:10.841Z"
+updated_at: "2026-12-01T01:00:00.345Z"
 thumbnail_image: "/images/models/pisces-zodiac-sign-magnet/3d-model-pisces-zodiac-sign-magnet-thumb.webp"
 cover_image: "/images/models/pisces-zodiac-sign-magnet/3d-model-pisces-zodiac-sign-magnet-main.webp"
 gallery_images: []
@@ -36,5 +36,7 @@ youtube_shorts:
   - "nEu921KlZXU"
 youtube_videos: []
 youtube_id: "nEu921KlZXU"
+related_models:
+  - "aries-zodiac-sign-magnet"
 ---
 Multi-color Pisces circle magnet with optional indentation on the back for a magnet at least 2mm thick.
