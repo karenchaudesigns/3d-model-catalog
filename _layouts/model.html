@@ -691,7 +691,7 @@ layout: default
                 </div>
                 <div class="model-thumb-body">
                   <div class="model-card-meta-row">
-                    <span class="model-card-category">{{ m_cat.title | default: m.category }}</span>
+                    <span class="model-card-category" data-cat="{{ m.category }}">{{ m_cat.title | default: m.category }}</span>
                     {% if m.fan_favorite == true %}
                       <span class="fan-favorite-badge">⭐ Fan Favorite</span>
                     {% endif %}
@@ -1282,7 +1282,7 @@ layout: default
           '</div>' +
           '<div class="model-thumb-body">' +
           '<div class="model-card-meta-row">' +
-          '<span class="model-card-category">' + safeCat + '</span>' +
+          '<span class="model-card-category" data-cat="' + escapeHtml(m.category || '') + '">' + safeCat + '</span>' +
           fanFavBadge +
           exclusiveBadge +
           premiumBadge +
