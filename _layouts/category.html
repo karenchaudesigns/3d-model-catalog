@@ -187,9 +187,6 @@ layout: default
                 {% if model.fan_favorite == true %}
                   <span class="fan-favorite-badge">⭐ Fan Favorite</span>
                 {% endif %}
-                {% if model.makerworld_exclusive == true %}
-                  <span class="exclusive-badge">MakerWorld Exclusive</span>
-                {% endif %}
                 {% if model.premium == true %}
                   <span class="premium-badge">💎 Premium</span>
                 {% endif %}
@@ -197,13 +194,6 @@ layout: default
               <h2 class="model-card-title">{{ model.title }}</h2>
               {% if model.extended_title and model.extended_title != "" %}
                 <p class="model-card-extended-title">{{ model.extended_title }}</p>
-              {% endif %}
-              {% if model.tags and model.tags.size > 0 %}
-                <div class="model-card-tags">
-                  {% for t in model.tags limit: 3 %}
-                    <span class="mini-tag">#{{ t }}</span>
-                  {% endfor %}
-                </div>
               {% endif %}
               {% if model_platforms != "" %}
                 <div class="model-card-platforms" aria-label="Available download platforms">

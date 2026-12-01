@@ -695,9 +695,6 @@ layout: default
                     {% if m.fan_favorite == true %}
                       <span class="fan-favorite-badge">⭐ Fan Favorite</span>
                     {% endif %}
-                    {% if m.makerworld_exclusive == true %}
-                      <span class="exclusive-badge">MakerWorld Exclusive</span>
-                    {% endif %}
                     {% if m.premium == true %}
                       <span class="premium-badge">💎 Premium</span>
                     {% endif %}
@@ -705,13 +702,6 @@ layout: default
                   <h3 class="model-card-title">{{ m.title }}</h3>
                   {% if m.extended_title and m.extended_title != "" %}
                     <p class="model-card-extended-title">{{ m.extended_title }}</p>
-                  {% endif %}
-                  {% if m.tags and m.tags.size > 0 %}
-                    <div class="model-card-tags" style="margin-top:auto;padding-top:0.4rem;">
-                      {% for tag in m.tags limit:3 %}
-                        <span class="mini-tag">#{{ tag }}</span>
-                      {% endfor %}
-                    </div>
                   {% endif %}
                 </div>
               </a>
@@ -1240,10 +1230,6 @@ layout: default
           ? '<span class="fan-favorite-badge">⭐ Fan Favorite</span>'
           : '';
 
-        var exclusiveBadge = m.makerworld_exclusive
-          ? '<span class="exclusive-badge">MakerWorld Exclusive</span>'
-          : '';
-
         var premiumBadge = m.premium
           ? '<span class="premium-badge">💎 Premium</span>'
           : '';
@@ -1264,14 +1250,6 @@ layout: default
             '</span>' +
             '<div class="shared-tags-list">' + tagPills + extraCount + '</div>' +
             '</div>';
-        } else if (m.tags && m.tags.length > 0) {
-          var normalTags = m.tags.slice(0, 3).map(function (tag) {
-            return '<span class="mini-tag">#' + escapeHtml(tag) + '</span>';
-          }).join('');
-          sharedTagsHtml =
-            '<div class="model-card-tags" style="margin-top:auto;padding-top:0.4rem;">' +
-            normalTags +
-            '</div>';
         }
 
         return (
@@ -1284,7 +1262,6 @@ layout: default
           '<div class="model-card-meta-row">' +
           '<span class="model-card-category" data-cat="' + escapeHtml(m.category || '') + '">' + safeCat + '</span>' +
           fanFavBadge +
-          exclusiveBadge +
           premiumBadge +
           '</div>' +
           '<h3 class="model-card-title">' + safeTitle + '</h3>' +
