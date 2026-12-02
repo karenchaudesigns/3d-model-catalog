@@ -42,7 +42,7 @@ downloads:
       url: "https://than.gs/m/1063323?affiliateCode=kcd"
   cults3d:
     - label: "KCD"
-      url: "Cults3D: https://cults3d.com/en/3d-model/tool/kcd-gift-box-holds-6-heart-display-stands"
+      url: "https://cults3d.com/en/3d-model/tool/kcd-gift-box-holds-6-heart-display-stands"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
