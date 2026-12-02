@@ -1,4 +1,13 @@
 ---
+model_id: 554400
+permalink: /model/554400-meeple-dice-tray-trinket-tray-catch-all-tray/
+redirect_from:
+  - /models/meeple-dice-tray-trinket-tray-catch-all-tray/
+  - /models/meeple-dice-tray-trinket-tray-catch-all-tray
+  - /model/meeple-dice-tray-trinket-tray-catch-all-tray/
+  - /model/meeple-dice-tray-trinket-tray-catch-all-tray
+  - /model/554400/
+  - /model/554400
 title: "Meeple dice tray / trinket tray / catch-all tray"
 extended_title: "Board game room decoration"
 tagline: "This dice tray in the shape of a meeple board game piece is both functional and decorative!"
@@ -9,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T18:39:04.338Z"
+updated_at: "2026-12-02T00:52:32.895Z"
 thumbnail_image: "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-thumb.webp"
 cover_image: "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-main.webp"
 gallery_images:
@@ -35,7 +44,7 @@ tags:
   - "trinketdish"
   - "gameroomdecor"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/794337-multi-purpose-meeple-dice-tray-game-room-decor"
   printables: "https://www.printables.com/model/554400-meeple-dice-tray-trinket-tray-catch-all-tray-board"
   thangs: "https://than.gs/m/917413?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/game/meeple-dice-tray-trinket-tray-catch-all-tray-board-game-room-decoration"
