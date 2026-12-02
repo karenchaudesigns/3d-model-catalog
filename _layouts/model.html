@@ -260,7 +260,7 @@ layout: default
         {% if has_makerworld or has_printables or has_thangs or has_cults3d %}
           <section class="download-panel" aria-labelledby="download-heading">
             <h2 class="download-heading" id="download-heading">{% if page.premium == true %}Get 3D Print Files{% else %}Download 3D Print Files{% endif %}</h2>
-            <p class="download-subtext">{% if page.makerworld_exclusive == true %}Exclusively available on MakerWorld (STL / 3MF print profiles):{% elsif page.premium == true %}Available as a premium design on verified 3D printing repositories:{% else %}Available on verified 3D printing repositories (STL / 3MF print profiles):{% endif %}</p>
+            <p class="download-subtext">{% if page.makerworld_exclusive == true %}Exclusively available on MakerWorld:{% elsif page.premium == true %}Available as a premium download on:{% else %}Available to download on:{% endif %}</p>
             <div class="download-buttons">
               {% if has_makerworld %}
                 {% if page.downloads.makerworld.first %}
@@ -913,7 +913,7 @@ layout: default
     <div class="recommendations-header">
       <span class="eyebrow">Explore More Prints</span>
       <h2 class="section-title" id="recommendations-heading">You Might Also Like</h2>
-      <p class="recommendations-subtitle">Discover community favorites, models sharing similar tags, and related designs from our collection.</p>
+      <p class="recommendations-subtitle">More cute collectibles, FUNctional prints, and related designs from the catalog.</p>
     </div>
 
     <div class="model-recommendations-grid" id="recommendations-grid">

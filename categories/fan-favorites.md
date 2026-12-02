@@ -3,7 +3,7 @@ layout: category
 title: "Fan Favorites"
 category_slug: "fan-favorites"
 permalink: /categories/fan-favorites/
-description: "Most downloaded articulated models, print-in-place fidgets, and community-loved designs."
+description: "Community favorites—including collectible ducks, squishy TPU squeaky toys, and articulated fidgets."
 ---
 
-Our highest-rated community prints across MakerWorld, Printables, and Thangs—featuring print-in-place joints and zero-assembly designs.
+My most-loved and most-printed community favorites—featuring collectible rubber ducks, squishy TPU squeaky toys, print-in-place articulated fidgets, and clever everyday designs.

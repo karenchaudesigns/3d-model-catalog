@@ -3,7 +3,7 @@ layout: category
 title: "Gifts & Decor"
 category_slug: "gifts-decor"
 permalink: /categories/gifts-decor/
-description: "Sculptural planters, spiral ribbed vases, and modern architectural home accents."
+description: "Collectible ducks, desk companions, miniatures, and cute giftable 3D prints."
 ---
 
-Modern decorative pieces designed to highlight matte, silk, and stone-filled filaments with clean geometric textures.
+Playful collectibles, miniature scenes, cute rubber ducks, and cheerful desk decor designed to make fun gifts or brighten up your space.

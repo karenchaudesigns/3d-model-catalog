@@ -3,7 +3,7 @@ layout: category
 title: "Seasonal"
 category_slug: "seasonal"
 permalink: /categories/seasonal/
-description: "Festive tabletop decor, geometric ornaments, and holiday 3D printables."
+description: "Festive magnets, Halloween gravestones, mooncake coasters, and holiday fidgets year-round."
 ---
 
-Limited-edition holiday centerpieces, autumn coasters, and festive ornaments designed for quick multi-color or single-extruder prints.
+Holiday prints for every season—including spooky-cute Halloween fidgets and gravestones, Mid-Autumn mooncake coasters, Valentine's treats, and festive Christmas charms and ornaments.
