@@ -5883,6 +5883,8 @@
             <option value="date-asc">Created Date (Oldest First)</option>
             <option value="updated-desc">Updated Date (Newest First)</option>
             <option value="updated-asc">Updated Date (Oldest First)</option>
+            <option value="id-desc">ID (High &rarr; Low)</option>
+            <option value="id-asc">ID (Low &rarr; High)</option>
           </select>
           <span class="catalog-control-label">Then By:</span>
           <select class="catalog-select-control" id="sort-catalog-by-secondary" aria-label="Then sort models by">
@@ -5896,6 +5898,8 @@
             <option value="date-asc">Created Date (Oldest First)</option>
             <option value="updated-desc">Updated Date (Newest First)</option>
             <option value="updated-asc">Updated Date (Oldest First)</option>
+            <option value="id-desc">ID (High &rarr; Low)</option>
+            <option value="id-asc">ID (Low &rarr; High)</option>
           </select>
           <span class="catalog-models-counter-badge" id="catalog-filtered-counter">73 models</span>
         </div>
@@ -11067,6 +11071,43 @@
           return true;
         });
 
+        function getModelPlatformId(m) {
+          var dl = (m && m.downloads) || {};
+          var platforms = catalogPlatformFilters.length > 0
+            ? catalogPlatformFilters
+            : ['makerworld', 'printables', 'thangs', 'cults3d'];
+          var bestId = 0;
+
+          function checkUrl(plat, url) {
+            if (!url) return;
+            var s = String(url).trim();
+            var match = null;
+            if (plat === 'makerworld') {
+              match = s.match(/makerworld\.com\/[^/]+\/models\/(\d+)/i);
+            } else if (plat === 'printables') {
+              match = s.match(/printables\.com\/model\/(\d+)/i);
+            } else if (plat === 'thangs') {
+              match = s.match(/than\.gs\/m\/(\d+)/i) || s.match(/thangs\.com\/[^\s]*?(\d+)(?:[/?#-]|$)/i);
+            }
+            if (match) {
+              var num = parseInt(match[1], 10);
+              if (num > bestId) bestId = num;
+            }
+          }
+
+          platforms.forEach(function (plat) {
+            var val = dl[plat];
+            if (Array.isArray(val)) {
+              val.forEach(function (item) {
+                checkUrl(plat, typeof item === 'string' ? item : (item && item.url));
+              });
+            } else {
+              checkUrl(plat, val);
+            }
+          });
+          return bestId;
+        }
+
         // Sorting
         function compareModelsByMode(a, b, curA, curB, mode) {
           if (mode === 'name-asc') {
@@ -11074,6 +11115,14 @@
           }
           if (mode === 'name-desc') {
             return (curB.title || b.slug || '').localeCompare(curA.title || a.slug || '');
+          }
+          if (mode === 'id-desc' || mode === 'id-asc') {
+            var idA = getModelPlatformId(a);
+            var idB = getModelPlatformId(b);
+            if (!idA && !idB) return 0;
+            if (!idA) return 1;
+            if (!idB) return -1;
+            return mode === 'id-desc' ? (idB - idA) : (idA - idB);
           }
           if (mode === 'photos-desc') {
             return getModelPhotoCount(b) - getModelPhotoCount(a);
