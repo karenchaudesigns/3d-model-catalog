@@ -1560,18 +1560,12 @@ a {
 .seasonal-priority-banner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.5rem;
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-left: 4px solid var(--accent-terracotta);
-  border-radius: var(--radius-sm);
-  padding: 0.7rem 1rem;
-  margin-bottom: 1.25rem;
-  font-size: 0.88rem;
-  color: var(--text-secondary);
-  box-shadow: var(--shadow-card);
+  margin: -0.5rem 0 1rem;
+  padding: 0 0.15rem;
+  font-size: 0.84rem;
+  color: var(--text-muted);
 }
 
 .seasonal-priority-banner strong {

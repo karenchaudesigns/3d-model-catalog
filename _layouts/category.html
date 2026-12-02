@@ -50,12 +50,6 @@ layout: default
     </div>
   {% endif %}
 
-  {% if current_slug == "seasonal" and category_models.size > 0 %}
-    <div class="seasonal-priority-banner" id="seasonal-priority-banner">
-      <span>Showing designs for <strong id="seasonal-active-label">Autumn, Thanksgiving &amp; Holiday Gifting</strong> at the top</span>
-      <span class="seasonal-priority-pill" id="seasonal-active-pill">🍂 Current Season &amp; Upcoming Holidays</span>
-    </div>
-  {% endif %}
 
   {% if category_models.size > 0 %}
     <div class="catalog-search-bar" role="search">
@@ -128,6 +122,12 @@ layout: default
 
   <!-- Category Model Grid: 4-5 columns on desktop, 2-3 on mobile -->
   {% if category_models.size > 0 %}
+    {% if current_slug == "seasonal" %}
+      <p class="seasonal-priority-banner" id="seasonal-priority-banner">
+        <span class="seasonal-priority-pill" id="seasonal-active-pill">🍂 Current Season</span>
+        <span>Showing <strong id="seasonal-active-label">Autumn, Thanksgiving &amp; Holiday Gifting</strong> first</span>
+      </p>
+    {% endif %}
     <div class="model-thumbnail-grid" id="category-model-grid">
       {% for model in category_models %}
         {% if model.thumbnail_image %}
