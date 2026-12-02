@@ -1,4 +1,13 @@
 ---
+model_id: 1038710
+permalink: /model/1038710-articulated-kawaii-pumpkin/
+redirect_from:
+  - /models/articulated-kawaii-pumpkin/
+  - /models/articulated-kawaii-pumpkin
+  - /model/articulated-kawaii-pumpkin/
+  - /model/articulated-kawaii-pumpkin
+  - /model/1038710/
+  - /model/1038710
 title: "Articulated Kawaii Pumpkin"
 extended_title: "Halloween flexi fidget toy/keychain"
 tagline: "Cute and fun fidget for you and your trick or treaters!"
@@ -9,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:21:51.969Z"
+updated_at: "2026-12-02T00:46:40.391Z"
 thumbnail_image: "/images/models/articulated-kawaii-pumpkin/3d-model-articulated-kawaii-pumpkin-thumb.webp"
 cover_image: "/images/models/articulated-kawaii-pumpkin/3d-model-articulated-kawaii-pumpkin-main.webp"
 gallery_images: []
@@ -30,7 +39,8 @@ downloads:
   printables: "https://www.printables.com/model/1038710-articulated-kawaii-pumpkin-halloween-flexi-fidget"
   thangs: ""
   cults3d:
-    - url: "https://cults3d.com/en/3d-model/home/articulated-kawaii-pumpkin-keychain-halloween-thanksgiving-flexi-fidget-toy"
+    - label: "Face"
+      url: "https://cults3d.com/en/3d-model/home/articulated-kawaii-pumpkin-keychain-halloween-thanksgiving-flexi-fidget-toy"
     - label: "No face"
       url: "https://cults3d.com/en/3d-model/various/articulated-pumpkin-keychain-halloween-flexi-fidget-toy-print-in-place"
 youtube_shorts: []
