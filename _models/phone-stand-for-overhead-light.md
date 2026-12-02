@@ -33,7 +33,7 @@ tags:
 downloads:
   makerworld: ""
   printables: ""
-  thangs: ""
+  thangs: "https://than.gs/m/972888?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []
