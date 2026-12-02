@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T04:14:22.602Z"
+updated_at: "2026-12-02T04:15:59.485Z"
 thumbnail_image: "/images/models/halloween-gravestone-starter-pack/3d-model-halloween-gravestone-starter-pack-thumb.webp"
 cover_image: "/images/models/halloween-gravestone-starter-pack/3d-model-halloween-gravestone-starter-pack-main.webp"
 gallery_images:
@@ -63,6 +63,10 @@ downloads:
       url: "https://than.gs/m/943241?affiliateCode=kcd"
     - label: "Spider Web Template"
       url: "https://than.gs/m/942790?affiliateCode=kcd"
+    - label: "Rectangular Spider Web"
+      url: "https://than.gs/m/942376?affiliateCode=kcd"
+    - label: "Blank Template"
+      url: "https://than.gs/m/941958?affiliateCode=kcd"
   cults3d:
     - label: "\"LIVED LOL-ED LOVED\" + Optional Big Sturdy Base"
       url: "https://cults3d.com/en/3d-model/home/lived-lol-ed-loved-funny-halloween-gravestone-optional-big-sturdy-base-fre"
