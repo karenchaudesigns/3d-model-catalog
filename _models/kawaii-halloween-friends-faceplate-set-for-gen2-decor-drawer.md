@@ -4,6 +4,8 @@ permalink: /model/1044030-kawaii-halloween-friends-faceplate-set-for-gen2-decor-
 redirect_from:
   - /models/kawaii-halloween-friends-faceplate-set-for-gen2-decor-drawer/
   - /models/kawaii-halloween-friends-faceplate-set-for-gen2-decor-drawer
+  - /model/kawaii-halloween-friends-faceplate-set-for-gen2-decor-drawer/
+  - /model/kawaii-halloween-friends-faceplate-set-for-gen2-decor-drawer
   - /model/1044030/
   - /model/1044030
 title: "Kawaii Halloween Friends Faceplate Set for GEN2 Decor Drawers 1x1 (Single)"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: true
 hidden: false
 created_at: "2026-11-30T23:23:18.527Z"
-updated_at: "2026-12-01T00:23:55.741Z"
+updated_at: "2026-12-02T03:47:36.211Z"
 thumbnail_image: "/images/models/kawaii-halloween-friends-faceplate-set-for-gen2-decor-drawer/3d-model-kawaii-halloween-friends-faceplate-set-for-gen2-decor-drawer-thumb.webp"
 cover_image: "/images/models/kawaii-halloween-friends-faceplate-set-for-gen2-decor-drawer/3d-model-kawaii-halloween-friends-faceplate-set-for-gen2-decor-drawer-main.webp"
 gallery_images:
@@ -47,8 +49,24 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1044030-kawaii-halloween-friends-faceplate-set-for-gen2-de"
-  thangs: ""
-  cults3d: ""
+  thangs:
+    - label: "Frankenstein"
+      url: "https://than.gs/m/1383158?affiliateCode=kcd"
+    - label: "Mummy"
+      url: "https://than.gs/m/1384283?affiliateCode=kcd"
+    - label: "Jack-O-Lantern"
+      url: "https://than.gs/m/1384285?affiliateCode=kcd"
+    - label: "Vampire"
+      url: "https://than.gs/m/1384286?affiliateCode=kcd"
+  cults3d:
+    - label: "Frankenstein"
+      url: "https://cults3d.com/en/3d-model/home/frankenstein-faceplate-for-gen2-decor-drawers-kawaii-halloween-friends"
+    - label: "Mummy"
+      url: "https://cults3d.com/en/3d-model/home/mummy-faceplate-for-gen2-decor-drawers-kawaii-halloween-friends"
+    - label: "Jack-O-Lantern"
+      url: "https://cults3d.com/en/3d-model/home/jack-o-lantern-faceplate-for-gen2-decor-drawers-kawaii-halloween-friends"
+    - label: "Vampire"
+      url: "https://cults3d.com/en/3d-model/home/vampire-faceplate-for-gen2-decor-drawers-kawaii-halloween-friends"
 youtube_shorts:
   - "N9Jm0UXa_jM"
   - "_XQrAb0U4is"
