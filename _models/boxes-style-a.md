@@ -4,6 +4,8 @@ permalink: /model/689542-boxes-style-a/
 redirect_from:
   - /models/boxes-style-a/
   - /models/boxes-style-a
+  - /model/boxes-style-a/
+  - /model/boxes-style-a
   - /model/689542/
   - /model/689542
 title: "Boxes - Style A"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T18:34:22.755Z"
+updated_at: "2026-12-02T02:45:33.269Z"
 thumbnail_image: "/images/models/boxes-style-a/3d-model-boxes-style-a-thumb.webp"
 cover_image: "/images/models/boxes-style-a/3d-model-boxes-style-a-main.webp"
 gallery_images: []
@@ -40,7 +42,8 @@ downloads:
   makerworld: "https://makerworld.com/en/models/896435-small-ribbon-gift-box-w-insert-for-batteries"
   printables: "https://www.printables.com/model/689542-boxes-style-a-sized-for-aa-batteries-basic-box-rib"
   thangs:
-    - url: "https://than.gs/m/975088?affiliateCode=kcd"
+    - label: "Basic"
+      url: "https://than.gs/m/975088?affiliateCode=kcd"
     - label: "Ribbon"
       url: "https://than.gs/m/975039?affiliateCode=kcd"
   cults3d: ""
