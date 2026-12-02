@@ -10,13 +10,13 @@ title: "Basketball"
 extended_title: "March Magnets"
 tagline: "Basketball magnet I designed for day 5 of my March Magnets design challenge."
 shortname: "basketball"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:57:20.588Z"
-updated_at: "2026-11-30T22:57:20.588Z"
+updated_at: "2026-12-02T05:32:43.014Z"
 thumbnail_image: "/images/models/basketball/3d-model-basketball-thumb.webp"
 cover_image: "/images/models/basketball/3d-model-basketball-main.webp"
 gallery_images:

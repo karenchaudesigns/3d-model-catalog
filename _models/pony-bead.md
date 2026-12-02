@@ -10,13 +10,13 @@ title: "Pony bead"
 extended_title: "Standard 6mm x 9mm | Beads for friendship bracelets and other beaded crafts! | Filament swatches"
 tagline: "Pony beads are great for kids crafting activities! Print them as filament swatches or to use up the last of your spools!"
 shortname: "pony-bead"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: true
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:15:29.755Z"
+updated_at: "2026-12-02T05:32:43.017Z"
 thumbnail_image: "/images/models/pony-bead/3d-model-pony-bead-thumb.webp"
 cover_image: "/images/models/pony-bead/3d-model-pony-bead-main.webp"
 gallery_images:

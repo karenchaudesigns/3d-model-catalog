@@ -12,13 +12,13 @@ title: "Lattice Pie with Pi Symbols"
 extended_title: "Pi-themed pie for Pi Day"
 tagline: "Get ready for Pi Day on March 14th with this pi-themed lattice pie design! Great for fridge magnets & other accessories!"
 shortname: "lattice-pie-with-pi-symbols"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T03:05:39.629Z"
+updated_at: "2026-12-02T05:32:43.015Z"
 thumbnail_image: "/images/models/lattice-pie-with-pi-symbols/3d-model-lattice-pie-with-pi-symbols-thumb.webp"
 cover_image: "/images/models/lattice-pie-with-pi-symbols/3d-model-lattice-pie-with-pi-symbols-main.webp"
 gallery_images: []

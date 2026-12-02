@@ -10,11 +10,13 @@ title: "\"Borrow a Cup\" Office Breakroom Signage"
 extended_title: ""
 tagline: "Keep this \"Borrow a Cup\" sign near the cups to provide instructions to keep your communal kitchen area running smoothly!"
 shortname: "borrow-a-cup-office-breakroom-signage"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-02T05:32:43.012Z"
 thumbnail_image: "/images/models/borrow-a-cup-office-breakroom-signage/3d-model-borrow-a-cup-office-breakroom-signage-thumb.webp"
 cover_image: "/images/models/borrow-a-cup-office-breakroom-signage/3d-model-borrow-a-cup-office-breakroom-signage-main.webp"
 gallery_images:

@@ -8,13 +8,13 @@ title: "TPU squeaky toy chicken"
 extended_title: "Use w/ \"The Squeaker!\" by SpoolDesigns"
 tagline: ""
 shortname: "tpu-squeaky-toy-chicken"
-category: "useful-prints"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-02T03:41:21.674Z"
-updated_at: "2026-12-02T03:41:21.674Z"
+updated_at: "2026-12-02T05:32:43.007Z"
 thumbnail_image: "/images/models/tpu-squeaky-toy-chicken/3d-model-tpu-squeaky-toy-chicken-thumb.webp"
 cover_image: "/images/models/tpu-squeaky-toy-chicken/3d-model-tpu-squeaky-toy-chicken-main.webp"
 gallery_images:
