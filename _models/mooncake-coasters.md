@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T02:16:58.642Z"
+updated_at: "2026-12-02T03:06:56.468Z"
 thumbnail_image: "/images/models/mooncake-coasters/3d-model-mooncake-coasters-thumb.webp"
 cover_image: "/images/models/mooncake-coasters/3d-model-mooncake-coasters-main.webp"
 gallery_images:
@@ -57,6 +57,8 @@ downloads:
       url: "https://than.gs/m/939128?affiliateCode=kcd"
     - label: "Coaster #4"
       url: "https://than.gs/m/939129?affiliateCode=kcd"
+    - label: "Border template"
+      url: "https://than.gs/m/939137?affiliateCode=kcd"
   cults3d:
     - label: "Coaster #4"
       url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-4-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"
