@@ -16,7 +16,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T00:02:02.861Z"
+updated_at: "2026-12-02T00:10:20.055Z"
 thumbnail_image: "/images/models/washi-tape-holder-travel-stationery-organizer/3d-model-washi-tape-holder-travel-stationery-organizer-thumb.webp"
 cover_image: "/images/models/washi-tape-holder-travel-stationery-organizer/3d-model-washi-tape-holder-travel-stationery-organizer-main.webp"
 gallery_images:
@@ -42,7 +42,11 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/546280-washi-tape-holder-travel-stationery-organizer-25mm"
-  thangs: ""
+  thangs:
+    - label: "Fits 3 rolls"
+      url: "https://than.gs/m/936621?affiliateCode=kcd"
+    - label: "Fits 4 rolls"
+      url: "https://than.gs/m/907257?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/tool/washi-tape-holder-travel-stationery-organizer-25mm-diameter"
 youtube_shorts: []
 youtube_videos: []
