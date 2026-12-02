@@ -4,6 +4,8 @@ permalink: /model/548898-auto-accessories-w-velcro/
 redirect_from:
   - /models/auto-accessories-w-velcro/
   - /models/auto-accessories-w-velcro
+  - /model/auto-accessories-w-velcro/
+  - /model/auto-accessories-w-velcro
   - /model/548898/
   - /model/548898
 title: "Auto accessories w/ Velcro"
@@ -12,9 +14,11 @@ tagline: "Prevent precious cargo from sliding and tumbling around! Use one of th
 shortname: "auto-accessories-w-velcro"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-02T03:16:09.077Z"
 thumbnail_image: "/images/models/auto-accessories-w-velcro/3d-model-auto-accessories-w-velcro-thumb.webp"
 cover_image: "/images/models/auto-accessories-w-velcro/3d-model-auto-accessories-w-velcro-main.webp"
 gallery_images:
@@ -54,10 +58,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/548898-auto-accessories-w-velcro-securely-transport-cake-"
-  thangs:
-    - url: "https://than.gs/m/916784?affiliateCode=kcd"
-    - label: "Corner pieces"
-      url: "https://than.gs/m/916782?affiliateCode=kcd"
+  thangs: "https://than.gs/m/916784?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/game/auto-accessories-w-velcro-securely-transport-cake-pizza-and-other-precious-c"
 youtube_shorts: []
 youtube_videos: []
