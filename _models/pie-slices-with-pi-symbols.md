@@ -1,4 +1,13 @@
 ---
+model_id: 862528
+permalink: /model/862528-pie-slices-with-pi-symbols/
+redirect_from:
+  - /models/pie-slices-with-pi-symbols/
+  - /models/pie-slices-with-pi-symbols
+  - /model/pie-slices-with-pi-symbols/
+  - /model/pie-slices-with-pi-symbols
+  - /model/862528/
+  - /model/862528
 title: "Pie Slices with Pi Symbols"
 extended_title: "Pi-themed pie for Pi Day | Fun stackable magnets"
 tagline: "Use the pieces separately or print 6 for a full pie! This pi-themed stacked magnet set is perfect for Pi Day (March 14)!"
@@ -9,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T19:16:43.706Z"
+updated_at: "2026-12-02T03:04:30.771Z"
 thumbnail_image: "/images/models/pie-slices-with-pi-symbols/3d-model-pie-slices-with-pi-symbols-thumb.webp"
 cover_image: "/images/models/pie-slices-with-pi-symbols/3d-model-pie-slices-with-pi-symbols-main.webp"
 gallery_images: []
@@ -35,7 +44,7 @@ tags:
 downloads:
   makerworld: "https://makerworld.com/en/models/589923-p-pi-day-pie-slice-magnets-march-magnets"
   printables: "https://www.printables.com/model/862528-pie-slices-with-pi-symbols-pi-themed-pie-for-pi-da"
-  thangs: ""
+  thangs: "https://than.gs/m/1032967?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/home/pie-slices-with-pi-symbols-pi-themed-pie-for-pi-day-fun-stackable-magnets"
 youtube_shorts:
   - "vKFsmdNSHO8"
