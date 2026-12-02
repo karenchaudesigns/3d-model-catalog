@@ -16,9 +16,9 @@ category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: false
 premium: false
-hidden: false
+hidden: true
 created_at: "2026-12-02T01:35:37.226Z"
-updated_at: "2026-12-02T01:35:37.226Z"
+updated_at: "2026-12-02T01:46:34.751Z"
 thumbnail_image: "/images/models/funny-lived-laughed-loved-halloween-gravestones/3d-model-funny-lived-laughed-loved-halloween-gravestones-thumb.webp"
 cover_image: "/images/models/funny-lived-laughed-loved-halloween-gravestones/3d-model-funny-lived-laughed-loved-halloween-gravestones-main.webp"
 gallery_images:
