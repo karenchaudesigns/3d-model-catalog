@@ -12,13 +12,13 @@ title: "Design Your Own IO Shield"
 extended_title: "Motherboard Backplate"
 tagline: "Customize an IO shield to fit your ports!"
 shortname: "design-your-own-io-shield"
-category: "gifts-decor"
+category: "useful-prints"
 fan_favorite: true
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T03:33:55.991Z"
+updated_at: "2026-12-02T05:03:15.152Z"
 thumbnail_image: "/images/models/design-your-own-io-shield/3d-model-design-your-own-io-shield-thumb.webp"
 cover_image: "/images/models/design-your-own-io-shield/3d-model-design-your-own-io-shield-main.webp"
 gallery_images: []
