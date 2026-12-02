@@ -1873,6 +1873,7 @@ a.tag-badge:hover {
 .download-buttons {
   display: grid;
   grid-template-columns: 1fr;
+  align-items: start;
   gap: 0.6rem;
 }
 
@@ -1898,6 +1899,74 @@ a.tag-badge:hover {
 .btn-download:hover {
   transform: translateY(-2px);
   filter: brightness(1.07);
+}
+
+.download-dropdown {
+  width: 100%;
+}
+
+.download-dropdown-trigger {
+  width: 100%;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.download-dropdown-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.download-dropdown[open] .download-dropdown-trigger {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.download-dropdown-chevron {
+  margin-left: auto;
+  font-size: 0.9rem;
+  line-height: 1;
+  transition: transform 0.16s ease;
+}
+
+.download-dropdown[open] .download-dropdown-chevron {
+  transform: rotate(180deg);
+}
+
+.download-dropdown-menu {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: none;
+  border-bottom-left-radius: var(--radius-sm);
+  border-bottom-right-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.download-dropdown-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.58rem 0.95rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: background-color 0.14s ease;
+}
+
+.download-dropdown-item + .download-dropdown-item {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.download-dropdown-item:hover {
+  background-color: var(--bg-subtle);
+}
+
+.download-dropdown-arrow {
+  font-size: 0.85rem;
+  color: var(--text-muted);
 }
 
 .btn-platform-dot {
