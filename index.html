@@ -6,9 +6,72 @@ description: "Browse original 3D printable models by Karen Chau Designs—Useful
 
 {% assign visible_models = site.models | where_exp: "item", "item.hidden != true" %}
 
-{% assign latest_slugs = "patch-the-pumpkin-duck,makerchip-with-a-duck-cutout,make-your-own-table-tents-custom-folded-signs" | split: "," %}
-{% assign seasonal_slugs = "cute-fall-pumpkins-with-vine,small-gift-box-w-insert-for-up-to-8-aa-batteries,thanks-gift-card-holder-folded-card-3-x5" | split: "," %}
-{% assign fan_fav_slugs = "baby-ducks,gummy-bears,friendship-bracelet-making-kit" | split: "," %}
+{% assign latest_raw = "" %}
+{% for m in visible_models %}
+  {% assign best_id = 0 %}
+
+  {% if m.downloads.makerworld and m.downloads.makerworld != "" %}
+    {% if m.downloads.makerworld.first %}
+      {% for dl_item in m.downloads.makerworld %}
+        {% assign dl_url = dl_item.url | default: dl_item %}
+        {% if dl_url contains "/models/" %}
+          {% assign seg = dl_url | split: "/models/" | last | split: "/" | first | split: "?" | first | split: "#" | first | split: "-" | first | plus: 0 %}
+          {% if seg > best_id %}{% assign best_id = seg %}{% endif %}
+        {% endif %}
+      {% endfor %}
+    {% else %}
+      {% assign dl_url = m.downloads.makerworld %}
+      {% if dl_url contains "/models/" %}
+        {% assign seg = dl_url | split: "/models/" | last | split: "/" | first | split: "?" | first | split: "#" | first | split: "-" | first | plus: 0 %}
+        {% if seg > best_id %}{% assign best_id = seg %}{% endif %}
+      {% endif %}
+    {% endif %}
+  {% endif %}
+
+  {% if m.downloads.printables and m.downloads.printables != "" %}
+    {% if m.downloads.printables.first %}
+      {% for dl_item in m.downloads.printables %}
+        {% assign dl_url = dl_item.url | default: dl_item %}
+        {% if dl_url contains "/model/" %}
+          {% assign seg = dl_url | split: "/model/" | last | split: "/" | first | split: "?" | first | split: "#" | first | split: "-" | first | plus: 0 %}
+          {% if seg > best_id %}{% assign best_id = seg %}{% endif %}
+        {% endif %}
+      {% endfor %}
+    {% else %}
+      {% assign dl_url = m.downloads.printables %}
+      {% if dl_url contains "/model/" %}
+        {% assign seg = dl_url | split: "/model/" | last | split: "/" | first | split: "?" | first | split: "#" | first | split: "-" | first | plus: 0 %}
+        {% if seg > best_id %}{% assign best_id = seg %}{% endif %}
+      {% endif %}
+    {% endif %}
+  {% endif %}
+
+  {% if best_id > 0 %}
+    {% assign padded_id = best_id | prepend: "000000000000" | slice: -12, 12 %}
+    {% assign m_key = m.shortname | default: m.slug %}
+    {% assign entry = padded_id | append: "::" | append: m_key %}
+    {% assign latest_raw = latest_raw | append: entry | append: "|" %}
+  {% endif %}
+{% endfor %}
+
+{% assign latest_sorted = latest_raw | split: "|" | sort | reverse %}
+{% assign latest_joined = "" %}
+{% for item in latest_sorted limit: 3 %}
+  {% assign item_slug = item | split: "::" | last %}
+  {% if item_slug != "" %}
+    {% assign latest_joined = latest_joined | append: item_slug | append: "," %}
+  {% endif %}
+{% endfor %}
+{% assign latest_slugs = latest_joined | split: "," %}
+
+{% assign static_showcase_slugs = "cute-fall-pumpkins-with-vine,small-gift-box-w-insert-for-up-to-8-aa-batteries,baby-ducks,gummy-bears,friendship-bracelet-making-kit" | split: "," %}
+{% assign showcase_joined = latest_joined %}
+{% for s_item in static_showcase_slugs %}
+  {% unless latest_slugs contains s_item %}
+    {% assign showcase_joined = showcase_joined | append: s_item | append: "," %}
+  {% endunless %}
+{% endfor %}
+{% assign showcase_slugs = showcase_joined | split: "," %}
 
 <section class="hero-banner container" id="catalog-hero">
   <div class="hero-content">
@@ -23,8 +86,8 @@ description: "Browse original 3D printable models by Karen Chau Designs—Useful
       <div class="hero-carousel-container" id="hero-carousel" aria-roledescription="carousel" aria-label="Featured 3D Models Carousel">
         <div class="hero-carousel-track-viewport" id="hero-carousel-viewport" tabindex="0" aria-live="off">
           <div class="hero-carousel-track" id="hero-carousel-track">
-            {% assign showcase_slugs = "patch-the-pumpkin-duck,makerchip-with-a-duck-cutout,make-your-own-table-tents-custom-folded-signs,cute-fall-pumpkins-with-vine,small-gift-box-w-insert-for-up-to-8-aa-batteries,baby-ducks,gummy-bears,friendship-bracelet-making-kit" | split: "," %}
             {% for s_slug in showcase_slugs %}
+              {% if s_slug == "" %}{% continue %}{% endif %}
               {% assign c_model = visible_models | where: "shortname", s_slug | first %}
               {% unless c_model %}
                 {% assign c_model = visible_models | where_exp: "m", "m.relative_path contains s_slug" | first %}
