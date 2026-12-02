@@ -1,7 +1,16 @@
 ---
+model_id: 556114
+permalink: /model/556114-d20-coaster/
+redirect_from:
+  - /models/d20-coaster/
+  - /models/d20-coaster
+  - /model/d20-coaster/
+  - /model/d20-coaster
+  - /model/556114/
+  - /model/556114
 title: "d20 coaster"
-extended_title: ""
-tagline: "Critical hit! Protect your games & tables with a natural 20."
+extended_title: "Tabletop gaming accessories"
+tagline: "A coaster in the design of a 20-sided die! Catches all the condensation from drinks to protect your games and tables!"
 shortname: "d20-coaster"
 category: "gifts-decor"
 fan_favorite: false
@@ -9,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:07:24.974Z"
+updated_at: "2026-12-02T01:06:17.736Z"
 thumbnail_image: "/images/models/d20-coaster/3d-model-d20-coaster-thumb.webp"
 cover_image: "/images/models/d20-coaster/3d-model-d20-coaster-main.webp"
 gallery_images:
@@ -17,6 +26,7 @@ gallery_images:
   - "/images/models/d20-coaster/3d-model-d20-coaster-angle2.webp"
   - "/images/models/d20-coaster/3d-model-d20-coaster-angle3.webp"
   - "/images/models/d20-coaster/3d-model-d20-coaster-angle4.webp"
+  - "/images/models/d20-coaster/3d-model-d20-coaster-angle5.webp"
 detailed_images: []
 tags:
   - "hexagon"
@@ -34,10 +44,23 @@ tags:
   - "damage"
   - "condensation"
   - "diceroll"
+  - "game"
+  - "games"
+  - "20"
+  - "gameroom"
+  - "gameaccessory"
 downloads:
   makerworld: ""
-  printables: "https://www.printables.com/model/556114-d20-coaster"
-  thangs: "https://than.gs/m/920019?affiliateCode=kcd"
+  printables:
+    - label: "single color"
+      url: "https://www.printables.com/model/556114-d20-coaster"
+    - label: "multi-color"
+      url: "https://www.printables.com/model/943532-multi-color-d20-coaster-tabletop-gaming-accessorie"
+  thangs:
+    - label: "single color"
+      url: "https://than.gs/m/920019?affiliateCode=kcd"
+    - label: "multi-color"
+      url: "https://than.gs/m/923448?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/home/d20-coaster-karenchaudesigns"
 youtube_shorts:
   - "GIk3R-WAuMw"
