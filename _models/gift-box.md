@@ -4,6 +4,8 @@ permalink: /model/943763-gift-box/
 redirect_from:
   - /models/gift-box/
   - /models/gift-box
+  - /model/gift-box/
+  - /model/gift-box
   - /model/943763/
   - /model/943763
 title: "Gift Box"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:13:23.892Z"
+updated_at: "2026-12-02T02:59:55.685Z"
 thumbnail_image: "/images/models/gift-box/3d-model-gift-box-thumb.webp"
 cover_image: "/images/models/gift-box/3d-model-gift-box-main.webp"
 gallery_images: []
@@ -33,8 +35,13 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/943763-gift-box-holds-6-heart-display-stands"
-  thangs: "https://than.gs/m/1063345?affiliateCode=kcd"
-  cults3d: ""
+  thangs:
+    - url: "https://than.gs/m/1063345?affiliateCode=kcd"
+    - label: "KCD"
+      url: "https://than.gs/m/1063323?affiliateCode=kcd"
+  cults3d:
+    - label: "KCD"
+      url: "Cults3D: https://cults3d.com/en/3d-model/tool/kcd-gift-box-holds-6-heart-display-stands"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
