@@ -36,44 +36,59 @@
         <span class="brand-text">Karen Chau Designs</span>
       </a>
       <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
-        {% for cat in site.catalog_categories %}
-          <a href="{{ cat.url | relative_url }}" class="nav-link {% if page.category_slug == cat.slug or page.category == cat.slug %}is-active{% endif %}" id="nav-cat-{{ cat.slug }}">
-            {{ cat.title }}
-          </a>
-        {% endfor %}
-        <button type="button" class="nav-icon-btn" id="nav-search-btn" aria-label="Search 3D models" title="Search models">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-        </button>
-        <button type="button" class="nav-icon-btn" id="nav-random-model" aria-label="Go to a random 3D model" title="Surprise me! (Random model)">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M5 14h14v6a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-6z"></path>
-            <path d="M5 14l-2-3"></path>
-            <path d="M19 14l2-3"></path>
-            <path d="M9.8 5.6a2.3 2.3 0 0 1 4.4.8c0 1.3-2.2 1.7-2.2 2.9"></path>
-            <line x1="12" y1="11.5" x2="12.01" y2="11.5"></line>
-            <line x1="6" y1="7" x2="7.2" y2="8.2"></line>
-            <line x1="18" y1="7" x2="16.8" y2="8.2"></line>
-          </svg>
-        </button>
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
-          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-          </svg>
-        </button>
+        <div class="nav-links" id="nav-links">
+          {% for cat in site.catalog_categories %}
+            <a href="{{ cat.url | relative_url }}" class="nav-link {% if page.category_slug == cat.slug or page.category == cat.slug %}is-active{% endif %}" id="nav-cat-{{ cat.slug }}">
+              {{ cat.title }}
+            </a>
+          {% endfor %}
+        </div>
+        <div class="nav-actions">
+          <button type="button" class="nav-icon-btn" id="nav-search-btn" aria-label="Search 3D models" title="Search models">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+          <button type="button" class="nav-icon-btn" id="nav-random-model" aria-label="Go to a random 3D model" title="Surprise me! (Random model)">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 14h14v6a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-6z"></path>
+              <path d="M5 14l-2-3"></path>
+              <path d="M19 14l2-3"></path>
+              <path d="M9.8 5.6a2.3 2.3 0 0 1 4.4.8c0 1.3-2.2 1.7-2.2 2.9"></path>
+              <line x1="12" y1="11.5" x2="12.01" y2="11.5"></line>
+              <line x1="6" y1="7" x2="7.2" y2="8.2"></line>
+              <line x1="18" y1="7" x2="16.8" y2="8.2"></line>
+            </svg>
+          </button>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+          <button type="button" class="nav-icon-btn nav-menu-toggle" id="nav-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links" title="Menu">
+            <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
       </nav>
     </div>
   </header>
@@ -116,9 +131,47 @@
     })();
 
     (function() {
+      var menuToggle = document.getElementById('nav-menu-toggle');
+      var navLinks = document.getElementById('nav-links');
+      var siteHeader = document.getElementById('site-header');
+
+      function setMenuOpen(open) {
+        if (!menuToggle || !navLinks) return;
+        navLinks.classList.toggle('is-open', open);
+        menuToggle.classList.toggle('is-open', open);
+        menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener('click', function(e) {
+          e.stopPropagation();
+          setMenuOpen(!navLinks.classList.contains('is-open'));
+        });
+
+        Array.prototype.forEach.call(navLinks.querySelectorAll('.nav-link'), function(link) {
+          link.addEventListener('click', function() {
+            setMenuOpen(false);
+          });
+        });
+
+        document.addEventListener('click', function(e) {
+          if (navLinks.classList.contains('is-open') && siteHeader && !siteHeader.contains(e.target)) {
+            setMenuOpen(false);
+          }
+        });
+
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape' && navLinks.classList.contains('is-open')) {
+            setMenuOpen(false);
+            menuToggle.focus();
+          }
+        });
+      }
+
       var searchBtn = document.getElementById('nav-search-btn');
       if (searchBtn) {
         searchBtn.addEventListener('click', function() {
+          setMenuOpen(false);
           var input = document.getElementById('catalog-search-input') || document.getElementById('category-search-input');
           if (input) {
             input.scrollIntoView({ behavior: 'smooth', block: 'center' });
