@@ -4,6 +4,8 @@ permalink: /model/689581-boxes-style-c/
 redirect_from:
   - /models/boxes-style-c/
   - /models/boxes-style-c
+  - /model/boxes-style-c/
+  - /model/boxes-style-c
   - /model/689581/
   - /model/689581
 title: "Boxes - Style C"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T18:34:22.759Z"
+updated_at: "2026-12-02T02:45:01.018Z"
 thumbnail_image: "/images/models/boxes-style-c/3d-model-boxes-style-c-thumb.webp"
 cover_image: "/images/models/boxes-style-c/3d-model-boxes-style-c-main.webp"
 gallery_images: []
@@ -34,7 +36,8 @@ downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/689581-boxes-style-c-basic-box-ribbon-gift-box"
   thangs:
-    - url: "https://than.gs/m/975373?affiliateCode=kcd"
+    - label: "Basic"
+      url: "https://than.gs/m/975373?affiliateCode=kcd"
     - label: "Ribbon"
       url: "https://than.gs/m/972871?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/various/boxes-style-c-basic-box-ribbon-gift-box"
