@@ -44,7 +44,8 @@ layout: default
     </div>
   </header>
 
-  {% if content and content != "" %}
+  {% assign intro_content = content | strip %}
+  {% if intro_content != "" %}
     <div class="category-intro prose">
       {{ content }}
     </div>
