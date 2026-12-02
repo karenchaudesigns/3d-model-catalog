@@ -41,15 +41,6 @@ description: "Browse original 3D printable models by Karen Chau Designs—Useful
                 <div class="hero-carousel-slide" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ showcase_slugs.size }}: {{ c_model.title }}">
                   <a href="{{ c_model.url | relative_url }}" class="hero-card" id="hero-carousel-card-{{ c_model.slug }}">
                     <div class="hero-card-media">
-                      <div class="hero-card-badge-overlay">
-                        {% if forloop.index <= 3 %}
-                          <span class="hero-spotlight-badge is-latest">⚡ Latest Release</span>
-                        {% elsif forloop.index <= 5 %}
-                          <span class="hero-spotlight-badge is-seasonal">🍂 Seasonal &amp; Holiday</span>
-                        {% else %}
-                          <span class="hero-spotlight-badge is-fan-fav">⭐ Fan Favorite</span>
-                        {% endif %}
-                      </div>
                       <img
                         src="{{ c_thumb | relative_url }}"
                         alt="{{ c_model.title }} — featured 3D print showcase"
@@ -61,6 +52,15 @@ description: "Browse original 3D printable models by Karen Chau Designs—Useful
                       >
                     </div>
                     <div class="hero-card-body">
+                      <div class="hero-card-badge-row" style="margin-bottom: 0.35rem;">
+                        {% if forloop.index <= 3 %}
+                          <span class="hero-spotlight-badge is-latest">⚡ Latest Release</span>
+                        {% elsif forloop.index <= 5 %}
+                          <span class="hero-spotlight-badge is-seasonal">🍂 Seasonal &amp; Holiday</span>
+                        {% else %}
+                          <span class="hero-spotlight-badge is-fan-fav">⭐ Fan Favorite</span>
+                        {% endif %}
+                      </div>
                       <div class="hero-card-meta-row">
                         <span class="hero-card-category">{{ cat_meta.title | default: c_model.category }}</span>
                         {% if c_model.makerworld_exclusive == true %}
