@@ -4,6 +4,8 @@ permalink: /model/1010858-tray/
 redirect_from:
   - /models/tray/
   - /models/tray
+  - /model/tray/
+  - /model/tray
   - /model/1010858/
   - /model/1010858
 title: "Tray"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:21:17.242Z"
+updated_at: "2026-12-02T00:41:36.147Z"
 thumbnail_image: "/images/models/tray/3d-model-tray-thumb.webp"
 cover_image: "/images/models/tray/3d-model-tray-main.webp"
 gallery_images: []
@@ -33,10 +35,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1010858-tray-compatible-with-kcd-mooncake-coasters"
-  thangs:
-    - url: "https://than.gs/m/1139801?affiliateCode=kcd"
-    - label: "Orig"
-      url: "https://than.gs/m/940505?affiliateCode=kcd"
+  thangs: "https://than.gs/m/940505?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []
