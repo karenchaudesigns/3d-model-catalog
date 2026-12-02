@@ -12,13 +12,13 @@ title: "Boxes - Style A"
 extended_title: "Sized for AA batteries | Basic Box & Ribbon Gift Box"
 tagline: "Classiest way to include AA batteries as a gift. Basic and ribbon-compatible options."
 shortname: "boxes-style-a"
-category: "gifts-decor"
+category: "useful-prints"
 fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T02:45:33.269Z"
+updated_at: "2026-12-02T05:04:40.599Z"
 thumbnail_image: "/images/models/boxes-style-a/3d-model-boxes-style-a-thumb.webp"
 cover_image: "/images/models/boxes-style-a/3d-model-boxes-style-a-main.webp"
 gallery_images: []
