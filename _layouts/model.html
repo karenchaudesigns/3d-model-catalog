@@ -725,7 +725,8 @@ layout: default
     </section>
   {% endif %}
 
-  <!-- Model Products Showcase (Dedicated Section if model has relevant products) -->
+  <!-- Model Products Showcase (Dedicated Section hidden for now) -->
+  {% comment %}
   {% if page.products and page.products.size > 0 %}
     <section class="model-products-section" aria-labelledby="model-products-heading">
       <div class="section-header">
@@ -776,46 +777,62 @@ layout: default
       </div>
     </section>
   {% endif %}
+  {% endcomment %}
 
-  <!-- Below-the-Fold Gallery Images (1000x1000px native lazy-loaded), Detailed Views & Optional MP4 Loop -->
-  {% assign has_detailed_photos = false %}
+  <!-- Below-the-Fold Extra Detailed Views (excluding photos already shown in the top hero carousel) & Optional MP4 Loop -->
+  {% assign extra_detailed_raw = "|" %}
   {% if page.detailed_images and page.detailed_images.size > 0 %}
-    {% assign has_detailed_photos = true %}
+    {% for detail_path in page.detailed_images %}
+      {% assign clean_detail = detail_path | strip %}
+      {% if clean_detail != "" and clean_detail != main_img %}
+        {% assign is_dup_gallery = false %}
+        {% if page.gallery_images %}
+          {% for gp in page.gallery_images %}
+            {% if gp == clean_detail %}
+              {% assign is_dup_gallery = true %}
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+        {% assign wrapped_detail = "|" | append: clean_detail | append: "|" %}
+        {% unless is_dup_gallery or extra_detailed_raw contains wrapped_detail %}
+          {% assign extra_detailed_raw = extra_detailed_raw | append: clean_detail | append: "|" %}
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
   {% endif %}
-  {% if page.gallery_images and page.gallery_images.size > 0 or has_detailed_photos or page.animation %}
+  {% assign extra_detailed_images = extra_detailed_raw | split: "|" %}
+  {% assign has_extra_gallery = false %}
+  {% for detail_path in extra_detailed_images %}
+    {% if detail_path != "" %}
+      {% assign has_extra_gallery = true %}
+    {% endif %}
+  {% endfor %}
+  {% if page.animation and page.animation != "" %}
+    {% assign has_extra_gallery = true %}
+  {% endif %}
+  {% if has_extra_gallery %}
     <section class="model-gallery-section" aria-labelledby="gallery-heading">
       <div class="section-header">
         <h2 class="section-title" id="gallery-heading">Detailed Views &amp; Print Showcase</h2>
       </div>
       <div class="model-gallery-grid">
-        {% for img_path in page.gallery_images %}
-          <figure class="gallery-card">
-            <img
-              src="{{ img_path | relative_url }}"
-              alt="{{ page.title }} — detailed angle {{ forloop.index }}"
-              width="1000"
-              height="1000"
-              loading="lazy"
-              decoding="async"
-              class="gallery-image"
-            >
-            <figcaption class="gallery-caption">Angle {{ forloop.index }} &middot; <code>{{ img_path | split: '/' | last }}</code></figcaption>
-          </figure>
-        {% endfor %}
-
-        {% for detail_path in page.detailed_images %}
-          <figure class="gallery-card">
-            <img
-              src="{{ detail_path | relative_url }}"
-              alt="{{ page.title }} — detailed view {{ forloop.index }}"
-              width="1000"
-              height="1000"
-              loading="lazy"
-              decoding="async"
-              class="gallery-image"
-            >
-            <figcaption class="gallery-caption">Detailed View {{ forloop.index }} &middot; <code>{{ detail_path | split: '/' | last }}</code></figcaption>
-          </figure>
+        {% assign extra_idx = 0 %}
+        {% for detail_path in extra_detailed_images %}
+          {% if detail_path != "" %}
+            {% assign extra_idx = extra_idx | plus: 1 %}
+            <figure class="gallery-card">
+              <img
+                src="{{ detail_path | relative_url }}"
+                alt="{{ page.title }} — detailed view {{ extra_idx }}"
+                width="1000"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+                class="gallery-image"
+              >
+              <figcaption class="gallery-caption">Detailed View {{ extra_idx }} &middot; <code>{{ detail_path | split: '/' | last }}</code></figcaption>
+            </figure>
+          {% endif %}
         {% endfor %}
 
         {% if page.animation and page.animation != "" %}
