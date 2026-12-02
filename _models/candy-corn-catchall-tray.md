@@ -14,14 +14,23 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-02T03:50:41.368Z"
-updated_at: "2026-12-02T03:50:41.368Z"
+updated_at: "2026-12-02T03:56:31.287Z"
 thumbnail_image: "/images/models/candy-corn-catchall-tray/3d-model-candy-corn-catchall-tray-thumb.webp"
 cover_image: "/images/models/candy-corn-catchall-tray/3d-model-candy-corn-catchall-tray-main.webp"
 gallery_images:
   - "/images/models/candy-corn-catchall-tray/3d-model-candy-corn-catchall-tray-angle1.webp"
   - "/images/models/candy-corn-catchall-tray/3d-model-candy-corn-catchall-tray-angle2.webp"
 detailed_images: []
-tags: []
+tags:
+  - "candy"
+  - "tray"
+  - "organizer"
+  - "corn"
+  - "halloween"
+  - "fall"
+  - "autumn"
+  - "catchall"
+  - "dice"
 downloads:
   makerworld: ""
   printables: ""
