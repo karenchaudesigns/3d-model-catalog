@@ -4,6 +4,8 @@ permalink: /model/1920313-meeple-shaped-box-with-flange/
 redirect_from:
   - /models/meeple-shaped-box-with-flange/
   - /models/meeple-shaped-box-with-flange
+  - /model/meeple-shaped-box-with-flange/
+  - /model/meeple-shaped-box-with-flange
   - /model/1920313/
   - /model/1920313
 title: "Meeple-shaped box with flange"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T23:05:24.406Z"
-updated_at: "2026-12-01T18:39:04.334Z"
+updated_at: "2026-12-02T03:25:24.435Z"
 thumbnail_image: "/images/models/meeple-shaped-box-with-flange/3d-model-meeple-shaped-box-with-flange-thumb.webp"
 cover_image: "/images/models/meeple-shaped-box-with-flange/3d-model-meeple-shaped-box-with-flange-main.webp"
 gallery_images:
@@ -50,7 +52,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920313-meeple-shaped-box-with-flange"
-  thangs: ""
+  thangs: "https://than.gs/m/990455?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []
