@@ -4,6 +4,8 @@ permalink: /model/689572-boxes-style-b/
 redirect_from:
   - /models/boxes-style-b/
   - /models/boxes-style-b
+  - /model/boxes-style-b/
+  - /model/boxes-style-b
   - /model/689572/
   - /model/689572
 title: "Boxes - Style B"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T18:34:22.757Z"
+updated_at: "2026-12-02T02:43:35.286Z"
 thumbnail_image: "/images/models/boxes-style-b/3d-model-boxes-style-b-thumb.webp"
 cover_image: "/images/models/boxes-style-b/3d-model-boxes-style-b-main.webp"
 gallery_images: []
