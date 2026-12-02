@@ -33,7 +33,10 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1010858-tray-compatible-with-kcd-mooncake-coasters"
-  thangs: ""
+  thangs:
+    - url: "https://than.gs/m/1139801?affiliateCode=kcd"
+    - label: "Orig"
+      url: "https://than.gs/m/940505?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []

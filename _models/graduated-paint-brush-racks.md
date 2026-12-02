@@ -37,9 +37,15 @@ tags:
   - "organization"
   - "functional"
 downloads:
-  makerworld: ""
+  makerworld:
+    - url: "https://makerworld.com/en/models/776562-paint-brush-rack-6-slots-xxs-xs-s-m-l-xl"
+    - url: "https://makerworld.com/en/models/776139-paint-brush-rack-3-slots-xxs-xs-s"
   printables: "https://www.printables.com/model/638141-graduated-paint-brush-racks"
-  thangs: ""
+  thangs:
+    - label: "XXS XS S M L XL"
+      url: "https://than.gs/m/959814?affiliateCode=kcd"
+    - label: "XXS XS S"
+      url: "https://than.gs/m/959812?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/tool/graduated-paint-brush-racks"
 youtube_shorts:
   - "JabHbpX0kOc"

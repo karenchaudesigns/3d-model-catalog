@@ -33,7 +33,10 @@ downloads:
   makerworld: "https://makerworld.com/en/models/729176-articulated-kawaii-candy-corn-halloween-flexi-toy"
   printables: "https://www.printables.com/model/1038811-articulated-kawaii-candy-corn-halloween-flexi-fidg"
   thangs: ""
-  cults3d: ""
+  cults3d:
+    - url: "https://cults3d.com/en/3d-model/various/articulated-kawaii-candy-corn-2-styles-halloween-flexi-fidget-toy-keychain"
+    - label: "No face"
+      url: "https://cults3d.com/en/3d-model/game/articulated-candy-corn-keychain-halloween-flexi-fidget-toy-3mf-file-included"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

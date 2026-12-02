@@ -33,7 +33,15 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/592925-112-dollhouse-storage-bench-with-accessories-inspi"
-  thangs: ""
+  thangs:
+    - label: "Bench"
+      url: "https://than.gs/m/938361?affiliateCode=kcd"
+    - label: "Box"
+      url: "https://than.gs/m/938362?affiliateCode=kcd"
+    - label: "Handles"
+      url: "https://than.gs/m/938367?affiliateCode=kcd"
+    - label: "Seat cushion"
+      url: "https://than.gs/m/938371?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/game/1-12-dollhouse-storage-bench-with-accessories-inspired-by-ikea-smastad"
 youtube_shorts: []
 youtube_videos: []

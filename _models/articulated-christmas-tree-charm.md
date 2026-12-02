@@ -38,7 +38,9 @@ downloads:
   makerworld: "https://makerworld.com/en/models/843505-articulated-christmas-tree-charm-flexi-fidget"
   printables: ""
   thangs: ""
-  cults3d: ""
+  cults3d:
+    - url: "https://cults3d.com/en/3d-model/various/articulated-christmas-tree-w-star-ornaments-cute-flexi-fidget-toy"
+    - url: "https://cults3d.com/en/3d-model/various/articulated-christmas-tree-w-star-cute-flexi-fidget-toy"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

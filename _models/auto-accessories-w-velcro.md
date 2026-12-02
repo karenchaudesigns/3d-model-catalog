@@ -54,7 +54,10 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/548898-auto-accessories-w-velcro-securely-transport-cake-"
-  thangs: ""
+  thangs:
+    - url: "https://than.gs/m/916784?affiliateCode=kcd"
+    - label: "Corner pieces"
+      url: "https://than.gs/m/916782?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/game/auto-accessories-w-velcro-securely-transport-cake-pizza-and-other-precious-c"
 youtube_shorts: []
 youtube_videos: []

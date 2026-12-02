@@ -34,7 +34,11 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/587616-cute-fall-pumpkins-with-vine-autumn-seasonal-decor"
-  thangs: ""
+  thangs:
+    - label: "PSL"
+      url: "https://than.gs/m/929483?affiliateCode=kcd"
+    - label: "w/vine"
+      url: "https://than.gs/m/929458?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos:
