@@ -4,6 +4,8 @@ permalink: /model/1918593-photo-prop-stick-with-speech-bubble/
 redirect_from:
   - /models/photo-prop-stick-with-speech-bubble/
   - /models/photo-prop-stick-with-speech-bubble
+  - /model/photo-prop-stick-with-speech-bubble/
+  - /model/photo-prop-stick-with-speech-bubble
   - /model/1918593/
   - /model/1918593
 title: "Photo Prop Stick with Speech Bubble"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T22:49:32.650Z"
-updated_at: "2026-11-30T22:49:32.651Z"
+updated_at: "2026-12-02T04:06:58.933Z"
 thumbnail_image: "/images/models/photo-prop-stick-with-speech-bubble/3d-model-photo-prop-stick-with-speech-bubble-thumb.webp"
 cover_image: "/images/models/photo-prop-stick-with-speech-bubble/3d-model-photo-prop-stick-with-speech-bubble-main.webp"
 gallery_images:
@@ -46,7 +48,11 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1918593-photo-prop-stick-with-speech-bubble-template-examp"
-  thangs: "https://than.gs/m/948780?affiliateCode=kcd"
+  thangs:
+    - label: "Blank template"
+      url: "https://than.gs/m/948780?affiliateCode=kcd"
+    - label: "\"boo!\""
+      url: "https://than.gs/m/953645?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/art/remix-me-blank-speech-bubble-photo-prop-stick"
 youtube_shorts: []
 youtube_videos: []
