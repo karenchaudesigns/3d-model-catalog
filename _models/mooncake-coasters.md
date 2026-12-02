@@ -4,6 +4,8 @@ permalink: /model/596385-mooncake-coasters/
 redirect_from:
   - /models/mooncake-coasters/
   - /models/mooncake-coasters
+  - /model/mooncake-coasters/
+  - /model/mooncake-coasters
   - /model/596385/
   - /model/596385
 title: "Mooncake Coasters"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:21:17.244Z"
+updated_at: "2026-12-02T02:16:58.642Z"
 thumbnail_image: "/images/models/mooncake-coasters/3d-model-mooncake-coasters-thumb.webp"
 cover_image: "/images/models/mooncake-coasters/3d-model-mooncake-coasters-main.webp"
 gallery_images:
@@ -56,10 +58,14 @@ downloads:
     - label: "Coaster #4"
       url: "https://than.gs/m/939129?affiliateCode=kcd"
   cults3d:
-    - url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-4-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"
-    - url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-3-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"
-    - url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-2-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"
-    - url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-1-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"
+    - label: "Coaster #4"
+      url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-4-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"
+    - label: "Coaster #3"
+      url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-3-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"
+    - label: "Coaster #2"
+      url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-2-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"
+    - label: "Coaster #1"
+      url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-1-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"
 youtube_shorts:
   - "Tzk3KVVlH4A"
   - "7RbfplRf3gQ"
