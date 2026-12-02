@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T02:30:54.275Z"
+updated_at: "2026-12-02T03:03:54.470Z"
 thumbnail_image: "/images/models/halloween-gravestone-starter-pack/3d-model-halloween-gravestone-starter-pack-thumb.webp"
 cover_image: "/images/models/halloween-gravestone-starter-pack/3d-model-halloween-gravestone-starter-pack-main.webp"
 gallery_images:
