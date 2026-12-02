@@ -14,7 +14,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-02T03:22:39.637Z"
-updated_at: "2026-12-02T03:22:39.637Z"
+updated_at: "2026-12-02T03:23:21.924Z"
 thumbnail_image: "/images/models/delivery-car-accessory/3d-model-delivery-car-accessory-thumb.webp"
 cover_image: "/images/models/delivery-car-accessory/3d-model-delivery-car-accessory-main.webp"
 gallery_images:
@@ -24,19 +24,19 @@ detailed_images: []
 tags:
   - "food"
   - "delivery"
-  - "pizza"
-  - "cake"
-  - "cupcakes"
+  - "car"
+  - "trunk"
+  - "catering"
+  - "floor"
   - "travel"
   - "protect"
-  - "trunk"
-  - "car"
-  - "floor"
   - "velcro"
   - "driving"
   - "vehicle"
-  - "catering"
   - "transportation"
+  - "pizza"
+  - "cake"
+  - "cupcakes"
 downloads:
   makerworld: ""
   printables: ""
