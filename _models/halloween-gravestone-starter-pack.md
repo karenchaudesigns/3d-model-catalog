@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T03:03:54.470Z"
+updated_at: "2026-12-02T03:43:54.841Z"
 thumbnail_image: "/images/models/halloween-gravestone-starter-pack/3d-model-halloween-gravestone-starter-pack-thumb.webp"
 cover_image: "/images/models/halloween-gravestone-starter-pack/3d-model-halloween-gravestone-starter-pack-main.webp"
 gallery_images:
@@ -44,7 +44,11 @@ tags:
   - "gravestones"
   - "starterpack"
 downloads:
-  makerworld: "https://makerworld.com/en/models/738983-lived-lol-ed-loved-gravestone-halloween-decor"
+  makerworld:
+    - label: "\"LIVED LOL-ED LOVED\""
+      url: "https://makerworld.com/en/models/738983-lived-lol-ed-loved-gravestone-halloween-decor"
+    - label: "\"RIP\""
+      url: "https://makerworld.com/en/models/738917-rip-gravestone-halloween-decor"
   printables: "https://www.printables.com/model/1451771-halloween-gravestone-starter-pack-sampler-template"
   thangs:
     - label: "\"LIVED LOL-ED LOVED\" Rect Border Skull"
@@ -56,6 +60,8 @@ downloads:
   cults3d:
     - label: "\"LIVED LOL-ED LOVED\" + Optional Big Sturdy Base"
       url: "https://cults3d.com/en/3d-model/home/lived-lol-ed-loved-funny-halloween-gravestone-optional-big-sturdy-base-fre"
+    - label: "\"RIP\""
+      url: "https://cults3d.com/en/3d-model/art/rip-halloween-gravestone-with-optional-big-sturdy-base-freestanding-decor-or"
 youtube_shorts:
   - "oP4Ipz9jezQ"
 youtube_videos:
