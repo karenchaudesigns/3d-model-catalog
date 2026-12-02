@@ -9,12 +9,12 @@ extended_title: "Make Your Own Tokens"
 tagline: "This blank coin can be customized in Bambu Studio"
 shortname: "custom-text-coin-template"
 category: "useful-prints"
-fan_favorite: false
+fan_favorite: true
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-02T03:32:35.628Z"
-updated_at: "2026-12-02T03:32:35.628Z"
+updated_at: "2026-12-02T03:33:03.609Z"
 thumbnail_image: "/images/models/custom-text-coin-template/3d-model-custom-text-coin-template-thumb.webp"
 cover_image: "/images/models/custom-text-coin-template/3d-model-custom-text-coin-template-main.webp"
 gallery_images:
