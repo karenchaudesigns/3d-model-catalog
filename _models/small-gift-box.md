@@ -36,7 +36,7 @@ tags:
   - "with"
   - "gifting"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/896377-small-gift-box"
   printables: "https://www.printables.com/model/1915879-small-gift-box"
   thangs: ""
   cults3d: ""

@@ -45,7 +45,7 @@ tags:
   - "personalized"
   - "editable"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1310767-personalized-easter-eggs-with-name-gift-boxes"
   printables: "https://www.printables.com/model/1916525-personalized-easter-eggs-with-name-gift-boxes"
   thangs: ""
   cults3d: ""

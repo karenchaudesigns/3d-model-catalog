@@ -40,7 +40,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1918612-stripes-thank-you-folded-card-3x5-print-fold"
-  thangs: ""
+  thangs: "https://than.gs/m/960500?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []

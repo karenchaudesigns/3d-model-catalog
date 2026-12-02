@@ -39,7 +39,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/502194-lid-with-built-in-scoop"
-  thangs: ""
+  thangs: "https://than.gs/m/900928?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos:

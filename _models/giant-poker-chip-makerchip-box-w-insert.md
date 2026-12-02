@@ -45,7 +45,7 @@ tags:
   - "makerchip"
   - "makerchips"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/847275-giant-poker-chip-makerchip-box-w-insert"
   printables: "https://www.printables.com/model/1915860-giant-poker-chip-makerchip-box-w-insert"
   thangs: ""
   cults3d: ""

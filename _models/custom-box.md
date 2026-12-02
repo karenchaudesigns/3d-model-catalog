@@ -36,7 +36,7 @@ tags:
   - "rectangular"
   - "spooldesigns"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1056466-custom-box-for-bentwood-chair-by-spooldesigns"
   printables: "https://www.printables.com/model/1916781-custom-box-for-bentwood-chair-by-spooldesigns"
   thangs: ""
   cults3d: ""

@@ -47,7 +47,7 @@ tags:
   - "candlelight"
   - "feast"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/801301-jellied-cranberry-sauce-tealight-lamp-cover"
   printables: "https://www.printables.com/model/1916752-jellied-cranberry-sauce-tealight-lamp-cover"
   thangs: ""
   cults3d: ""

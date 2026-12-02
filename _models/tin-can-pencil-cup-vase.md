@@ -56,7 +56,7 @@ tags:
   - "rustic"
   - "goods"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/807787-tin-can-pencil-cup-vase"
   printables: "https://www.printables.com/model/1915838-tin-can-pencil-cup-vase"
   thangs: ""
   cults3d: ""

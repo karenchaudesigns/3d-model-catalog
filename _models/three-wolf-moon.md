@@ -38,7 +38,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/507719-three-wolf-moon-quick-flexi-articulated-models"
-  thangs: ""
+  thangs: "https://than.gs/m/900974?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos:

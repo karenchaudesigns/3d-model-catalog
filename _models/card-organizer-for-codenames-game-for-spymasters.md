@@ -52,7 +52,7 @@ tags:
   - "cardgameinsert"
   - "cardgameaccessory"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/794874-card-organizer-for-codenames-game-for-spymasters"
   printables: "https://www.printables.com/model/1915816-card-organizer-for-codenames-game-for-spymasters"
   thangs: ""
   cults3d: ""

@@ -43,7 +43,7 @@ tags:
   - "3mf"
   - "io"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1249558-design-your-own-io-shield-motherboard-backplate"
   printables: "https://www.printables.com/model/1916479-design-your-own-io-shield-motherboard-backplate"
   thangs: ""
   cults3d: ""

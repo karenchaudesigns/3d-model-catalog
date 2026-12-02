@@ -35,7 +35,7 @@ tags:
   - "squeaky"
   - "squeaker"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1283319-egg-decor-tpu-squeaky-toy-egg"
   printables: "https://www.printables.com/model/1916504-egg-tpu-squeaky-toy-egg-compatible-with-the-squeak"
   thangs: ""
   cults3d: ""

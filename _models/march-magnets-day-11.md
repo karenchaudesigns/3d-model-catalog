@@ -36,7 +36,7 @@ tags:
 downloads:
   makerworld: "https://makerworld.com/en/models/589876-kawaii-bunny-magnet-cute-easter-decor"
   printables: "https://www.printables.com/model/943820-march-magnets-day-11-marchmagnets-kawaii-bunny-w-o"
-  thangs: ""
+  thangs: "https://than.gs/m/1032964?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/various/march-magnets-day-11-marchmagnets-kawaii-bunny-w-optional-magnet-hole"
 youtube_shorts:
   - "gcP1HVSdnjU"

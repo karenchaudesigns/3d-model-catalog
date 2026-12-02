@@ -35,7 +35,7 @@ tags:
   - "cassettetape"
   - "smile"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1856885-cute-cassette-tape-keychain-kawaii-face"
   printables: "https://www.printables.com/model/1918483-cute-cassette-tape-keychain-w-kawaii-face"
   thangs: ""
   cults3d: ""

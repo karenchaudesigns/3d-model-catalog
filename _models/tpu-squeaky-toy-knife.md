@@ -46,7 +46,7 @@ tags:
   - "squeaker"
   - "fakeknife"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/747540-tpu-squeaky-toy-knife-diy-squeaky-toys"
   printables: "https://www.printables.com/model/1916741-tpu-squeaky-toy-knife"
   thangs: ""
   cults3d: ""

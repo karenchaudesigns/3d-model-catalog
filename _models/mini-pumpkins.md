@@ -41,7 +41,7 @@ tags:
   - "seasonal"
   - "pumpkins"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1808035-mini-pumpkins-fall-halloween-decor"
   printables: "https://www.printables.com/model/1916557-mini-pumpkins-fall-halloween-decor"
   thangs: ""
   cults3d: ""

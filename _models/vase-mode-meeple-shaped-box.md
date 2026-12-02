@@ -31,9 +31,9 @@ tags:
   - "meeples"
   - "options"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/733625-vase-mode-meeple-shaped-box"
   printables: "https://www.printables.com/model/1915782-vase-mode-meeple-shaped-box"
-  thangs: ""
+  thangs: "https://than.gs/m/994430?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []

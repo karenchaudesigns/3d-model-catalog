@@ -38,7 +38,7 @@ tags:
   - "march17"
   - "paticks"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1222134-lucky-shamrock-coin-makerchip-size"
   printables: "https://www.printables.com/model/1916452-lucky-shamrock-coin"
   thangs: ""
   cults3d: ""

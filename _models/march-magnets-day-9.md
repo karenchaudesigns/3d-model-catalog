@@ -33,7 +33,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/943812-march-magnets-day-9-marchmagnets-carrot"
-  thangs: ""
+  thangs: "https://than.gs/m/1032962?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "nGv0PGYa2JM"

@@ -49,7 +49,7 @@ tags:
   - "cranberrysauce"
   - "squeakytoy"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/801909-tpu-squeaky-toy-jellied-cranberry-sauce"
   printables: "https://www.printables.com/model/1916780-tpu-squeaky-toy-jellied-cranberry-sauce"
   thangs: ""
   cults3d: ""

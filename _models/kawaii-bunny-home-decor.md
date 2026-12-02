@@ -28,7 +28,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920307-kawaii-bunny-home-decor"
-  thangs: ""
+  thangs: "https://than.gs/m/1041912?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "jU4MiaxE5DM"

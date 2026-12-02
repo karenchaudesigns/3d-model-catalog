@@ -73,7 +73,7 @@ tags:
   - "glizzies"
   - "glizzard"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1454366-glizzy-the-hotdog-lizard-funny-glizzard-friend"
   printables: "https://www.printables.com/model/1916817-glizzy-the-hotdog-lizard-funny-glizzard-friend-des"
   thangs: ""
   cults3d: ""

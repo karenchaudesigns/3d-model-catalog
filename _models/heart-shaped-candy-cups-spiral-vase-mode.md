@@ -52,7 +52,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1585952-heart-shaped-candy-cups-spiral-vase-mode"
-  thangs: ""
+  thangs: "https://than.gs/m/1005877?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []
