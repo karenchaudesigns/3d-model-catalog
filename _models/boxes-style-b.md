@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T02:43:35.286Z"
+updated_at: "2026-12-02T02:45:17.932Z"
 thumbnail_image: "/images/models/boxes-style-b/3d-model-boxes-style-b-thumb.webp"
 cover_image: "/images/models/boxes-style-b/3d-model-boxes-style-b-main.webp"
 gallery_images: []
@@ -37,7 +37,8 @@ downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/689572-boxes-style-b-sized-for-aaa-batteries-basic-box-ri"
   thangs:
-    - url: "https://than.gs/m/975101?affiliateCode=kcd"
+    - label: "Basic"
+      url: "https://than.gs/m/975101?affiliateCode=kcd"
     - label: "Ribbon"
       url: "https://than.gs/m/975097?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/tool/boxes-style-b-sized-for-aaa-batteries-basic-box-ribbon-gift-box"
