@@ -683,20 +683,30 @@ function saveAndDeployModel(req, res) {
     // Build redirect_from aliases
     const targetSlugForRedirect = isEdit && originalSlug ? originalSlug : shortname;
     const redirectAliases = new Set();
-    // Legacy URLs
-    redirectAliases.add(`/models/${targetSlugForRedirect}/`);
-    redirectAliases.add(`/models/${targetSlugForRedirect}`);
+    const addRedirectAlias = (alias) => {
+      const normalized = String(alias || '').trim();
+      if (normalized && normalized !== resolvedPermalink) {
+        redirectAliases.add(normalized);
+      }
+    };
+    // Legacy URLs and slug-only /model/<slug> aliases (for models whose canonical permalink includes model_id)
+    addRedirectAlias(`/models/${targetSlugForRedirect}/`);
+    addRedirectAlias(`/models/${targetSlugForRedirect}`);
+    addRedirectAlias(`/model/${targetSlugForRedirect}/`);
+    addRedirectAlias(`/model/${targetSlugForRedirect}`);
     if (shortname !== targetSlugForRedirect) {
-      redirectAliases.add(`/models/${shortname}/`);
-      redirectAliases.add(`/models/${shortname}`);
+      addRedirectAlias(`/models/${shortname}/`);
+      addRedirectAlias(`/models/${shortname}`);
+      addRedirectAlias(`/model/${shortname}/`);
+      addRedirectAlias(`/model/${shortname}`);
     }
     // ID-only and ID-redirect URLs
     if (resolvedModelId) {
-      redirectAliases.add(`/model/${resolvedModelId}/`);
-      redirectAliases.add(`/model/${resolvedModelId}`);
+      addRedirectAlias(`/model/${resolvedModelId}/`);
+      addRedirectAlias(`/model/${resolvedModelId}`);
     }
     if (Array.isArray(redirect_from)) {
-      redirect_from.forEach((r) => { if (r && r !== resolvedPermalink) redirectAliases.add(String(r).trim()); });
+      redirect_from.forEach(addRedirectAlias);
     }
 
     if (redirectAliases.size > 0) {

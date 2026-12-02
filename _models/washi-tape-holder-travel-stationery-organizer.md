@@ -2,6 +2,8 @@
 model_id: 546280
 permalink: /model/546280-washi-tape-holder-travel-stationery-organizer/
 redirect_from:
+  - /model/washi-tape-holder-travel-stationery-organizer/
+  - /model/washi-tape-holder-travel-stationery-organizer
   - /models/washi-tape-holder-travel-stationery-organizer/
   - /models/washi-tape-holder-travel-stationery-organizer
   - /model/546280/
