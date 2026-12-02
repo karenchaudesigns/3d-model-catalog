@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T03:07:30.725Z"
+updated_at: "2026-12-02T03:08:27.083Z"
 thumbnail_image: "/images/models/mooncake-coasters/3d-model-mooncake-coasters-thumb.webp"
 cover_image: "/images/models/mooncake-coasters/3d-model-mooncake-coasters-main.webp"
 gallery_images:
@@ -26,6 +26,8 @@ gallery_images:
   - "/images/models/mooncake-coasters/3d-model-mooncake-coasters-angle2.webp"
   - "/images/models/mooncake-coasters/3d-model-mooncake-coasters-angle3.webp"
   - "/images/models/mooncake-coasters/3d-model-mooncake-coasters-angle4.webp"
+  - "/images/models/mooncake-coasters/3d-model-mooncake-coasters-angle5.webp"
+  - "/images/models/mooncake-coasters/3d-model-mooncake-coasters-angle6.webp"
 detailed_images: []
 tags:
   - "chinese"
