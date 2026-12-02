@@ -38,10 +38,6 @@ layout: default
         <p class="page-subtitle">{{ page.description | default: category_meta.description }}</p>
       {% endif %}
     </div>
-    <div class="category-count-pill">
-      <span class="count-number">{{ category_models.size }}</span>
-      <span class="count-label">{% if category_models.size == 1 %}Model{% else %}Models{% endif %}</span>
-    </div>
   </header>
 
   {% assign intro_content = content | strip %}
