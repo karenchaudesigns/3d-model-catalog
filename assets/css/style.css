@@ -357,6 +357,10 @@ a {
   max-width: 42rem;
 }
 
+.hero-description {
+  max-width: 62rem;
+}
+
 .section-header {
   margin-bottom: 1.5rem;
 }
