@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T01:12:23.112Z"
+updated_at: "2026-12-02T01:14:31.037Z"
 thumbnail_image: "/images/models/d20-coaster/3d-model-d20-coaster-thumb.webp"
 cover_image: "/images/models/d20-coaster/3d-model-d20-coaster-main.webp"
 gallery_images:
@@ -64,6 +64,7 @@ downloads:
   cults3d: "https://cults3d.com/en/3d-model/home/d20-coaster-karenchaudesigns"
 youtube_shorts:
   - "GIk3R-WAuMw"
+  - "79r3EStkevM"
 youtube_videos: []
 youtube_id: "GIk3R-WAuMw"
 related_models:
