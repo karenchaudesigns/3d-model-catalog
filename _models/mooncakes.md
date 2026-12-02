@@ -8,13 +8,13 @@ title: "Mooncakes"
 extended_title: "Celebrate Mid-Autumn Festival!"
 tagline: "Celebrate the Mid-Autumn Festival, a Chinese holiday I like to call \"Moon Cake Day\" with this mooncake!"
 shortname: "mooncakes"
-category: "useful-prints"
+category: "seasonal"
 fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-02T01:46:05.456Z"
-updated_at: "2026-12-02T01:46:05.456Z"
+updated_at: "2026-12-02T05:29:25.730Z"
 thumbnail_image: "/images/models/mooncakes/3d-model-mooncakes-thumb.webp"
 cover_image: "/images/models/mooncakes/3d-model-mooncakes-main.webp"
 gallery_images:

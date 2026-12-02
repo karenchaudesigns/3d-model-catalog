@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "3D Printing Model Catalog"
-description: "Browse original 3D printable models by category—Useful Prints, Gifts & Decor, Seasonal, and Fan Favorites."
+description: "Browse original 3D printable models by Karen Chau Designs—Useful Prints, Gifts & Decor, Seasonal, and Fan Favorites."
 ---
 
 {% assign visible_models = site.models | where_exp: "item", "item.hidden != true" %}
@@ -12,10 +12,10 @@ description: "Browse original 3D printable models by category—Useful Prints, G
 
 <section class="hero-banner container" id="catalog-hero">
   <div class="hero-content">
-    <span class="eyebrow">3D Printing Portfolio &amp; Digital Catalog</span>
-    <h1 class="hero-title">Designed for Clean Prints &amp; Everyday Utility</h1>
+    <span class="eyebrow">Karen Chau Designs &middot; 3D Model Catalog</span>
+    <h1 class="hero-title">Cute, Playful &amp; FUNctional 3D Prints</h1>
     <p class="hero-description">
-      Explore support-free functional organizers, sculptural home accents, and community-loved articulated prints. Browse featured highlights below, jump into a category collection, or search the full 3D library.
+      Welcome to my full catalog of original 3D printable designs—collectible ducks, articulated kawaii fidgets, squishy TPU squeaky toys, clever organizers, and seasonal favorites. Pick a highlight below, explore a category, or search all {{ visible_models.size }} models.
     </p>
 
     <!-- Hero Showcase Carousel (Auto-Looping) -->
@@ -111,7 +111,7 @@ description: "Browse original 3D printable models by category—Useful Prints, G
 <section class="categories-showcase container" id="categories-section" aria-labelledby="categories-heading">
   <div class="section-header">
     <h2 class="section-title" id="categories-heading">Browse by Category</h2>
-    <p class="section-subtitle">Click a category collection to explore themed 3D models</p>
+    <p class="section-subtitle">Explore a collection of my designs by theme</p>
   </div>
 
   <div class="category-grid">
