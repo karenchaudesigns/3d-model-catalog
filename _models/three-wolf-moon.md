@@ -13,12 +13,12 @@ extended_title: "Quick Flexi Articulated Models"
 tagline: "Based on the Three Wolf Moon t-shirt (see description)"
 shortname: "three-wolf-moon"
 category: "gifts-decor"
-fan_favorite: true
+fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-02T01:27:30.881Z"
-updated_at: "2026-12-02T01:27:30.881Z"
+updated_at: "2026-12-02T04:55:13.105Z"
 thumbnail_image: "/images/models/three-wolf-moon/3d-model-three-wolf-moon-thumb.webp"
 cover_image: "/images/models/three-wolf-moon/3d-model-three-wolf-moon-main.webp"
 gallery_images: []
