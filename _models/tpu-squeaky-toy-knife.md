@@ -4,19 +4,21 @@ permalink: /model/1916741-tpu-squeaky-toy-knife/
 redirect_from:
   - /models/tpu-squeaky-toy-knife/
   - /models/tpu-squeaky-toy-knife
+  - /model/tpu-squeaky-toy-knife/
+  - /model/tpu-squeaky-toy-knife
   - /model/1916741/
   - /model/1916741
 title: "TPU Squeaky Toy Knife"
 extended_title: ""
 tagline: "Make your own squeaky knife with my models and 3D print “The Squeaker!” designed by SpoolDesigns."
 shortname: "tpu-squeaky-toy-knife"
-category: "seasonal"
+category: "gifts-decor"
 fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T19:15:38.609Z"
+updated_at: "2026-12-02T05:06:16.029Z"
 thumbnail_image: "/images/models/tpu-squeaky-toy-knife/3d-model-tpu-squeaky-toy-knife-thumb.webp"
 cover_image: "/images/models/tpu-squeaky-toy-knife/3d-model-tpu-squeaky-toy-knife-main.webp"
 gallery_images:
