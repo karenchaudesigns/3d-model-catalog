@@ -42,7 +42,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/546280-washi-tape-holder-travel-stationery-organizer-25mm"
-  thangs: "[object Object],[object Object]"
+  thangs: ""
   cults3d: "https://cults3d.com/en/3d-model/tool/washi-tape-holder-travel-stationery-organizer-25mm-diameter"
 youtube_shorts: []
 youtube_videos: []
