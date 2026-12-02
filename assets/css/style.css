@@ -463,7 +463,14 @@ a {
 }
 
 .hero-description {
-  max-width: 62rem;
+  max-width: 48rem;
+}
+
+@media (max-width: 640px) {
+  .hero-description {
+    font-size: 0.86rem;
+    line-height: 1.5;
+  }
 }
 
 .section-header {
