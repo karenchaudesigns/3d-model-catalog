@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T02:59:55.685Z"
+updated_at: "2026-12-02T03:00:09.208Z"
 thumbnail_image: "/images/models/gift-box/3d-model-gift-box-thumb.webp"
 cover_image: "/images/models/gift-box/3d-model-gift-box-main.webp"
 gallery_images: []
@@ -36,7 +36,8 @@ downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/943763-gift-box-holds-6-heart-display-stands"
   thangs:
-    - url: "https://than.gs/m/1063345?affiliateCode=kcd"
+    - label: "Plain"
+      url: "https://than.gs/m/1063345?affiliateCode=kcd"
     - label: "KCD"
       url: "https://than.gs/m/1063323?affiliateCode=kcd"
   cults3d:
