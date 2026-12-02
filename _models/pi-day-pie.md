@@ -1,4 +1,13 @@
 ---
+model_id: 1916398
+permalink: /model/1916398-pi-day-pie/
+redirect_from:
+  - /models/pi-day-pie/
+  - /models/pi-day-pie
+  - /model/pi-day-pie/
+  - /model/pi-day-pie
+  - /model/1916398/
+  - /model/1916398
 title: "Pi Day Pie"
 extended_title: "π≈3.14159 26535 89793 23846 26433 83279 50288"
 tagline: "Memorize up to 35 digits of pi"
@@ -9,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T19:16:43.705Z"
+updated_at: "2026-12-02T03:05:02.509Z"
 thumbnail_image: "/images/models/pi-day-pie/3d-model-pi-day-pie-thumb.webp"
 cover_image: "/images/models/pi-day-pie/3d-model-pi-day-pie-main.webp"
 gallery_images:
@@ -41,7 +50,7 @@ tags:
 downloads:
   makerworld: "https://makerworld.com/en/models/1206438-pi-day-pie-p-3-14-memorize-up-to-35-digits-of-pi"
   printables: "https://www.printables.com/model/1916398-pi-day-pie-p314159-26535-89793-23846-26433-83279-5"
-  thangs: ""
+  thangs: "https://than.gs/m/1029640?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []
