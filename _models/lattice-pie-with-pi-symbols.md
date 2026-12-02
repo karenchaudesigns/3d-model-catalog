@@ -1,4 +1,13 @@
 ---
+model_id: 861413
+permalink: /model/861413-lattice-pie-with-pi-symbols/
+redirect_from:
+  - /models/lattice-pie-with-pi-symbols/
+  - /models/lattice-pie-with-pi-symbols
+  - /model/lattice-pie-with-pi-symbols/
+  - /model/lattice-pie-with-pi-symbols
+  - /model/861413/
+  - /model/861413
 title: "Lattice Pie with Pi Symbols"
 extended_title: "Pi-themed pie for Pi Day"
 tagline: "Get ready for Pi Day on March 14th with this pi-themed lattice pie design! Great for fridge magnets & other accessories!"
@@ -9,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T19:16:43.703Z"
+updated_at: "2026-12-02T03:05:39.629Z"
 thumbnail_image: "/images/models/lattice-pie-with-pi-symbols/3d-model-lattice-pie-with-pi-symbols-thumb.webp"
 cover_image: "/images/models/lattice-pie-with-pi-symbols/3d-model-lattice-pie-with-pi-symbols-main.webp"
 gallery_images: []
@@ -35,7 +44,7 @@ tags:
 downloads:
   makerworld: "https://makerworld.com/en/models/1201320-miniature-pie-pi-themed-lattice-crust-math-p"
   printables: "https://www.printables.com/model/861413-lattice-pie-with-pi-symbols-pi-themed-pie-for-pi-d"
-  thangs: ""
+  thangs: "https://than.gs/m/1026615?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/home/lattice-pie-with-pi-symbols-pi-themed-pie-for-pi-day"
 youtube_shorts:
   - "XGmsR5MUVNU"
