@@ -463,7 +463,7 @@ a {
 }
 
 .hero-description {
-  max-width: 48rem;
+  max-width: none;
 }
 
 @media (max-width: 640px) {
