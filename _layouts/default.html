@@ -36,7 +36,6 @@
         <span class="brand-text">Karen Chau Designs</span>
       </a>
       <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
-        <a href="{{ '/' | relative_url }}" class="nav-link {% if page.url == '/' %}is-active{% endif %}" id="nav-home">Catalog</a>
         {% for cat in site.catalog_categories %}
           <a href="{{ cat.url | relative_url }}" class="nav-link {% if page.category_slug == cat.slug or page.category == cat.slug %}is-active{% endif %}" id="nav-cat-{{ cat.slug }}">
             {{ cat.title }}
