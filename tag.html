@@ -127,7 +127,7 @@ title: "Models by Tag"
       return;
     }
 
-    document.title = '#' + normalizedTag + ' — 3D Printable Models | {{ site.title | escape }}';
+    document.title = '#' + normalizedTag + ' -- 3D Printable Models | {{ site.title | escape }}';
     if (titleEl) titleEl.textContent = '#' + normalizedTag;
     if (bcSep) bcSep.style.display = '';
     if (bcCur) {
@@ -166,7 +166,7 @@ title: "Models by Tag"
           '<article class="model-thumb-card">' +
           '<a href="' + safeUrl + '" class="model-thumb-link">' +
           '<div class="model-thumb-media">' +
-          '<img src="' + thumb + '" alt="' + safeTitle + ' — 3D model thumbnail" width="600" height="600" loading="lazy" decoding="async" class="model-thumb-img">' +
+          '<img src="' + thumb + '" alt="' + safeTitle + ' -- 3D model thumbnail" width="600" height="600" loading="lazy" decoding="async" class="model-thumb-img">' +
           '</div>' +
           '<div class="model-thumb-body">' +
           '<div class="model-card-meta-row">' +

@@ -1,4 +1,4 @@
-# 3D Model Catalog — Karen Chau Designs
+# 3D Model Catalog -- Karen Chau Designs
 
 A Jekyll portfolio and digital catalog optimized for GitHub Pages to showcase 3D printing models, categorized galleries, and multi-platform download links (MakerWorld, Printables, Thangs, and Cults3D).
 

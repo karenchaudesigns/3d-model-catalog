@@ -6,4 +6,4 @@ permalink: /categories/seasonal/
 description: "Festive magnets, Halloween gravestones, mooncake coasters, and holiday fidgets year-round."
 ---
 
-Holiday prints for every season—including spooky-cute Halloween fidgets and gravestones, Mid-Autumn mooncake coasters, Valentine's treats, and festive Christmas charms and ornaments.
+Holiday prints for every season -- including spooky-cute Halloween fidgets and gravestones, Mid-Autumn mooncake coasters, Valentine's treats, and festive Christmas charms and ornaments.

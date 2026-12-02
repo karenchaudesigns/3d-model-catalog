@@ -1,11 +1,15 @@
 title: "Karen Chau Designs | 3D Model Portfolio & Catalog"
 tagline: "Cute collectibles, articulated fidgets, and FUNctional 3D prints."
-description: "Explore original 3D printing designs by Karen Chau Designs—from collectible ducks and articulated fidgets to TPU squeaky toys, desk organizers, and seasonal decor across MakerWorld, Printables, Thangs, and Cults3D."
+description: "Explore original 3D printing designs by Karen Chau Designs -- from collectible ducks and articulated fidgets to TPU squeaky toys, desk organizers, and seasonal decor across MakerWorld, Printables, Thangs, and Cults3D."
 author: "Karen Chau Designs"
 url: "https://models.karenchaudesigns.com"
 baseurl: ""
 
 markdown: kramdown
+kramdown:
+  typographic_symbols:
+    ndash: "--"
+    mdash: "--"
 permalink: pretty
 
 plugins:
@@ -33,7 +37,7 @@ defaults:
 catalog_categories:
   - slug: "fan-favorites"
     title: "Fan Favorites"
-    description: "Community favorites—including collectible ducks, squishy TPU squeaky toys, and articulated fidgets."
+    description: "Community favorites -- including collectible ducks, squishy TPU squeaky toys, and articulated fidgets."
     image: "/images/categories/category-fan-favorites-3dmodels.webp"
     url: "/categories/fan-favorites/"
   - slug: "useful-prints"

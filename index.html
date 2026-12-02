@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "3D Printing Model Catalog"
-description: "Browse original 3D printable models by Karen Chau Designs—Useful Prints, Gifts & Decor, Seasonal, and Fan Favorites."
+description: "Browse original 3D printable models by Karen Chau Designs -- Useful Prints, Gifts & Decor, Seasonal, and Fan Favorites."
 ---
 
 {% assign visible_models = site.models | where_exp: "item", "item.hidden != true" %}
@@ -78,7 +78,7 @@ description: "Browse original 3D printable models by Karen Chau Designs—Useful
     <span class="eyebrow">Karen Chau Designs &middot; 3D Model Catalog</span>
     <h1 class="hero-title">Cute, Playful &amp; FUNctional 3D Prints</h1>
     <p class="hero-description">
-      Welcome to my full catalog of original 3D printable designs—collectible ducks, articulated kawaii fidgets, squishy TPU squeaky toys, clever organizers, and seasonal favorites. Pick a highlight below, explore a category, or search all {{ visible_models.size }} models.
+      Welcome to my full catalog of original 3D printable designs -- collectible ducks, articulated kawaii fidgets, squishy TPU squeaky toys, clever organizers, and seasonal favorites. Pick a highlight below, explore a category, or search all {{ visible_models.size }} models.
     </p>
 
     <!-- Hero Showcase Carousel (Auto-Looping) -->
@@ -106,7 +106,7 @@ description: "Browse original 3D printable models by Karen Chau Designs—Useful
                     <div class="hero-card-media">
                       <img
                         src="{{ c_thumb | relative_url }}"
-                        alt="{{ c_model.title }} — featured 3D print showcase"
+                        alt="{{ c_model.title }} -- featured 3D print showcase"
                         width="600"
                         height="600"
                         {% if forloop.index <= 3 %}fetchpriority="high"{% else %}loading="lazy"{% endif %}
@@ -203,7 +203,7 @@ description: "Browse original 3D printable models by Karen Chau Designs—Useful
               <div class="category-collage-item">
                 <img
                   src="{{ m_img | relative_url }}"
-                  alt="{{ m.title }} — 3D model in {{ cat.title }}"
+                  alt="{{ m.title }} -- 3D model in {{ cat.title }}"
                   width="400"
                   height="400"
                   loading="lazy"
@@ -340,7 +340,7 @@ description: "Browse original 3D printable models by Karen Chau Designs—Useful
           <div class="model-thumb-media">
             <img
               src="{{ thumb_src | relative_url }}"
-              alt="{{ model.title }} — 3D model thumbnail"
+              alt="{{ model.title }} -- 3D model thumbnail"
               width="600"
               height="600"
               loading="lazy"
@@ -821,7 +821,7 @@ description: "Browse original 3D printable models by Karen Chau Designs—Useful
 
           var imgEl = document.createElement('img');
           imgEl.src = item.img;
-          imgEl.alt = item.title + ' — 3D model';
+          imgEl.alt = item.title + ' -- 3D model';
           imgEl.width = 400;
           imgEl.height = 400;
           imgEl.loading = 'lazy';

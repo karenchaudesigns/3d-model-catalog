@@ -47,7 +47,7 @@ layout: default
             <img
               id="active-showcase-image"
               src="{{ main_img | relative_url }}"
-              alt="{{ page.title }} — 3D printed model main showcase"
+              alt="{{ page.title }} -- 3D printed model main showcase"
               width="1200"
               height="1200"
               decoding="async"
@@ -59,7 +59,7 @@ layout: default
             <iframe
               id="active-showcase-iframe"
               src=""
-              title="{{ page.title }} — video player"
+              title="{{ page.title }} -- video player"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowfullscreen
             ></iframe>
@@ -81,7 +81,7 @@ layout: default
                 class="thumb-selector is-selected"
                 data-media-type="image"
                 data-full-src="{{ main_img | relative_url }}"
-                data-full-alt="{{ page.title }} — main showcase"
+                data-full-alt="{{ page.title }} -- main showcase"
                 id="thumb-select-main"
                 aria-label="View main showcase image"
               >
@@ -102,13 +102,13 @@ layout: default
                 class="thumb-selector"
                 data-media-type="image"
                 data-full-src="{{ img_path | relative_url }}"
-                data-full-alt="{{ page.title }} — gallery angle {{ forloop.index }}"
+                data-full-alt="{{ page.title }} -- gallery angle {{ forloop.index }}"
                 id="thumb-select-angle-{{ forloop.index }}"
                 aria-label="View angle {{ forloop.index }}"
               >
                 <img
                   src="{{ img_path | relative_url }}"
-                  alt="{{ page.title }} — angle {{ forloop.index }}"
+                  alt="{{ page.title }} -- angle {{ forloop.index }}"
                   width="160"
                   height="160"
                   loading="lazy"
@@ -132,7 +132,7 @@ layout: default
                 >
                   <img
                     src="https://i.ytimg.com/vi/{{ clean_short_id }}/hqdefault.jpg"
-                    alt="{{ page.title }} — YouTube Short {{ forloop.index }}"
+                    alt="{{ page.title }} -- YouTube Short {{ forloop.index }}"
                     width="160"
                     height="160"
                     loading="lazy"
@@ -159,7 +159,7 @@ layout: default
                 >
                   <img
                     src="https://i.ytimg.com/vi/{{ clean_vid_id }}/hqdefault.jpg"
-                    alt="{{ page.title }} — video {{ forloop.index }}"
+                    alt="{{ page.title }} -- video {{ forloop.index }}"
                     width="160"
                     height="160"
                     loading="lazy"
@@ -186,7 +186,7 @@ layout: default
                 >
                   <img
                     src="https://i.ytimg.com/vi/{{ clean_fb_id }}/hqdefault.jpg"
-                    alt="{{ page.title }} — video"
+                    alt="{{ page.title }} -- video"
                     width="160"
                     height="160"
                     loading="lazy"
@@ -304,7 +304,7 @@ layout: default
                           <span class="btn-platform-logo" aria-hidden="true">
                             <svg role="img" viewBox="0 0 28 28"><path d="M27.2867 2.68142L20.8492 0.160571L20.4386 0L20.0257 0.160571L13.9977 2.51861L7.96978 0.160571L7.56139 0L7.15188 0.160571L0.713275 2.68142L0 2.96102V25.0401L0.713275 25.3186L7.15188 27.8394L7.56139 28L7.97091 27.8394L14 25.4814L20.028 27.8394L20.4386 28L20.8492 27.8394L27.2867 25.3186L28 25.0401V2.96102L27.2867 2.68142ZM20.4386 1.20372L26.8772 3.7257V12.8356L20.4386 10.3158V1.20372ZM14.4095 13.8787L20.4386 11.5207L26.4677 13.8787L26.7748 13.9989L26.4677 14.119L20.4386 16.4771L14.4095 14.119L14.1024 13.9989L14.4095 13.8787ZM7.56139 1.20372L14 3.7257V12.8356L7.56139 10.3147V1.20372ZM1.53343 13.8787L7.56139 11.5207L13.5905 13.8787L13.8976 13.9989L13.5905 14.119L7.56139 16.4771L1.53343 14.119L1.22629 13.9989L1.53343 13.8787ZM1.12504 24.2732V15.1588L7.56365 17.6785V26.7895L1.12504 24.2732ZM14.0022 24.2732V15.1588L20.4409 17.6785V26.7895L14.0022 24.2732Z"/></svg>
                           </span>
-                          <span>Download on MakerWorld{% if dl_item.label and dl_item.label != "" %} &mdash; {{ dl_item.label }}{% endif %}</span>
+                          <span>Download on MakerWorld{% if dl_item.label and dl_item.label != "" %} -- {{ dl_item.label }}{% endif %}</span>
                           <span class="btn-arrow" aria-hidden="true">&rarr;</span>
                         </a>
                       {% endif %}
@@ -369,7 +369,7 @@ layout: default
                           <span class="btn-platform-logo" aria-hidden="true">
                             <svg role="img" viewBox="0 0 24 24"><path d="M3.678 4.8 12 9.6v9.6l8.322-4.8V4.8L12 0ZM12 19.2l-8.322-4.8V24Z"/></svg>
                           </span>
-                          <span>Download on Printables{% if dl_item.label and dl_item.label != "" %} &mdash; {{ dl_item.label }}{% endif %}</span>
+                          <span>Download on Printables{% if dl_item.label and dl_item.label != "" %} -- {{ dl_item.label }}{% endif %}</span>
                           <span class="btn-arrow" aria-hidden="true">&rarr;</span>
                         </a>
                       {% endif %}
@@ -434,7 +434,7 @@ layout: default
                           <span class="btn-platform-logo" aria-hidden="true">
                             <svg role="img" viewBox="0 0 24 24"><path d="M20.18 13.902a1.902 1.902 0 1 1 0-3.804 1.902 1.902 0 0 1 0 3.804m0-5.722A3.82 3.82 0 0 0 16.36 12v3.82h3.82a3.82 3.82 0 1 0 0-7.64m-8.656 5.722A1.907 1.907 0 0 1 9.611 12c0-1.05.857-1.902 1.913-1.902s1.913.852 1.913 1.902c0 1.05-.857 1.902-1.913 1.902m-7.683 0A1.907 1.907 0 0 1 1.928 12c0-1.05.857-1.902 1.913-1.902 1.057 0 1.913.852 1.913 1.902 0 1.05-.856 1.902-1.913 1.902m11.514-2.107-.002-.032a3.76 3.76 0 0 0-.04-.37l-.004-.019a3.693 3.693 0 0 0-.081-.373V11a3.836 3.836 0 0 0-3.704-2.82H3.84a3.833 3.833 0 0 0-3.794 3.254l-.001.008c-.018.118-.03.236-.036.357l-.002.02v.016C.006 11.89 0 11.945 0 12c0 .07.007.137.01.206l.002.032c.008.124.021.248.041.37l.003.018a3.833 3.833 0 0 0 3.786 3.194h11.523V12c0-.07-.006-.137-.01-.205"/></svg>
                           </span>
-                          <span>Download on Thangs{% if dl_item.label and dl_item.label != "" %} &mdash; {{ dl_item.label }}{% endif %}</span>
+                          <span>Download on Thangs{% if dl_item.label and dl_item.label != "" %} -- {{ dl_item.label }}{% endif %}</span>
                           <span class="btn-arrow" aria-hidden="true">&rarr;</span>
                         </a>
                       {% endif %}
@@ -499,7 +499,7 @@ layout: default
                           <span class="btn-platform-logo" aria-hidden="true">
                             <svg role="img" viewBox="6 3 126 126"><path d="M27.09 47.56a41.67 41.67 0 0 0 41.69 72h0l-.07 0a41.67 41.67 0 0 0 41.74-72 41.72 41.72 0 0 0-83.33-.1zm9.52-4.8A32.91 32.91 0 1 1 91 73.96l-4.59-2.63-8.83 5.06L91.78 84.5a41.85 41.85 0 0 0 17.88-26.45 32.88 32.88 0 1 1-54.4 31.17L60 86.5V76.41L45.77 84.56A41.66 41.66 0 0 0 60 113.65h0A32.88 32.88 0 1 1 60 50.9l0 5.34 8.8 5V45a41.66 41.66 0 0 0-32.24-2.15z"/></svg>
                           </span>
-                          <span>Download on Cults3D{% if dl_item.label and dl_item.label != "" %} &mdash; {{ dl_item.label }}{% endif %}</span>
+                          <span>Download on Cults3D{% if dl_item.label and dl_item.label != "" %} -- {{ dl_item.label }}{% endif %}</span>
                           <span class="btn-arrow" aria-hidden="true">&rarr;</span>
                         </a>
                       {% endif %}
@@ -823,7 +823,7 @@ layout: default
             <figure class="gallery-card">
               <img
                 src="{{ detail_path | relative_url }}"
-                alt="{{ page.title }} — detailed view {{ extra_idx }}"
+                alt="{{ page.title }} -- detailed view {{ extra_idx }}"
                 width="1000"
                 height="1000"
                 loading="lazy"
@@ -900,7 +900,7 @@ layout: default
             <article class="model-thumb-card">
               <a href="{{ m.url | relative_url }}" class="model-thumb-link" id="related-model-{{ m.slug }}">
                 <div class="model-thumb-media">
-                  <img src="{{ m_thumb | relative_url }}" alt="{{ m.title | escape }} — 3D model thumbnail" width="600" height="600" loading="lazy" decoding="async" class="model-thumb-img">
+                  <img src="{{ m_thumb | relative_url }}" alt="{{ m.title | escape }} -- 3D model thumbnail" width="600" height="600" loading="lazy" decoding="async" class="model-thumb-img">
                 </div>
                 <div class="model-thumb-body">
                   <div class="model-card-meta-row">
@@ -1010,9 +1010,9 @@ layout: default
       function updateShareLinks() {
         pageUrl = canonicalShareUrl || window.location.href;
         var encUrl = encodeURIComponent(pageUrl);
-        var encTitle = encodeURIComponent(pageTitle + ' — 3D Printable Model');
+        var encTitle = encodeURIComponent(pageTitle + ' -- 3D Printable Model');
         var encDesc = encodeURIComponent(pageDesc);
-        var encComposeText = encodeURIComponent(pageTitle + ' — 3D Printable Model\n' + pageUrl);
+        var encComposeText = encodeURIComponent(pageTitle + ' -- 3D Printable Model\n' + pageUrl);
 
         if (emailLink) {
           emailLink.href = 'mailto:?subject=' + encTitle + '&body=' + encodeURIComponent('Check out this 3D model: ' + pageTitle + '\n\n' + pageUrl);
@@ -1469,7 +1469,7 @@ layout: default
           '<article class="model-thumb-card">' +
           '<a href="' + safeUrl + '" class="model-thumb-link" id="rec-model-' + escapeHtml(m.slug) + '">' +
           '<div class="model-thumb-media">' +
-          '<img src="' + escapeHtml(thumb) + '" alt="' + safeTitle + ' — 3D model thumbnail" width="600" height="600" loading="lazy" decoding="async" class="model-thumb-img">' +
+          '<img src="' + escapeHtml(thumb) + '" alt="' + safeTitle + ' -- 3D model thumbnail" width="600" height="600" loading="lazy" decoding="async" class="model-thumb-img">' +
           '</div>' +
           '<div class="model-thumb-body">' +
           '<div class="model-card-meta-row">' +
