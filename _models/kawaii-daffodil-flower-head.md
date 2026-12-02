@@ -35,7 +35,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920292-kawaii-daffodil-flower-head-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1046590?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "RnaYbyrzL4s"

@@ -25,7 +25,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920046-egg-half-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1032965?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "dtuPvx7Wxbw"

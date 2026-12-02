@@ -40,7 +40,7 @@ tags:
   - "tpu95"
   - "squeakytoy"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1283399-decorative-egg-w-swirl-decor-and-tpu-squeaky-toy"
   printables: "https://www.printables.com/model/1916805-decorative-egg-wswirl-decor-and-tpu-squeaky-toy"
   thangs: ""
   cults3d: ""

@@ -31,7 +31,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920286-kawaii-carrot-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1032966?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "e3kkbpFCsQY"

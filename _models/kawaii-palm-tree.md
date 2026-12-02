@@ -31,7 +31,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920290-kawaii-palm-tree-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1046231?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "cRE2sytrLgU"

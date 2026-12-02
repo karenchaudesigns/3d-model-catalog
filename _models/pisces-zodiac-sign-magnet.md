@@ -30,7 +30,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920294-pisces-zodiac-sign-magnet-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1047905?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "nEu921KlZXU"

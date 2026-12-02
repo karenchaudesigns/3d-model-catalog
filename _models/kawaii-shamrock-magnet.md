@@ -47,7 +47,7 @@ tags:
 downloads:
   makerworld: "https://makerworld.com/en/models/1221250-kawaii-shamrock-magnet-happy-st-patrick-s-day"
   printables: "https://www.printables.com/model/1916439-kawaii-shamrock-magnet-st-patricks-day-decor"
-  thangs: ""
+  thangs: "https://than.gs/m/1034441?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos: []

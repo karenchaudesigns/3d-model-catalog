@@ -28,7 +28,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920298-kawaii-moon-magnet-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1048999?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "RG1BMJzOaJc"

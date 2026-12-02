@@ -40,9 +40,9 @@ tags:
   - "stackabletray"
   - "jigsawpuzzle"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/899163-multi-purpose-puzzle-trays-jigsaw-puzzle-helpers"
   printables: "https://www.printables.com/model/497884-slide-on-slide-off-stackable-puzzle-trays"
-  thangs: ""
+  thangs: "https://than.gs/m/880142?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts: []
 youtube_videos:

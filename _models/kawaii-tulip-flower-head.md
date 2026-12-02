@@ -30,7 +30,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920291-kawaii-tulip-flower-head-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1046523?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "oECCS7oBFWM"

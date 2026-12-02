@@ -29,8 +29,11 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/807934-march-2024-calendar-march-magnets"
-  thangs: ""
-  cults3d: "https://cults3d.com/en/3d-model/home/march-magnets-days-1-5-basketball-easter-eggs-st-patrick-s-day-shamrocks"
+  thangs: "https://than.gs/m/1024863?affiliateCode=kcd"
+  cults3d:
+    - url: "https://cults3d.com/en/3d-model/home/march-magnets-days-1-5-basketball-easter-eggs-st-patrick-s-day-shamrocks"
+    - label: "March 2024 calendar magnet"
+      url: "https://cults3d.com/en/3d-model/home/march-2024-calendar-magnet"
 youtube_shorts:
   - "5IoAnjGQtWI"
 youtube_videos:

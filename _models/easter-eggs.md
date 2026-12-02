@@ -39,7 +39,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1918872-easter-eggs-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1025681?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "Is_xn_lnlSQ"

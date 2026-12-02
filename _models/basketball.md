@@ -42,7 +42,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1918879-basketball-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1026307?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "CLm555mbxFQ"

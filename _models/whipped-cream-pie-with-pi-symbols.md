@@ -31,7 +31,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920025-whipped-cream-pie-with-pi-symbols-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1030001?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "YcHbvz4Dk2c"

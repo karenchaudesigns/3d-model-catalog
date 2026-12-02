@@ -46,7 +46,15 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/596385-mooncake-coasters-mid-autumn-festival-chinese-holi"
-  thangs: ""
+  thangs:
+    - label: "Coaster #1"
+      url: "https://than.gs/m/939131?affiliateCode=kcd"
+    - label: "Coaster #2"
+      url: "https://than.gs/m/939130?affiliateCode=kcd"
+    - label: "Coaster #3"
+      url: "https://than.gs/m/939128?affiliateCode=kcd"
+    - label: "Coaster #4"
+      url: "https://than.gs/m/939129?affiliateCode=kcd"
   cults3d:
     - url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-4-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"
     - url: "https://cults3d.com/en/3d-model/home/mooncake-coaster-3-celebrate-the-mid-autumn-festival-a-chinese-holiday-i-c"

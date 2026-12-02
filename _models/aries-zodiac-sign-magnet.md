@@ -30,7 +30,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920293-aries-zodiac-sign-magnet-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1047885?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "HVF-Ehd-V7k"

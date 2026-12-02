@@ -31,7 +31,7 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920289-flip-flops-march-magnets"
-  thangs: ""
+  thangs: "https://than.gs/m/1033019?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "JLyoIJOBM5M"

@@ -46,8 +46,8 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1918593-photo-prop-stick-with-speech-bubble-template-examp"
-  thangs: ""
-  cults3d: ""
+  thangs: "https://than.gs/m/948780?affiliateCode=kcd"
+  cults3d: "https://cults3d.com/en/3d-model/art/remix-me-blank-speech-bubble-photo-prop-stick"
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""

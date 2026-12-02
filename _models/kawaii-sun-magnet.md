@@ -28,7 +28,11 @@ tags:
 downloads:
   makerworld: ""
   printables: "https://www.printables.com/model/1920297-kawaii-sun-magnet-march-magnets"
-  thangs: ""
+  thangs:
+    - label: "Cute Sun Magnet"
+      url: "https://than.gs/m/1048915?affiliateCode=kcd"
+    - label: "Kawaii Sun Magnet"
+      url: "https://than.gs/m/1032963?affiliateCode=kcd"
   cults3d: ""
 youtube_shorts:
   - "RG1BMJzOaJc"

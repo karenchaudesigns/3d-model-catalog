@@ -37,7 +37,7 @@ tags:
   - "gridfinity"
   - "bristles"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/1692099-paint-brush-holder-bristles-down-gridfinity"
   printables: "https://www.printables.com/model/1916823-paint-brush-holder-bristles-down-gridfinity"
   thangs: ""
   cults3d: ""
