@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-02T06:04:51.702Z"
-updated_at: "2026-12-02T06:04:51.702Z"
+updated_at: "2026-12-02T06:18:14.462Z"
 thumbnail_image: "/images/models/tanner-the-roast-turkey-duck/3d-model-tanner-the-roast-turkey-duck-thumb.webp"
 cover_image: "/images/models/tanner-the-roast-turkey-duck/3d-model-tanner-the-roast-turkey-duck-main.webp"
 gallery_images:
@@ -43,7 +43,7 @@ tags:
   - "feast"
   - "roasted"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/3680197-tanner-the-roast-turkey-duck"
   printables: "https://www.printables.com/model/1928625-tanner-the-roast-turkey-duck"
   thangs: ""
   cults3d: ""
