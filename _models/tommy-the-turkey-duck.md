@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-02T06:04:33.384Z"
-updated_at: "2026-12-02T06:04:33.384Z"
+updated_at: "2026-12-02T06:17:52.360Z"
 thumbnail_image: "/images/models/tommy-the-turkey-duck/3d-model-tommy-the-turkey-duck-thumb.webp"
 cover_image: "/images/models/tommy-the-turkey-duck/3d-model-tommy-the-turkey-duck-main.webp"
 gallery_images: []
@@ -42,7 +42,7 @@ tags:
   - "ducks"
   - "ducking"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/3680396-tommy-the-turkey-duck"
   printables: "https://www.printables.com/model/1928591-tommy-the-turkey-duck"
   thangs: ""
   cults3d: ""
