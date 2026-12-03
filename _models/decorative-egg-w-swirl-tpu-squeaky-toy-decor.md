@@ -6,7 +6,7 @@ redirect_from:
   - /models/decorative-egg-w-swirl-tpu-squeaky-toy-decor
   - /model/1916805/
   - /model/1916805
-title: "Decorative Egg w/Swirl (TPU Squeaky Toy & Decor)"
+title: "Decorative Egg w/ Swirl (TPU Squeaky Toy & Decor)"
 extended_title: ""
 tagline: "An egg with a decorative twist! It stands with a stylized design ready to decorate your mantel, desk or party table!"
 shortname: "decorative-egg-w-swirl-tpu-squeaky-toy-decor"

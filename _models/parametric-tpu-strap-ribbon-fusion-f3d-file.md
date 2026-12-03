@@ -8,7 +8,7 @@ redirect_from:
   - /model/1452937
 title: "Parametric TPU Strap / Ribbon (Fusion .f3d File)"
 extended_title: ""
-tagline: "Fusion file for creating custom size TPU straps/ribbons"
+tagline: "Fusion file for creating custom size TPU straps / ribbons"
 shortname: "parametric-tpu-strap-ribbon-fusion-f3d-file"
 category: "gifts-decor"
 fan_favorite: false

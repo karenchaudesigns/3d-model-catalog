@@ -8,7 +8,7 @@ redirect_from:
   - /model/1585952
 title: "Heart-Shaped Candy Cups (Spiral Vase Mode)"
 extended_title: ""
-tagline: "This design is inspired by mini cupcake liners (aka baking cups/liners, candy cups) that come in a box of chocolates."
+tagline: "This design is inspired by mini cupcake liners (aka baking cups / liners, candy cups) that come in a box of chocolates."
 shortname: "heart-shaped-candy-cups-spiral-vase-mode"
 category: "useful-prints"
 fan_favorite: false
@@ -61,7 +61,7 @@ related_models:
   - "heart-shaped-chocolate-candies"
   - "vase-mode-heart-shaped-boxes"
 ---
-This design is inspired by mini cupcake liners (aka baking cups/liners, candy cups) that come in a box of chocolates.
+This design is inspired by mini cupcake liners (aka baking cups / liners, candy cups) that come in a box of chocolates.
 
 ### Recommended Print Settings
 

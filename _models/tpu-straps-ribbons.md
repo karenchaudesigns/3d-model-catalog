@@ -8,7 +8,7 @@ redirect_from:
   - /model/1452926
 title: "TPU Straps / Ribbons"
 extended_title: ""
-tagline: "Various sizes and lengths of straps/ribbons you can print out of TPU!"
+tagline: "Various sizes and lengths of straps / ribbons you can print out of TPU!"
 shortname: "tpu-straps-ribbons"
 category: "useful-prints"
 fan_favorite: false
