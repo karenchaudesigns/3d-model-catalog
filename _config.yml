@@ -4,6 +4,7 @@ description: "Explore original 3D printing designs by Karen Chau Designs -- from
 author: "Karen Chau Designs"
 url: "https://models.karenchaudesigns.com"
 baseurl: ""
+google_analytics: "G-8TLLF9DCXE"
 
 markdown: kramdown
 kramdown:
