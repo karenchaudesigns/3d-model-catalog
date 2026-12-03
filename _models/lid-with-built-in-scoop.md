@@ -8,7 +8,7 @@ redirect_from:
   - /model/lid-with-built-in-scoop
   - /model/502194/
   - /model/502194
-title: "Lid with built-in scoop"
+title: "Lid with Built-In Scoop"
 extended_title: "Compatible with Argo corn starch jar."
 tagline: "2 scoop types: Precision (measures 5ml / 1 tsp); Quick release (wider opening)"
 shortname: "lid-with-built-in-scoop"

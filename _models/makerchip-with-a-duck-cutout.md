@@ -6,7 +6,7 @@ redirect_from:
   - /models/makerchip-with-a-duck-cutout
   - /model/1701108/
   - /model/1701108
-title: "MakerChip with a Duck cutout"
+title: "MakerChip with a Duck Cutout"
 extended_title: "Multiple variations"
 tagline: "Multipurpose MakerChip! Print Baby Ducks at 15mm tall to snap in! Use the duck cutout as a stencil and more -- see reel"
 shortname: "makerchip-with-a-duck-cutout"

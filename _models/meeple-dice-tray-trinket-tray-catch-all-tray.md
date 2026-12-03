@@ -8,7 +8,7 @@ redirect_from:
   - /model/meeple-dice-tray-trinket-tray-catch-all-tray
   - /model/554400/
   - /model/554400
-title: "Meeple dice tray / trinket tray / catch-all tray"
+title: "Meeple Dice Tray / Trinket Tray / Catch-All Tray"
 extended_title: "Board game room decoration"
 tagline: "This dice tray in the shape of a meeple board game piece is both functional and decorative!"
 shortname: "meeple-dice-tray-trinket-tray-catch-all-tray"

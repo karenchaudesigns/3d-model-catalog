@@ -1,7 +1,7 @@
 ---
 title: "Cute Mini Mouse"
 extended_title: "Whimsical Tabletop Figurine"
-tagline: "This mini mouse model features cute little mouse ears, an upturned nose/snout, tiny paws, and a tail curled around its body."
+tagline: "Adorable mini mouse figurine with round ears, upturned nose, tiny paws, and a curled tail -- a quick desk companion!"
 shortname: "cute-mini-mouse"
 category: "gifts-decor"
 fan_favorite: true
@@ -68,7 +68,7 @@ I'm not a fan of mice, but when I was asked to make 3D printed mice to replace m
 
 This mini mouse model features cute little mouse ears, an upturned nose/snout, tiny paws, and a tail curled around its body.
 
-These are easy to print – no supports needed!
+These are easy to print -- no supports needed!
 
 ### Recommended Print Settings
 

@@ -6,7 +6,7 @@ redirect_from:
   - /models/somewhat-realistic-hand-model-includes-kawaii-face-variation
   - /model/960688/
   - /model/960688
-title: "Somewhat Realistic Hand Model (includes Kawaii Face variation)"
+title: "Somewhat Realistic Hand Model (Includes Kawaii Face Variation)"
 extended_title: ""
 tagline: "Need a hand? Maybe a right hand man?"
 shortname: "somewhat-realistic-hand-model-includes-kawaii-face-variation"
@@ -57,7 +57,7 @@ youtube_id: "4XcHzY97t9o"
 6/20/26 Update: Added a variation with a kawaii face on the palm!
 
 It's a human hand in kind of a neutral pose. Includes the wrist with a bit of arm.
-I designed it in July 2024 when I was trying to practice digital sculpting in Nomad Sculpt on the iPad -- it's my first fully sculpted 3D print! I originally started trying to sculpt a piece of fruit, but then it evolved into a hand-like shape, so I used my own hand as reference to get to this. I spent way too long making adjustments trying to decide on a pose – it started out with more of a cupped hand pose. I didn't get everything quite right, but it still looks like a human hand, so I'm proud of that! 
+I designed it in July 2024 when I was trying to practice digital sculpting in Nomad Sculpt on the iPad -- it's my first fully sculpted 3D print! I originally started trying to sculpt a piece of fruit, but then it evolved into a hand-like shape, so I used my own hand as reference to get to this. I spent way too long making adjustments trying to decide on a pose -- it started out with more of a cupped hand pose. I didn't get everything quite right, but it still looks like a human hand, so I'm proud of that! 
 
 STL & 3MF files included
 - mk1: Roughly 50% scale of my hand

@@ -1,5 +1,5 @@
 ---
-title: "Cute little ski duck"
+title: "Cute Little Ski Duck"
 extended_title: "Winter duck decor"
 tagline: "Looking for something cute to 3D print for the winter season? Bundle up, because the ducks are going on a ski trip!"
 shortname: "cute-little-ski-duck"

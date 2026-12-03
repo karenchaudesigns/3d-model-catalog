@@ -6,7 +6,7 @@ redirect_from:
   - /models/meeple-shaped-box
   - /model/712743/
   - /model/712743
-title: "Meeple-shaped box"
+title: "Meeple-Shaped Box"
 extended_title: "Compatible with Carcassonne"
 tagline: "\"Store your meeples or other small accessories with this cute 2-piece meeple-shaped box!"
 shortname: "meeple-shaped-box"

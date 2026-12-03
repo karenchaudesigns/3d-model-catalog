@@ -80,12 +80,12 @@ Print these organizers to store them beautifully while having convenient access 
 
 ### **Features:**
 
-- **Flexible configurations **– arrange upright or lay flat to fit your space and needs
+- **Flexible configurations ** -- arrange upright or lay flat to fit your space and needs
 
  ***NOTE: ****Horizontal storage may be the best long-term storage orientation to preserve ink (depending on pen/marker type).*
 
 - **Modular & space-saving **- arrange to fit your space; stack standard and mini organizers
-- **Expandable system** – print more as your marker/pen collection grows!
+- **Expandable system** -- print more as your marker/pen collection grows!
 
 ### Included:
 
@@ -95,5 +95,5 @@ Print these organizers to store them beautifully while having convenient access 
 
 - **Additional models:**
 
- “Mini”: same thickness as standard size but shorter – **great for travel-size pens**
-- “Thick”: same height as standard size but wider compartments – **great for dry erase markers**
+ “Mini”: same thickness as standard size but shorter -- **great for travel-size pens**
+- “Thick”: same height as standard size but wider compartments -- **great for dry erase markers**

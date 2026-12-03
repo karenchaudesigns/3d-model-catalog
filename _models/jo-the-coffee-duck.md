@@ -1,7 +1,7 @@
 ---
 title: "Jo the Coffee Duck"
 extended_title: ""
-tagline: "This is a duck holding a mug (with and without coffee). For a functional print, make a large one without coffee to use as a small container!"
+tagline: "Cute duck holding a coffee mug (with or without coffee). Scale up the empty-mug version for a tiny desk holder!"
 shortname: "jo-the-coffee-duck"
 category: "gifts-decor"
 fan_favorite: false
@@ -62,7 +62,7 @@ No supports needed!
 
 STL variations:
 - Teeny Tiny size for the duck holding a cup of coffee
-- 700% size with empty mug to hold small objects – fits MakerChips!
+- 700% size with empty mug to hold small objects -- fits MakerChips!
 
 Note:
 To reduce the number of color changes needed, I recommend to color the “coffee” part the same color as the mug (e.g. white), and in the slicer, paint the top of the coffee part coffee colored (e.g. black).

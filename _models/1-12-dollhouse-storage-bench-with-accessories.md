@@ -51,7 +51,7 @@ Bench with storage and optional handles and seat cushion.
 
 *Washi tape sold separately*
 
-Store your dollhouse toys or odds and ends – like filament clips – in this 1:12 scale storage bench!
+Store your dollhouse toys or odds and ends -- like filament clips -- in this 1:12 scale storage bench!
 
 Optional accessories include a seat cushion and handles.
 Decorate your seat cushion with washi tape or wrap in decorative paper (such as origami or scrapbooking paper).

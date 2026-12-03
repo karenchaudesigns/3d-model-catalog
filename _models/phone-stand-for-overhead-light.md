@@ -4,7 +4,7 @@ redirect_from:
   - /models/phone-stand-for-overhead-light/
   - /models/phone-stand-for-overhead-light
   - /model/phone-stand-for-overhead-light
-title: "Phone stand for overhead light"
+title: "Phone Stand for Overhead Light"
 extended_title: ""
 tagline: "I designed this to fit my desk lamp so I can record overhead shots"
 shortname: "phone-stand-for-overhead-light"

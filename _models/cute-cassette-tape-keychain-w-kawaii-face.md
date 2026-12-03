@@ -6,7 +6,7 @@ redirect_from:
   - /models/cute-cassette-tape-keychain-w-kawaii-face
   - /model/1918483/
   - /model/1918483
-title: "Cute cassette tape keychain w/ kawaii face"
+title: "Cute Cassette Tape Keychain w/ Kawaii Face"
 extended_title: ""
 tagline: "This is a stylized cassette tape design with a kawaii face on one side."
 shortname: "cute-cassette-tape-keychain-w-kawaii-face"

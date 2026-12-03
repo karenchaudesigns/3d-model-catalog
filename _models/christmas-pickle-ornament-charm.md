@@ -62,18 +62,18 @@ I was inspired to design my own Christmas pickle ornament, so I sculpted a pickl
 
 Want to turn this Christmas Pickle Ornament into earrings? 
 
-Watch the quick assembly demo – I also show how it looks on me!
+Watch the quick assembly demo -- I also show how it looks on me!
 
 Ornament charm variations
-- small loop hole on the top of the cap – fits on the end of an earring hook (see video)
-- straight hole on the cap from one side to the other – fits on friendship bracelet string
-- no hole – add your own negative as needed
+- small loop hole on the top of the cap -- fits on the end of an earring hook (see video)
+- straight hole on the cap from one side to the other -- fits on friendship bracelet string
+- no hole -- add your own negative as needed
 
  
 Backing cards
-- Designed to print quickly – only one color change required!
+- Designed to print quickly -- only one color change required!
 - Quick and easy to fold and assemble!
-- Cute way to display when not in use – doubles as decor!
+- Cute way to display when not in use -- doubles as decor!
 
 Styles
 - v1 - subtle pickle jar: This one has 3 tighter fitting holes

@@ -4,7 +4,7 @@ redirect_from:
   - /models/tpu-squeaky-toy-chicken/
   - /models/tpu-squeaky-toy-chicken
   - /model/tpu-squeaky-toy-chicken
-title: "TPU squeaky toy chicken"
+title: "TPU Squeaky Toy Chicken"
 extended_title: "Use w/ \"The Squeaker!\" by SpoolDesigns"
 tagline: ""
 shortname: "tpu-squeaky-toy-chicken"

@@ -72,4 +72,4 @@ I sculpted these heart-shaped chocolates! Print them all or your favorite style(
 
 2026-02-05: Modified 4 of the original models (cut the bottoms) and added them to a new "v2" folder. Also added 3mf files (generic and Bambu Studio) with the print settings I used for reprinting them this year.
 
-Note: Details are taller for the “Tall” models – good for Cocoa Press or if using tall layer heights.
+Note: Details are taller for the “Tall” models -- good for Cocoa Press or if using tall layer heights.

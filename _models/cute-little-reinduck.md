@@ -1,5 +1,5 @@
 ---
-title: "Cute little reinduck"
+title: "Cute Little Reinduck"
 extended_title: "Christmas reindeer duck"
 tagline: ""
 shortname: "cute-little-reinduck"
@@ -55,7 +55,7 @@ related_models:
   - "cute-little-santa-duck"
   - "cute-little-gingerbread-ducks"
 ---
-This reindeer-duck hybrid is easy to print – enjoy! 🦌🦆
+This reindeer-duck hybrid is easy to print -- enjoy! 🦌🦆
 
 Variations
 Choose your favorite or all 3 of the reinduck variations:
@@ -71,4 +71,4 @@ If you're limited to 4 colors, you can consider:
 
 - No supports!
 - Print profile option included to easily print an army of 64 of your favorite reinduck variation or 20 of each of the 3 variations!
-- Another print profile added for a single color ornament – great with dual color silk PLA, a jump ring and ribbon!
+- Another print profile added for a single color ornament -- great with dual color silk PLA, a jump ring and ribbon!

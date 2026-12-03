@@ -6,7 +6,7 @@ redirect_from:
   - /models/tpu-yarn
   - /model/1454955/
   - /model/1454955
-title: "TPU yarn"
+title: "TPU Yarn"
 extended_title: ""
 tagline: "A model that makes me wish I had ramen-colored TPU! 🍜"
 shortname: "tpu-yarn"
@@ -70,4 +70,4 @@ Enjoy!
 - 2 walls
 - 0% infill
 
-I printed with HS TPU95A and TPU95A. The high speed TPU is a bit more rigid but resulted in cleaner prints. YMMV – reminder to dry your TPU before printing!
+I printed with HS TPU95A and TPU95A. The high speed TPU is a bit more rigid but resulted in cleaner prints. YMMV -- reminder to dry your TPU before printing!

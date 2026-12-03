@@ -8,7 +8,7 @@ redirect_from:
   - /model/egg-beads
   - /model/1916517/
   - /model/1916517
-title: "Egg beads"
+title: "Egg Beads"
 extended_title: ""
 tagline: "Egg beads for friendship bracelets and more!"
 shortname: "egg-beads"

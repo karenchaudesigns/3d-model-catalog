@@ -1,5 +1,5 @@
 ---
-title: "1:6 scale miniature whole pie"
+title: "1:6 Scale Miniature Whole Pie"
 extended_title: "As seen on YouTube (Autodesk Fusion 360 tutorial)"
 tagline: "Learn how I designed this in the video below!"
 shortname: "1-6-scale-miniature-whole-pie"

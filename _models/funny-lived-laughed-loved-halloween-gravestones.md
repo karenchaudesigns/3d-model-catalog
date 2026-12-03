@@ -55,7 +55,7 @@ youtube_videos:
   - "IljUSdYHck0"
 youtube_id: "IljUSdYHck0"
 ---
-This is a funny Halloween-themed version of the popular motivational phrase “Live, Laugh, Love” that is commonly found as signs and such in home decor – *put those away and make these “LIVED LAUGHED LOVED” gravestones for Halloween!*
+This is a funny Halloween-themed version of the popular motivational phrase “Live, Laugh, Love” that is commonly found as signs and such in home decor -- *put those away and make these “LIVED LAUGHED LOVED” gravestones for Halloween!*
 
 Designed to be printed with single material or multiple material options, take a look at the photos for some **color combo inspiration** to fit your Halloween vibes!
 

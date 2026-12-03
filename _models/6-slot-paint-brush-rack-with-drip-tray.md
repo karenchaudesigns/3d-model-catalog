@@ -6,7 +6,7 @@ redirect_from:
   - /models/6-slot-paint-brush-rack-with-drip-tray
   - /model/554421/
   - /model/554421
-title: "6-slot paint brush rack with drip tray"
+title: "6-Slot Paint Brush Rack with Drip Tray"
 extended_title: "Extended brush sizes!"
 tagline: "Easily hang your brushes with bristles down -- great for drying, storing and even for switching brushes while painting!"
 shortname: "6-slot-paint-brush-rack-with-drip-tray"
@@ -60,10 +60,10 @@ products:
 ---
 ### FEATURES
 
-💖 Hang brushes with bristles down – prevent damaging the ferrule for longer lasting brushes!
+💖 Hang brushes with bristles down -- prevent damaging the ferrule for longer lasting brushes!
 
-✨ Fits many sizes of brushes – enough space for multiple brushes in each slot!
+✨ Fits many sizes of brushes -- enough space for multiple brushes in each slot!
 
-✋ Designed to be quick and easy to use – only one hand needed to hang and retrieve brushes!
+✋ Designed to be quick and easy to use -- only one hand needed to hang and retrieve brushes!
 
-💧 Keep paint drops contained with the built-in drip tray – protect your surfaces!
+💧 Keep paint drops contained with the built-in drip tray -- protect your surfaces!

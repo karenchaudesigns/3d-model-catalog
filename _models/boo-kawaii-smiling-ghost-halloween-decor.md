@@ -6,7 +6,7 @@ redirect_from:
   - /model/boo-kawaii-smiling-ghost-halloween-decor
 title: "\"Boo!\" Kawaii Smiling Ghost Halloween Decor"
 extended_title: "Spooky Cute Table Decor"
-tagline: "Cute ghost with eyes, smiling mouth and speech bubble as separate layers. Stand this up on your desk for cute Halloween decorations in your office."
+tagline: "Cute standing Halloween ghost with layered eyes, smile, and \"Boo!\" bubble -- easy multi-color desk decor."
 shortname: "boo-kawaii-smiling-ghost-halloween-decor"
 category: "seasonal"
 fan_favorite: false

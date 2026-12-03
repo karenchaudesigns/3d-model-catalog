@@ -1,5 +1,5 @@
 ---
-title: "March 2024 calendar"
+title: "March 2024 Calendar"
 extended_title: "March Magnets"
 tagline: "March 2024 calendar magnet I designed for day 1 of my March Magnets design challenge."
 shortname: "march-2024-calendar"

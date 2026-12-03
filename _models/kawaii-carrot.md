@@ -1,5 +1,5 @@
 ---
-title: "Kawaii carrot"
+title: "Kawaii Carrot"
 extended_title: "March Magnets"
 tagline: "Kawaii carrot magnet I designed for day 13 of my March Magnets design challenge."
 shortname: "kawaii-carrot"

@@ -6,7 +6,7 @@ redirect_from:
   - /models/small-gift-box-w-insert-for-up-to-8-aa-batteries
   - /model/666268/
   - /model/666268
-title: "Small Gift Box w/ Insert for up to 8 AA Batteries"
+title: "Small Gift Box w/ Insert for Up to 8 AA Batteries"
 extended_title: ""
 tagline: "Be the hero this holiday season and ensure no one's gifts are short on batteries!"
 shortname: "small-gift-box-w-insert-for-up-to-8-aa-batteries"

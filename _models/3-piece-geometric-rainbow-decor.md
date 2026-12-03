@@ -6,7 +6,7 @@ redirect_from:
   - /models/3-piece-geometric-rainbow-decor
   - /model/549627/
   - /model/549627
-title: "3-piece geometric rainbow decor"
+title: "3-Piece Geometric Rainbow Decor"
 extended_title: ""
 tagline: "Print all three pieces in the same color or print them separately in your choice of colors to match any mood and style!"
 shortname: "3-piece-geometric-rainbow-decor"

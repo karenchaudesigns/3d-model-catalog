@@ -56,4 +56,4 @@ related_models:
   - "makerchip-with-a-duck-cutout"
   - "blank-poker-chip-makerchip"
 ---
-I designed this box to pack my MakerChips, pins and other 3D prints to bring to 3D Printopia 2024. It holds about 50 MakerChips! Use it with the insert to organize chips you're giving out or collecting into 7 stacks. Take out the insert to store larger items – enjoy!
+I designed this box to pack my MakerChips, pins and other 3D prints to bring to 3D Printopia 2024. It holds about 50 MakerChips! Use it with the insert to organize chips you're giving out or collecting into 7 stacks. Take out the insert to store larger items -- enjoy!

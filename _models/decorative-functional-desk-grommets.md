@@ -76,7 +76,7 @@ All required pieces provided, no supports needed.
 
 ### PROBLEM
 
-Sometimes the desk grommets that come with the desks can be finicky – some problems that frustrate me:
+Sometimes the desk grommets that come with the desks can be finicky -- some problems that frustrate me:
 
 - Pieces don't stay in place (e.g. the rubber piece keeps popping out!)
 - Unplugged cords fall through
@@ -88,6 +88,6 @@ Sometimes the desk grommets that come with the desks can be finicky – some pro
 
 ### SOLUTION
 
-So with that, I decided to design some pieces of my own so they can be customized to any need. I designed the main part (what I call the “screw”) with threads on the inside so it can have interchangeable screw-on lids that stay in place and are easy to change out based on different needs (e.g. specific cord requirements (quantity/sizes), seasonal decor, personalized designs). I've provided several basic lids and example models for inspiration – feel free to remix the lids to fit your needs. Looking forward to see what other ideas everyone has!
+So with that, I decided to design some pieces of my own so they can be customized to any need. I designed the main part (what I call the “screw”) with threads on the inside so it can have interchangeable screw-on lids that stay in place and are easy to change out based on different needs (e.g. specific cord requirements (quantity/sizes), seasonal decor, personalized designs). I've provided several basic lids and example models for inspiration -- feel free to remix the lids to fit your needs. Looking forward to see what other ideas everyone has!
 
 See my notes on each model for more info and ideas on how you can use this to personalize your desk!

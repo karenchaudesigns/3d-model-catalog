@@ -63,7 +63,7 @@ related_models:
 
 ### Recommended Print Settings
 
-3 walls (harder)I initially printed these with 3 walls to try to keep it airtight, but at 100% scale, it's a bit hard/rigid – feels like a stale gummy bear candy :) I might try scaling it up and keeping the 3 walls…
+3 walls (harder)I initially printed these with 3 walls to try to keep it airtight, but at 100% scale, it's a bit hard/rigid -- feels like a stale gummy bear candy :) I might try scaling it up and keeping the 3 walls…
 
  2 walls (softer & riskier)I printed a bunch of them with 2 walls and increased the top shell thickness to 1.2mm to help avoid air holes (increased the bottom shell thickness for a more consistent feel too).
 *They are much softer and satisfying to squish!*

@@ -6,7 +6,7 @@ redirect_from:
   - /models/cute-personalized-unicorn-heart-monogram-charm
   - /model/546290/
   - /model/546290
-title: "Cute personalized unicorn heart monogram charm"
+title: "Cute Personalized Unicorn Heart Monogram Charm"
 extended_title: "Letters A-Z & blank"
 tagline: "Fun accessory for anyone who loves unicorns! Use these unicorn charms in multiple ways!"
 shortname: "cute-personalized-unicorn-heart-monogram-charm"

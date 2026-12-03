@@ -1,5 +1,5 @@
 ---
-title: "Kawaii tulip flower head"
+title: "Kawaii Tulip Flower Head"
 extended_title: "March Magnets"
 tagline: "Kawaii tulip flower head magnet I designed for day 19 of my March Magnets design challenge."
 shortname: "kawaii-tulip-flower-head"

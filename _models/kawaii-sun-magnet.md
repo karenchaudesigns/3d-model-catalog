@@ -1,5 +1,5 @@
 ---
-title: "Kawaii sun magnet"
+title: "Kawaii Sun Magnet"
 extended_title: "March Magnets"
 tagline: "Kawaii sun magnet magnet I designed for day 23 of my March Magnets design challenge."
 shortname: "kawaii-sun-magnet"

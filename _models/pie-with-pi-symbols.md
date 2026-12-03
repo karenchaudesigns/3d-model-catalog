@@ -1,5 +1,5 @@
 ---
-title: "Pie with pi symbols"
+title: "Pie with Pi Symbols"
 extended_title: "March Magnets"
 tagline: "Pi-themed pie magnet I designed for day 4 of my March Magnets design challenge."
 shortname: "pie-with-pi-symbols"

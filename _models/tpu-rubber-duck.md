@@ -51,7 +51,7 @@ Learn more on my website:
 
 #### Files
 
-- The 3MF file is configured to be compatible with "The Squeaker!" – Make sure to print this duck in TPU95A (or softer)!
+- The 3MF file is configured to be compatible with "The Squeaker!" -- Make sure to print this duck in TPU95A (or softer)!
 - The STL file is included for your regular non-squeaky printing purposes.
 
 #### Required model

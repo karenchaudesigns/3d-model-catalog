@@ -1,5 +1,5 @@
 ---
-title: "Meeple - Board game piece"
+title: "Meeple - Board Game Piece"
 extended_title: ""
 tagline: "Board game upgrades & replacement pieces"
 shortname: "meeple-board-game-piece"

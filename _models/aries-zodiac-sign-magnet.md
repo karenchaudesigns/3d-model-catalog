@@ -1,5 +1,5 @@
 ---
-title: "Aries zodiac sign magnet"
+title: "Aries Zodiac Sign Magnet"
 extended_title: "March Magnets"
 tagline: "Aries zodiac sign magnet magnet I designed for day 21 of my March Magnets design challenge."
 shortname: "aries-zodiac-sign-magnet"

@@ -51,7 +51,7 @@ Print it with TPU for a squishy egg -- just like a peeled hard-boiled egg!
 
 Print the one with the hole to use with "The Squeaker!" to make this into a squeaky toy.
 
-- The 3MF file is configured to be compatible with "The Squeaker!" – Make sure to print this egg in TPU95A (or softer)!
+- The 3MF file is configured to be compatible with "The Squeaker!" -- Make sure to print this egg in TPU95A (or softer)!
 - The STL file is included for your regular non-squeaky printing purposes.
 
 “The Squeaker!” by [@SpoolDesigns](https://www.printables.com/@SpoolDesigns) (see [website](https://www.karenchaudesigns.com/blog/3d-printed-tpu-rubber-duck-squeaky-toy?utm_source=printables&utm_medium=referral&utm_campaign=model-page&utm_content=tpu-egg-squeaker) for up-to-date link)

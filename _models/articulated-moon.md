@@ -1,5 +1,5 @@
 ---
-title: "Articulated moon"
+title: "Articulated Moon"
 extended_title: "Flexible fidget toy"
 tagline: "Print-in-place articulated moon. Super satisfying sounds, flexible and fun to fidget! Contains cute craters!"
 shortname: "articulated-moon"

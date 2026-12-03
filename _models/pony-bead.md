@@ -6,7 +6,7 @@ redirect_from:
   - /models/pony-bead
   - /model/973992/
   - /model/973992
-title: "Pony bead"
+title: "Pony Bead"
 extended_title: "Standard 6mm x 9mm | Beads for friendship bracelets and other beaded crafts! | Filament swatches"
 tagline: "Pony beads are great for kids crafting activities! Print them as filament swatches or to use up the last of your spools!"
 shortname: "pony-bead"

@@ -45,11 +45,11 @@ youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
 ---
-🤯 Have a lot to do? Try to organize it all with a brain dump – get your tasks on paper so you can prioritize and visualize them with this productivity tool!
+🤯 Have a lot to do? Try to organize it all with a brain dump -- get your tasks on paper so you can prioritize and visualize them with this productivity tool!
 
 ### IDEAS ON HOW TO USE THESE BOARDS
 
-I designed this board to fit nicely on a desk to display items prominently, yet compactly. This is a sleek and versatile design that can be used in a variety of ways – here are a few ideas.
+I designed this board to fit nicely on a desk to display items prominently, yet compactly. This is a sleek and versatile design that can be used in a variety of ways -- here are a few ideas.
 
 #### Prioritized backlog
 
@@ -57,7 +57,7 @@ Keep your backlog prioritized and visible (i.e. in your face) to help you keep f
 
 - Write out all the items you need to do, order them by priority, and keep the stack of prioritized items on the bottom.
 - Fill the 3 slots (top to bottom) with cards from the top of this stack of prioritized items.
-- Focus on these (ideally top to bottom) – as you complete them, remove the cards from the board and celebrate getting things done! (Sustainability tip: Consider reusing these cards – are the tasks generic or routine?)
+- Focus on these (ideally top to bottom) -- as you complete them, remove the cards from the board and celebrate getting things done! (Sustainability tip: Consider reusing these cards -- are the tasks generic or routine?)
 - Shift the cards up to fill in empty slots and continue tackling your backlog.
 
 #### Modular task board
@@ -91,4 +91,4 @@ board_universal.stl:
 
 Great way to use up your outdated business cards and business cards you've collected from networking events.
 
-Blank business cards can be purchased online – multi-color packs are great for color-coding items!
+Blank business cards can be purchased online -- multi-color packs are great for color-coding items!

@@ -1,5 +1,5 @@
 ---
-title: "Cute little snowduck"
+title: "Cute Little Snowduck"
 extended_title: "Winter duck decor"
 tagline: ""
 shortname: "cute-little-snowduck"
@@ -66,4 +66,4 @@ related_models:
   - "cute-little-ski-duck"
   - "cozy-duck"
 ---
-This snowman-duck hybrid is easy to print – enjoy! ⛄❄️
+This snowman-duck hybrid is easy to print -- enjoy! ⛄❄️

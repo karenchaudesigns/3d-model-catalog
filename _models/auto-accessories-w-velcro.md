@@ -8,7 +8,7 @@ redirect_from:
   - /model/auto-accessories-w-velcro
   - /model/548898/
   - /model/548898
-title: "Auto accessories w/ Velcro"
+title: "Auto Accessories w/ Velcro"
 extended_title: "Securely transport cake, pizza and other precious cargo!"
 tagline: "Prevent precious cargo from sliding and tumbling around! Use one of the racks to keep things from touching dirty floors!"
 shortname: "auto-accessories-w-velcro"
@@ -125,6 +125,6 @@ I cut 3" (76.2mm) strips from a roll and placed them diagonally (starting from t
 
 *(e.g. pizza boxes, larger cake boxes, rectangular cake/cupcake carriers, food trays)*
 
-(For Style B) Two rack options are available – use a rack for medium and larger items to keep the item lifted off the floor (for supportive/protective/sanitary reasons).
+(For Style B) Two rack options are available -- use a rack for medium and larger items to keep the item lifted off the floor (for supportive/protective/sanitary reasons).
 
 **NOTE:** The racks are designed with rounded edges (i.e. fillets) on the top only. This is to subtly differentiate the top from the bottom (i.e. clean side vs dirty floor side). You may choose to add Velcro on the bottom side of the racks if that's preferred.

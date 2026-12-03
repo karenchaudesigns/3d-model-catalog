@@ -1,5 +1,5 @@
 ---
-title: "Kawaii daffodil flower head"
+title: "Kawaii Daffodil Flower Head"
 extended_title: "March Magnets"
 tagline: "Kawaii daffodil flower head magnet I designed for day 20 of my March Magnets design challenge."
 shortname: "kawaii-daffodil-flower-head"

@@ -6,7 +6,7 @@ redirect_from:
   - /models/honk-the-goose-bike-horn
   - /model/1394473/
   - /model/1394473
-title: "Honk the goose bike horn"
+title: "Honk the Goose Bike Horn"
 extended_title: "TPU squeaky toy animal"
 tagline: "Fun and easy 3D print (no supports or glue needed) -- compatible with 3D printable squeaker by SpoolDesigns"
 shortname: "honk-the-goose-bike-horn"
@@ -54,7 +54,7 @@ youtube_id: "Muyyhd9zo8k"
 related_models:
   - "tpu-squeaky-toy-knife"
 ---
-Okay, *this* might be my cutest design so far! Thanks to the Bike Gear contest for the inspiration and motivation for me to design this fun TPU squeaky toy goose bike horn – enjoy!
+Okay, *this* might be my cutest design so far! Thanks to the Bike Gear contest for the inspiration and motivation for me to design this fun TPU squeaky toy goose bike horn -- enjoy!
 
 #### Parts to print
 
@@ -64,6 +64,6 @@ Okay, *this* might be my cutest design so far! Thanks to the Bike Gear contest f
 
 Notes/ideas:
 
-- Attaching the goose onto a bike to use as a bike horn: I added negative parts to the print profile to make holes – these can easily be adjusted/removed to fit your needs. You can also try strapping the goose down by its neck if you prefer. The cover photo shows it attached by a simple twisty tie.
+- Attaching the goose onto a bike to use as a bike horn: I added negative parts to the print profile to make holes -- these can easily be adjusted/removed to fit your needs. You can also try strapping the goose down by its neck if you prefer. The cover photo shows it attached by a simple twisty tie.
 - Coloring in the eyes: I printed the body all in one color and painted in the eye with a marker. The model has the eyes as separate parts, so you can print in multi-color if you can/prefer.
 - Models vs altered models folders: I shared the original models and altered versions for your convenience.

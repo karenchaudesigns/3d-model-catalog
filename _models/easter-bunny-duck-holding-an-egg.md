@@ -1,7 +1,7 @@
 ---
 title: "Easter Bunny Duck Holding an Egg"
 extended_title: "Mini Duck Decor"
-tagline: "Celebrate and decorate for Easter with this adorable Easter bunny duck! It has big bunny ears, a cottontail, and is holding an egg!"
+tagline: "Celebrate Easter with this adorable bunny-eared duck complete with a fluffy cottontail and festive Easter egg!"
 shortname: "easter-bunny-duck-holding-an-egg"
 category: "seasonal"
 fan_favorite: false

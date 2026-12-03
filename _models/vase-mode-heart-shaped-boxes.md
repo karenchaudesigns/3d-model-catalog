@@ -6,7 +6,7 @@ redirect_from:
   - /models/vase-mode-heart-shaped-boxes
   - /model/763218/
   - /model/763218
-title: "Vase mode heart-shaped boxes"
+title: "Vase Mode Heart-Shaped Boxes"
 extended_title: ""
 tagline: "Quick vase mode heart-shaped box to hold some sweets or small gifts!"
 shortname: "vase-mode-heart-shaped-boxes"

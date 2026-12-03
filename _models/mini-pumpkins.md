@@ -6,7 +6,7 @@ redirect_from:
   - /models/mini-pumpkins
   - /model/1916557/
   - /model/1916557
-title: "Mini pumpkins"
+title: "Mini Pumpkins"
 extended_title: "Fall & Halloween decor"
 tagline: "Decorate your space for the season with these cute mini pumpkins!"
 shortname: "mini-pumpkins"

@@ -6,7 +6,7 @@ redirect_from:
   - /models/beedle-the-original-3d-printed-beading-needle
   - /model/943588/
   - /model/943588
-title: "Beedle - The Original 3D printed beading needle"
+title: "Beedle - The Original 3D Printed Beading Needle"
 extended_title: "Bead craft tool for making friendship bracelets and other beaded jewelry and accessories!"
 tagline: "Works great with pony beads -- store bought or 3D printed! Recommended to use with my Friendship Bracelet Making Tool"
 shortname: "beedle-the-original-3d-printed-beading-needle"

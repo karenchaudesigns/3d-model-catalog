@@ -6,7 +6,7 @@ redirect_from:
   - /models/personalized-easter-eggs-with-name
   - /model/1916525/
   - /model/1916525
-title: "Personalized Easter eggs with name"
+title: "Personalized Easter Eggs with Name"
 extended_title: "Gift boxes"
 tagline: "Egg-shaped boxes that can be personalized for Easter gift boxes and can be used for storing and organizing small items."
 shortname: "personalized-easter-eggs-with-name"

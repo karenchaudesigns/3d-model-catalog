@@ -6,7 +6,7 @@ redirect_from:
   - /models/card-organizer-for-codenames-game-for-spymasters
   - /model/1915816/
   - /model/1915816
-title: "Card organizer for Codenames game (for spymasters)"
+title: "Card Organizer for Codenames Game (For Spymasters)"
 extended_title: ""
 tagline: "This organizer fits in the box and can be taken out during gameplay while keeping cards within reach by the spymasters."
 shortname: "card-organizer-for-codenames-game-for-spymasters"

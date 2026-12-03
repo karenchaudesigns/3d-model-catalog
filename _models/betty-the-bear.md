@@ -54,4 +54,4 @@ Print in TPU95A (or softer) to make a squishy gummy feel!
 
 #### Squeakify it!
 
-3mf files to make a TPU squeaky toy using The Squeakquel! – learn more: [https://www.karenchaudesigns.com/3d/gummy-bears](https://www.karenchaudesigns.com/3d/gummy-bears?utm_source=printables&utm_medium=referral&utm_campaign=model-page&utm_content=betty-squeakquel)
+3mf files to make a TPU squeaky toy using The Squeakquel! -- learn more: [https://www.karenchaudesigns.com/3d/gummy-bears](https://www.karenchaudesigns.com/3d/gummy-bears?utm_source=printables&utm_medium=referral&utm_campaign=model-page&utm_content=betty-squeakquel)

@@ -1,5 +1,5 @@
 ---
-title: "Paint brush rack"
+title: "Paint Brush Rack"
 extended_title: ""
 tagline: "Dry and store your paint brushes with the bristles down!"
 shortname: "paint-brush-rack"

@@ -8,7 +8,7 @@ redirect_from:
   - /models/washi-tape-holder-travel-stationery-organizer
   - /model/546280/
   - /model/546280
-title: "Washi tape holder / travel stationery organizer"
+title: "Washi Tape Holder / Travel Stationery Organizer"
 extended_title: "25mm diameter"
 tagline: "Keep your washi tape organized at your desk and on the go!"
 shortname: "washi-tape-holder-travel-stationery-organizer"

@@ -8,7 +8,7 @@ redirect_from:
   - /model/d20-coaster
   - /model/556114/
   - /model/556114
-title: "d20 coaster"
+title: "d20 Coaster"
 extended_title: "Tabletop gaming accessories"
 tagline: "A coaster in the design of a 20-sided die! Catches all the condensation from drinks to protect your games and tables!"
 shortname: "d20-coaster"
@@ -72,5 +72,5 @@ related_models:
 ---
 A coaster in the design of a 20-sided die!
 
-💦 Functional as a coaster – catches condensation from your drinks to protect your games and tables!
+💦 Functional as a coaster -- catches condensation from your drinks to protect your games and tables!
 🎲 Decorative for your game room or anywhere else you want to show your love for gaming!

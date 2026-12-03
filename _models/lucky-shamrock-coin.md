@@ -1,5 +1,5 @@
 ---
-title: "Lucky shamrock coin"
+title: "Lucky Shamrock Coin"
 extended_title: ""
 tagline: "This lucky shamrock coin is 40mm diameter x 3mm thick, perfect for your MakerChip collection or use them for poker!"
 shortname: "lucky-shamrock-coin"

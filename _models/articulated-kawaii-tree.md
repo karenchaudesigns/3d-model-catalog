@@ -6,7 +6,7 @@ redirect_from:
   - /models/articulated-kawaii-tree
   - /model/678127/
   - /model/678127
-title: "Articulated kawaii tree"
+title: "Articulated Kawaii Tree"
 extended_title: "Cute flexi fidget toy / keychain"
 tagline: "Fun little tree with a cute happy face -- various styles"
 shortname: "articulated-kawaii-tree"

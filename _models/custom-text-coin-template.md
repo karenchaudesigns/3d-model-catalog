@@ -41,6 +41,6 @@ Features
 Instructions
 Open the 3mf file in Bambu Studio to start customizing your own coin!
 
-NOTE: There seems to be a bug in Bambu Studio that may affect editing of the bottom text. If the preview (step 6) doesn't look right, I recommend deleting the “bottom text (cutout)” text item and adding a new text item – follow the instructions below. I'll report this bug to Bambu Studio – hope it gets resolved soon! 
+NOTE: There seems to be a bug in Bambu Studio that may affect editing of the bottom text. If the preview (step 6) doesn't look right, I recommend deleting the “bottom text (cutout)” text item and adding a new text item -- follow the instructions below. I'll report this bug to Bambu Studio -- hope it gets resolved soon! 
 
 For video instructions on changing text and a few other bugs related to the text shape tool to look out for (and workarounds), watch the video I created for another model: https://youtu.be/SjLDxPeIwko?si=Vo9iP-LdYBQ4kbsp

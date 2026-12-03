@@ -4,7 +4,7 @@ redirect_from:
   - /models/candy-corn-tray-with-color-inserts/
   - /models/candy-corn-tray-with-color-inserts
   - /model/candy-corn-tray-with-color-inserts
-title: "Candy corn tray with color inserts"
+title: "Candy Corn Tray with Color Inserts"
 extended_title: "Halloween / Fall seasonal theme storage organizer"
 tagline: "Stay organized with this candy corn shaped tray with optional color inserts."
 shortname: "candy-corn-tray-with-color-inserts"

@@ -6,7 +6,7 @@ redirect_from:
   - /models/pancake-ring-dish
   - /model/1402238/
   - /model/1402238
-title: "Pancake ring dish"
+title: "Pancake Ring Dish"
 extended_title: "FUNctional food-themed gift box"
 tagline: "Keep one by the kitchen sink to set aside your rings, watch, and bracelets to keep them safe and clean!"
 shortname: "pancake-ring-dish"

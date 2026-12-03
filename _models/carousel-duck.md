@@ -1,7 +1,7 @@
 ---
 title: "Carousel Duck"
 extended_title: "Multiple Configurations"
-tagline: "This carousel duck is part of a collab I did with Bearded Printer -- it can be used as a carousel animal for Bearded Printer's motorized carousel or on its own."
+tagline: "Adorable carousel duck that works solo as desk decor or rides on Bearded Printer's motorized carousel!"
 shortname: "carousel-duck"
 category: "gifts-decor"
 fan_favorite: false

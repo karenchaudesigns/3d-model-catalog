@@ -8,7 +8,7 @@ redirect_from:
   - /model/thanks-gift-card-holder-folded-card-3-x5
   - /model/655158/
   - /model/655158
-title: "Gift Card Holder Folded Card 3\"x5\" | \"thanks\" & blank template"
+title: "Gift Card Holder Folded Card 3\"x5\" | \"thanks\" & Blank Template"
 extended_title: "Thank you card | Greeting card | Appreciation / Tip"
 tagline: "Folded greeting card with \"thanks\" design on the front and slits inside to hold a gift card"
 shortname: "thanks-gift-card-holder-folded-card-3-x5"
@@ -77,4 +77,4 @@ I'd love to see what color combinations you choose -- please share your makes!
 
 0.2 mm layer height
 
-I recommend using a textured build plate – it makes the inside of the card look awesome!
+I recommend using a textured build plate -- it makes the inside of the card look awesome!

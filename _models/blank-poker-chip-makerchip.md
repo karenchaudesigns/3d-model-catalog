@@ -6,7 +6,7 @@ redirect_from:
   - /models/blank-poker-chip-makerchip
   - /model/943752/
   - /model/943752
-title: "Blank poker chip / MakerChip"
+title: "Blank Poker Chip / MakerChip"
 extended_title: "Fits 1\" sticker label -- good for QR codes, logos, photos, etc"
 tagline: "With indentations to feel like real poker chips! See description section for video."
 shortname: "blank-poker-chip-makerchip"

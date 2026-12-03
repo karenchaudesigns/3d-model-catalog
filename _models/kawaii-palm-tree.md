@@ -1,5 +1,5 @@
 ---
-title: "Kawaii palm tree"
+title: "Kawaii Palm Tree"
 extended_title: "March Magnets"
 tagline: "Kawaii palm tree magnet I designed for day 18 of my March Magnets design challenge."
 shortname: "kawaii-palm-tree"

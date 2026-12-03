@@ -4,7 +4,7 @@ redirect_from:
   - /models/candy-corn-catchall-tray/
   - /models/candy-corn-catchall-tray
   - /model/candy-corn-catchall-tray
-title: "Candy corn catchall tray"
+title: "Candy Corn Catchall Tray"
 extended_title: "Dice tray | Halloween trinket tray | Storage catch-all organizer"
 tagline: "Shallow tray in the shape of a candy corn. Use as a catchall tray or even as a dice tray for board gaming in the fall!"
 shortname: "candy-corn-catchall-tray"

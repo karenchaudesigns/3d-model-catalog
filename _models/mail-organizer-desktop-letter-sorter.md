@@ -6,7 +6,7 @@ redirect_from:
   - /models/mail-organizer-desktop-letter-sorter
   - /model/545149/
   - /model/545149
-title: "Mail organizer desktop letter sorter"
+title: "Mail Organizer Desktop Letter Sorter"
 extended_title: ""
 tagline: "Sick of stacks of snail mail and seeking a slim solution? Stop stacking and start sorting!"
 shortname: "mail-organizer-desktop-letter-sorter"

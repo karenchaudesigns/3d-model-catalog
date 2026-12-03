@@ -62,6 +62,6 @@ related_models:
   - "cute-little-santa-duck"
   - "cute-little-reinduck"
 ---
-Looking for a cute model to share – perhaps at a holiday cookie exchange? Print a plate of these Cute Little Gingerbread Ducks featuring frosting details on the eyes, wings, tail and neck! 
+Looking for a cute model to share -- perhaps at a holiday cookie exchange? Print a plate of these Cute Little Gingerbread Ducks featuring frosting details on the eyes, wings, tail and neck! 
 
 Gingerbread duck styles: There's one with a pretty bow and one with a cute bow tie.

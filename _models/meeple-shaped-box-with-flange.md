@@ -8,7 +8,7 @@ redirect_from:
   - /model/meeple-shaped-box-with-flange
   - /model/1920313/
   - /model/1920313
-title: "Meeple-shaped box with flange"
+title: "Meeple-Shaped Box with Flange"
 extended_title: ""
 tagline: "This meeple shaped box has a flange on the bottom for gripping to open the box if you prefer a tighter fit."
 shortname: "meeple-shaped-box-with-flange"

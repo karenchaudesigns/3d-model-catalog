@@ -45,6 +45,6 @@ youtube_id: ""
 ---
 At the current scale, it can hold 10-12 MakerChips / poker chips or a tealight candle.
 
-Scale it up to use in a play kitchen or as a planter or candy bowl – I'd love to see your makes!
+Scale it up to use in a play kitchen or as a planter or candy bowl -- I'd love to see your makes!
 
 See the 3mf file for the version where you can edit the negative to fit your needs

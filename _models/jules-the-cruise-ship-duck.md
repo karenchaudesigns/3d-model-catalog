@@ -60,4 +60,4 @@ Meet Jules the Cruise Ship Duck!
 
 Designed to be printed as a teeny tiny themed duck that can be hidden to be found as cute little surprises! 
 
-I designed this live on my Twitch channel – big thanks to chat who helped me navigate the design direction of this cruise ship duck. It was a turbulent start, but I love how this turned out – I hope you love it too!
+I designed this live on my Twitch channel -- big thanks to chat who helped me navigate the design direction of this cruise ship duck. It was a turbulent start, but I love how this turned out -- I hope you love it too!

@@ -6,7 +6,7 @@ redirect_from:
   - /models/hex-box
   - /model/906910/
   - /model/906910
-title: "Hex box"
+title: "Hex Box"
 extended_title: ""
 tagline: "Hex-shaped box with 3 fit options."
 shortname: "hex-box"

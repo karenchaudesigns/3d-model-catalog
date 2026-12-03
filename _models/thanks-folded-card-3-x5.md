@@ -8,7 +8,7 @@ redirect_from:
   - /model/thanks-folded-card-3-x5
   - /model/645968/
   - /model/645968
-title: "Folded Card 3\"x5\" | \"thanks\" & blank template"
+title: "Folded Card 3\"x5\" | \"thanks\" & Blank Template"
 extended_title: "Thank You Card | Greeting Card | Tent Sign / Decor"
 tagline: "Quick and easy folded thank you card"
 shortname: "thanks-folded-card-3-x5"
@@ -82,4 +82,4 @@ I'd love to see what color combinations you choose -- please share your makes!
 
 0.2 mm layer height
 
-I recommend using a textured build plate – it makes the inside of the card look awesome!
+I recommend using a textured build plate -- it makes the inside of the card look awesome!

@@ -1,5 +1,5 @@
 ---
-title: "Washi tape tool"
+title: "Washi Tape Tool"
 extended_title: "straight edge, zig zag edge, arrows, chevrons"
 tagline: "Cut washi tape into fun shapes and patterns!"
 shortname: "washi-tape-tool"

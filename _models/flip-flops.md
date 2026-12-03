@@ -1,5 +1,5 @@
 ---
-title: "Flip flops"
+title: "Flip Flops"
 extended_title: "March Magnets"
 tagline: "Flip flops magnet I designed for day 16 of my March Magnets design challenge."
 shortname: "flip-flops"

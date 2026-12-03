@@ -1,7 +1,7 @@
 ---
-title: "Friendly chickens"
+title: "Friendly Chickens"
 extended_title: "Cute animal decor / toy"
-tagline: "It features a blobby cartoony body with a slight hint of wings, a tiny little beak, wide-set eyes, and a cute comb on the top of its head."
+tagline: "Plump, cartoon-style friendly chicken figurines with wide-set eyes, tiny beak, and cute comb -- quick, charming prints!"
 shortname: "friendly-chickens"
 category: "gifts-decor"
 fan_favorite: true

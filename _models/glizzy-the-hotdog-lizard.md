@@ -85,13 +85,13 @@ related_models:
   - "kawaii-pepper-pin-and-box"
   - "kawaii-cute-mountain-box-pin"
 ---
-This is Glizzy the Hotdog Lizard – learn more about Glizzy on [https://www.karenchaudesigns.com/3d/glizzy](https://www.karenchaudesigns.com/3d/glizzy)
+This is Glizzy the Hotdog Lizard -- learn more about Glizzy on [https://www.karenchaudesigns.com/3d/glizzy](https://www.karenchaudesigns.com/3d/glizzy)
 
 Print a few to share! What other toppings or variations would you like to see? DM me or comment below!
 
-✨New print profile available with the pin mounting slot to add a 20mm pin – learn more: [www.karenchaudesigns.com/3d/glueless-pin-mounting-slot-design-your-own-glueless-pin-button-badge](https://makerworld.com/en/models/www.karenchaudesigns.com/3d/glueless-pin-mounting-slot-design-your-own-glueless-pin-button-badge)
+✨New print profile available with the pin mounting slot to add a 20mm pin -- learn more: [www.karenchaudesigns.com/3d/glueless-pin-mounting-slot-design-your-own-glueless-pin-button-badge](https://makerworld.com/en/models/www.karenchaudesigns.com/3d/glueless-pin-mounting-slot-design-your-own-glueless-pin-button-badge)
 
-Post your makes here and tag me wherever you share on social media (@karenchaudesigns on most platforms – see my linktree for direct links)
+Post your makes here and tag me wherever you share on social media (@karenchaudesigns on most platforms -- see my linktree for direct links)
 
 Updates
 

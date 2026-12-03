@@ -1,5 +1,5 @@
 ---
-title: "Vase mode meeple-shaped box"
+title: "Vase Mode Meeple-Shaped Box"
 extended_title: ""
 tagline: "A box in the shape of a meeple to be printed in vase mode."
 shortname: "vase-mode-meeple-shaped-box"

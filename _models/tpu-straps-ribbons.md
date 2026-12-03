@@ -6,7 +6,7 @@ redirect_from:
   - /models/tpu-straps-ribbons
   - /model/1452926/
   - /model/1452926
-title: "TPU straps / ribbons"
+title: "TPU Straps / Ribbons"
 extended_title: ""
 tagline: "Various sizes and lengths of straps/ribbons you can print out of TPU!"
 shortname: "tpu-straps-ribbons"
@@ -47,9 +47,9 @@ related_models:
 - 3D Printing Nerd, MakeGood: https://youtu.be/-DEqF-AeDVY
 - Thanks @Mojee3D for sharing how to design it on Twitch
 
-I wanted to use this concept to make ribbons for my use cases – how will you customize them to use in your projects?
+I wanted to use this concept to make ribbons for my use cases -- how will you customize them to use in your projects?
 
-**NOTE: **For the thin ribbons I shared (thickness of only one line width), I'm getting a little print defect on one end (the inside end) – there's a bit of extra filament that can be trimmed off.
+**NOTE: **For the thin ribbons I shared (thickness of only one line width), I'm getting a little print defect on one end (the inside end) -- there's a bit of extra filament that can be trimmed off.
 
 For these ribbons with ***only one line width of thickness***, I recommend printing it in vase mode.
 

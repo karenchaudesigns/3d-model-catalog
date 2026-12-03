@@ -1,5 +1,5 @@
 ---
-title: "Cute fall pumpkins with vine"
+title: "Cute Fall Pumpkins with Vine"
 extended_title: "Autumn seasonal decor | Thanksgiving magnets | Pumpkin Spice Latte \"PSL\""
 tagline: "Cute pumpkins for the cozy season! Add any size magnet you want to the back and stick it everywhere!"
 shortname: "cute-fall-pumpkins-with-vine"

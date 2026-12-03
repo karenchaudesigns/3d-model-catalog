@@ -1,5 +1,5 @@
 ---
-title: "Pisces zodiac sign magnet"
+title: "Pisces Zodiac Sign Magnet"
 extended_title: "March Magnets"
 tagline: "Pisces zodiac sign magnet magnet I designed for day 22 of my March Magnets design challenge."
 shortname: "pisces-zodiac-sign-magnet"
