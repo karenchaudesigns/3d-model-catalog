@@ -2782,13 +2782,20 @@
     }
 
     .model-thumbnail-grid.mode-list .model-card-actions {
-      flex-direction: column;
-      justify-content: center;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-content: center;
       border-top: none;
       border-left: 1px solid var(--border-subtle);
-      padding: 0.75rem 1rem;
-      min-width: 130px;
+      padding: 0.75rem 0.9rem;
+      width: 210px;
+      flex-shrink: 0;
       gap: 0.45rem;
+    }
+
+    .model-thumbnail-grid.mode-list .model-card-actions button {
+      flex: none;
+      width: 100%;
     }
 
     @media (max-width: 600px) {
@@ -2803,7 +2810,14 @@
       .model-thumbnail-grid.mode-list .model-card-actions {
         border-left: none;
         border-top: 1px solid var(--border-subtle);
+        width: auto;
+        display: flex;
         flex-direction: row;
+        flex-wrap: wrap;
+      }
+      .model-thumbnail-grid.mode-list .model-card-actions button {
+        flex: 1 1 calc(50% - 0.35rem);
+        width: auto;
       }
     }
 
