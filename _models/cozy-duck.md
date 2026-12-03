@@ -1,7 +1,7 @@
 ---
 title: "Cozy Duck"
 extended_title: "12 Days of Christmas Ducks Day 3"
-tagline: ""
+tagline: "Bundle up with Cozy Duck! Dressed in a winter hat, scarf, and mittens -- part of the 12 Days of Christmas Ducks."
 shortname: "cozy-duck"
 category: "gifts-decor"
 fan_favorite: false

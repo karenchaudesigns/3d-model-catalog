@@ -1,7 +1,7 @@
 ---
 title: "Kawaii Jack-O-Lantern Halloween Faceplate for GEN2 Decor Drawers 1x1 (Single)"
 extended_title: ""
-tagline: "Cute interchangeable drawer faceplate with built-in handles for the GEN2 Decor Drawers by Jerrari."
+tagline: "Spooky-cute jack-o'-lantern quick-swap faceplate with built-in handle for Jerrari's 1x1 Single GEN2 Decor Drawers."
 shortname: "kawaii-jack-o-lantern-halloween-faceplate-for-gen2-decor-dra"
 category: "seasonal"
 fan_favorite: false

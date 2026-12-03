@@ -1,7 +1,7 @@
 ---
 title: "March Magnets - Day 11"
 extended_title: "Kawaii Bunny (w/ optional magnet hole) | Cute Easter Bunny"
-tagline: "Multi-color carrot with optional magnet hole. Compatible with magnets smaller than 16mm wide and at least 2mm thick."
+tagline: "Cute multi-color kawaii Easter bunny with optional magnet hole (fits magnets under 16mm wide, at least 2mm thick)."
 shortname: "march-magnets-day-11"
 category: "seasonal"
 fan_favorite: false

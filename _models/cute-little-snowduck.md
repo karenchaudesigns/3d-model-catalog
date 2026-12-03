@@ -1,7 +1,7 @@
 ---
 title: "Cute Little Snowduck"
 extended_title: "Winter duck decor"
-tagline: ""
+tagline: "An easy-to-print snowman-duck hybrid for winter and Christmas decor -- cute, quick, and fun to share!"
 shortname: "cute-little-snowduck"
 category: "seasonal"
 fan_favorite: true

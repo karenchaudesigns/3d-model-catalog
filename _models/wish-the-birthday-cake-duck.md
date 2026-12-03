@@ -1,7 +1,7 @@
 ---
 title: "Wish the Birthday Cake Duck"
 extended_title: ""
-tagline: ""
+tagline: "Meet Wish the Birthday Cake Duck! Frosted and topped with a lit candle -- includes options with or without cake board."
 shortname: "wish-the-birthday-cake-duck"
 category: "gifts-decor"
 fan_favorite: false

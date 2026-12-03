@@ -6,7 +6,7 @@ redirect_from:
   - /model/friendship-bracelet-making-tool-1
 title: "Friendship Bracelet Making Tool #1"
 extended_title: "Basic bead pattern design planner & organizer for 25 beads"
-tagline: ""
+tagline: "Plan, organize, and preview up to 25-bead patterns before stringing your friendship bracelets and beaded jewelry!"
 shortname: "friendship-bracelet-making-tool-1"
 category: "useful-prints"
 fan_favorite: false

@@ -6,7 +6,7 @@ redirect_from:
   - /model/delivery-car-accessory
 title: "Delivery Car Accessory"
 extended_title: ""
-tagline: ""
+tagline: "Keep cakes, pizzas, and groceries from sliding around your trunk with these sturdy Velcro corner bumpers!"
 shortname: "delivery-car-accessory"
 category: "useful-prints"
 fan_favorite: false

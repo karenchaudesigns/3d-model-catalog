@@ -1,7 +1,7 @@
 ---
 title: "Cute Little Duck Carolers"
 extended_title: "Christmas Duck Decor"
-tagline: ""
+tagline: "Adorable miniature duck carolers ready to sing! Print a whole plate to share with friends and family this Christmas."
 shortname: "cute-little-duck-carolers"
 category: "seasonal"
 fan_favorite: false

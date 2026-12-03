@@ -1,7 +1,7 @@
 ---
 title: "Articulated Kawaii Ghosts"
 extended_title: "Halloween flexi fidget toys / keychains"
-tagline: "Cute and fun fidget for you and your trick or treaters!"
+tagline: "Spooky-cute articulated ghost flexi fidget and keychain -- fun to flex and great for Halloween trick-or-treaters!"
 shortname: "articulated-kawaii-ghosts"
 category: "seasonal"
 fan_favorite: true

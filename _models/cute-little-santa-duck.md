@@ -1,7 +1,7 @@
 ---
 title: "Cute Little Santa Duck"
 extended_title: "Christmas miniature decor"
-tagline: ""
+tagline: "Festive miniature Santa duck ready for the holidays -- print a plate to decorate or share as stocking stuffers!"
 shortname: "cute-little-santa-duck"
 category: "seasonal"
 fan_favorite: false

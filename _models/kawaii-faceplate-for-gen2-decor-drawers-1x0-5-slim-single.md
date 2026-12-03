@@ -1,7 +1,7 @@
 ---
 title: "Kawaii Faceplate for GEN2 Decor Drawers 1x0.5 (Slim Single)"
 extended_title: "Quick Swap"
-tagline: "Cute interchangeable drawer faceplate with built-in handles for the GEN2 Decor Drawers by Jerrari."
+tagline: "Cute quick-swap kawaii faceplate with built-in handle for Jerrari's 1x0.5 Slim Single GEN2 Decor Drawers."
 shortname: "kawaii-faceplate-for-gen2-decor-drawers-1x0-5-slim-single"
 category: "gifts-decor"
 fan_favorite: false

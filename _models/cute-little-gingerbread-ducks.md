@@ -1,7 +1,7 @@
 ---
 title: "Cute Little Gingerbread Ducks"
 extended_title: "Holiday Figurines"
-tagline: ""
+tagline: "Sweet gingerbread-inspired mini ducks with piped frosting details -- perfect for holiday cookie exchanges and gifts!"
 shortname: "cute-little-gingerbread-ducks"
 category: "seasonal"
 fan_favorite: false

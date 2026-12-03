@@ -1,7 +1,7 @@
 ---
 title: "Christmas Pickle Ornament Charm"
 extended_title: "Earrings & Beads"
-tagline: ""
+tagline: "Festive Christmas pickle charm -- hang it on your tree, string it as a bead, or turn it into fun holiday earrings!"
 shortname: "christmas-pickle-ornament-charm"
 category: "gifts-decor"
 fan_favorite: false

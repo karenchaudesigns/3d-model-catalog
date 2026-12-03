@@ -1,7 +1,7 @@
 ---
 title: "Jules the Cruise Ship Duck"
 extended_title: ""
-tagline: ""
+tagline: "Meet Jules the Cruise Ship Duck! A cute miniature cruise-themed duck to add to your collectible rubber duck shelf."
 shortname: "jules-the-cruise-ship-duck"
 category: "gifts-decor"
 fan_favorite: false

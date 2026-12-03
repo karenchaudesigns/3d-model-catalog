@@ -6,7 +6,7 @@ redirect_from:
   - /model/tpu-squeaky-toy-chicken
 title: "TPU Squeaky Toy Chicken"
 extended_title: "Use w/ \"The Squeaker!\" by SpoolDesigns"
-tagline: ""
+tagline: "Print this cartoony chicken in TPU95 for a squishy squeaky toy when paired with \"The Squeaker!\" by SpoolDesigns."
 shortname: "tpu-squeaky-toy-chicken"
 category: "gifts-decor"
 fan_favorite: false

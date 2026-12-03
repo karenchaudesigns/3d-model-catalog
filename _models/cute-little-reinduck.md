@@ -1,7 +1,7 @@
 ---
 title: "Cute Little Reinduck"
 extended_title: "Christmas reindeer duck"
-tagline: ""
+tagline: "An easy-to-print reindeer-duck hybrid with 3 festive variations -- a cute addition to your holiday duck collection!"
 shortname: "cute-little-reinduck"
 category: "seasonal"
 fan_favorite: false

@@ -10,7 +10,7 @@ redirect_from:
   - /model/1038811
 title: "Articulated Kawaii Candy Corn"
 extended_title: "Halloween flexi fidget toys / keychains"
-tagline: "Cute and fun fidget for you and your trick or treaters!"
+tagline: "Cute articulated candy corn flexi fidget and keychain -- a sweet Halloween treat for backpacks and trick-or-treaters!"
 shortname: "articulated-kawaii-candy-corn"
 category: "seasonal"
 fan_favorite: false

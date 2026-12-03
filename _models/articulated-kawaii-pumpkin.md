@@ -10,7 +10,7 @@ redirect_from:
   - /model/1038710
 title: "Articulated Kawaii Pumpkin"
 extended_title: "Halloween flexi fidget toy / keychain"
-tagline: "Cute and fun fidget for you and your trick or treaters!"
+tagline: "Cute articulated pumpkin flexi fidget and keychain -- a festive fall and Halloween accessory for backpacks and keys!"
 shortname: "articulated-kawaii-pumpkin"
 category: "seasonal"
 fan_favorite: false

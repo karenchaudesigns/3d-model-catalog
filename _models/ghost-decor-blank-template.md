@@ -6,7 +6,7 @@ redirect_from:
   - /model/ghost-decor-blank-template
 title: "Ghost Decor - Blank Template"
 extended_title: "Remix me! | Give this ghost a face for Halloween!"
-tagline: ""
+tagline: "Blank standing ghost template ready to remix -- add your own kawaii face, text, or spooky Halloween design!"
 shortname: "ghost-decor-blank-template"
 category: "gifts-decor"
 fan_favorite: false

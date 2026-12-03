@@ -1,7 +1,7 @@
 ---
 title: "Cute Little Duck with Gift Box and Gift Bow"
 extended_title: ""
-tagline: ""
+tagline: "Cute miniature duck holding a wrapped gift box -- includes a bonus version wearing a festive bow on its head!"
 shortname: "cute-little-duck-with-gift-box-and-gift-bow"
 category: "gifts-decor"
 fan_favorite: false

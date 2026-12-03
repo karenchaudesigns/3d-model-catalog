@@ -1,7 +1,7 @@
 ---
 title: "Kawaii Moon Magnet"
 extended_title: "March Magnets"
-tagline: "Kawaii moon magnet magnet I designed for day 24 of my March Magnets design challenge."
+tagline: "Kawaii moon magnet I designed for day 24 of my March Magnets design challenge."
 shortname: "kawaii-moon-magnet"
 category: "gifts-decor"
 fan_favorite: false
