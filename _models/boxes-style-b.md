@@ -8,7 +8,7 @@ redirect_from:
   - /model/boxes-style-b
   - /model/689572/
   - /model/689572
-title: "Boxes - Style B"
+title: "Basic Box & Ribbon Gift Box | Style B"
 extended_title: "Sized for AAA batteries | Basic Box & Ribbon Gift Box"
 tagline: "Classiest way to include AAA batteries as a gift. Basic and ribbon-compatible options."
 shortname: "boxes-style-b"

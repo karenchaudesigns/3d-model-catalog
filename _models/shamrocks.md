@@ -8,7 +8,7 @@ redirect_from:
   - /model/shamrocks
   - /model/1918869/
   - /model/1918869
-title: "Shamrocks"
+title: "Shamrock Fridge Magnets"
 extended_title: "March Magnets"
 tagline: "Shamrock magnets I designed for day 2 of my March Magnets design challenge."
 shortname: "shamrocks"

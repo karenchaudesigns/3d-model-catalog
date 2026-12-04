@@ -6,7 +6,7 @@ redirect_from:
   - /models/cauldron-pot
   - /model/1418745/
   - /model/1418745
-title: "Cauldron / Pot"
+title: "Mini Witch Cauldron / Leprechaun Pot"
 extended_title: ""
 tagline: "Use as a witch's cauldron for Halloween or a leprechaun's pot for gold for St. Patrick's Day"
 shortname: "cauldron-pot"

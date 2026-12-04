@@ -1,5 +1,5 @@
 ---
-title: "Egg Half"
+title: "Egg Half Fridge Magnet"
 extended_title: "March Magnets"
 tagline: "Egg magnet I designed for day 12 of my March Magnets design challenge."
 shortname: "egg-half"

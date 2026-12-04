@@ -8,7 +8,7 @@ redirect_from:
   - /model/tray
   - /model/1010858/
   - /model/1010858
-title: "Tray"
+title: "Coaster Tray with Rounded Corners"
 extended_title: "Compatible with KCD mooncake coasters"
 tagline: "This tray design is inspired by the trays holding mooncakes. I designed it to hold my mooncake inspired coasters."
 shortname: "tray"

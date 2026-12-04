@@ -8,7 +8,7 @@ redirect_from:
   - /model/boxes-style-c
   - /model/689581/
   - /model/689581
-title: "Boxes - Style C"
+title: "Basic Box & Ribbon Gift Box | Style C"
 extended_title: "Basic Box & Ribbon Gift Box"
 tagline: "Basic and ribbon-compatible options."
 shortname: "boxes-style-c"

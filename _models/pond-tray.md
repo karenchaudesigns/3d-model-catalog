@@ -6,7 +6,7 @@ redirect_from:
   - /models/pond-tray
   - /model/1750563/
   - /model/1750563
-title: "Pond Tray"
+title: "Duck Pond Catch-All Tray"
 extended_title: ""
 tagline: "I designed this pond-shaped tray to organize my cute little ducks, but it's good as a small catch-all tray!"
 shortname: "pond-tray"

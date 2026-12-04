@@ -6,7 +6,7 @@ redirect_from:
   - /models/basketball
   - /model/1918879/
   - /model/1918879
-title: "Basketball"
+title: "Basketball Fridge Magnet"
 extended_title: "March Magnets"
 tagline: "Basketball magnet I designed for day 5 of my March Magnets design challenge."
 shortname: "basketball"

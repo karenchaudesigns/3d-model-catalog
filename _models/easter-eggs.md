@@ -1,5 +1,5 @@
 ---
-title: "Easter Eggs"
+title: "Easter Egg Fridge Magnets"
 extended_title: "March Magnets"
 tagline: "Easter egg magnets I designed for day 3 of my March Magnets design challenge."
 shortname: "easter-eggs"

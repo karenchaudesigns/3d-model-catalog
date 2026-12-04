@@ -6,7 +6,7 @@ redirect_from:
   - /models/egg
   - /model/1916504/
   - /model/1916504
-title: "Egg"
+title: "Flat-Bottom Egg / TPU Squeaky Toy"
 extended_title: "TPU Squeaky Toy Egg (Compatible with The Squeaker! by SpoolDesigns)"
 tagline: "This is a model of an egg with a flat bottom so that it can be displayed upright on a flat surface easily."
 shortname: "egg"

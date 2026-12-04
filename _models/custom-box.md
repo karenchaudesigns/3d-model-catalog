@@ -6,7 +6,7 @@ redirect_from:
   - /models/custom-box
   - /model/1916781/
   - /model/1916781
-title: "Custom Box"
+title: "Custom Box for Bentwood Chair"
 extended_title: "For Bentwood Chair by SpoolDesigns"
 tagline: "This is a custom box designed to fit a Bentwood Chair by SpoolDesigns"
 shortname: "custom-box"
