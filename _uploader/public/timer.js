@@ -45,7 +45,7 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: var(--accent-terracotta, #c25e3e);
+      background: var(--accent-primary, #c25e3e);
       box-shadow: 0 0 0 2px var(--accent-soft, rgba(194,94,62,0.2));
       animation: timerPulse 2s infinite ease-in-out;
     }

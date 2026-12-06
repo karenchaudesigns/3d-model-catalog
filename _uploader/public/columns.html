@@ -24,8 +24,8 @@
       --text-primary: #1D1B22;
       --text-secondary: #524E5C;
       --text-muted: #7B7685;
-      --accent-terracotta: #E5287F;
-      --accent-terracotta-hover: #C41F69;
+      --accent-primary: #E5287F;
+      --accent-primary-hover: #C41F69;
       --accent-soft: #FFE0EE;
       --border-subtle: #EADFD2;
       --border-strong: #D6C6B2;
@@ -59,8 +59,8 @@
         --text-primary: #F6F2EE;
         --text-secondary: #B8C0D6;
         --text-muted: #8490AB;
-        --accent-terracotta: #FF4F9E;
-        --accent-terracotta-hover: #FF74B3;
+        --accent-primary: #FF4F9E;
+        --accent-primary-hover: #FF74B3;
         --accent-soft: rgba(255, 79, 158, 0.16);
         --border-subtle: #25304D;
         --border-strong: #33405F;
@@ -75,8 +75,8 @@
       --text-primary: #F6F2EE;
       --text-secondary: #B8C0D6;
       --text-muted: #8490AB;
-      --accent-terracotta: #FF4F9E;
-      --accent-terracotta-hover: #FF74B3;
+      --accent-primary: #FF4F9E;
+      --accent-primary-hover: #FF74B3;
       --accent-soft: rgba(255, 79, 158, 0.16);
       --border-subtle: #25304D;
       --border-strong: #33405F;
@@ -90,8 +90,8 @@
       --text-primary: #1D1B22;
       --text-secondary: #524E5C;
       --text-muted: #7B7685;
-      --accent-terracotta: #E5287F;
-      --accent-terracotta-hover: #C41F69;
+      --accent-primary: #E5287F;
+      --accent-primary-hover: #C41F69;
       --accent-soft: #FFE0EE;
       --border-subtle: #EADFD2;
       --border-strong: #D6C6B2;
@@ -152,7 +152,7 @@
     .brand-mark {
       width: 1.65rem;
       height: 1.65rem;
-      color: var(--accent-terracotta);
+      color: var(--accent-primary);
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -232,7 +232,7 @@
     }
 
     .nav-btn.is-active {
-      color: var(--accent-terracotta);
+      color: var(--accent-primary);
       background-color: var(--accent-soft);
       border-color: hsla(16, 62%, 46%, 0.35);
     }
@@ -359,7 +359,7 @@
     }
 
     .search-input:focus {
-      border-color: var(--accent-terracotta);
+      border-color: var(--accent-primary);
       box-shadow: 0 0 0 2px var(--accent-soft);
       background: var(--bg-surface);
     }
@@ -371,7 +371,7 @@
       font-family: var(--font-mono);
       font-size: 0.74rem;
       background: var(--accent-soft);
-      color: var(--accent-terracotta);
+      color: var(--accent-primary);
       padding: 0.2rem 0.55rem;
       border-radius: 999px;
       font-weight: 600;
@@ -409,7 +409,7 @@
     .btn-primary {
       appearance: none;
       border: none;
-      background: var(--accent-terracotta);
+      background: var(--accent-primary);
       color: #fff;
       font-family: var(--font-sans);
       font-size: 0.82rem;
@@ -421,7 +421,7 @@
     }
 
     .btn-primary:hover:not(:disabled) {
-      background: var(--accent-terracotta-hover);
+      background: var(--accent-primary-hover);
     }
 
     .btn-primary:disabled {
@@ -609,7 +609,7 @@
 
     .matrix-tiny-thumb:hover {
       transform: scale(1.15);
-      border-color: var(--accent-terracotta);
+      border-color: var(--accent-primary);
       box-shadow: 0 2px 6px rgba(0,0,0,0.18);
       z-index: 5;
       position: relative;
@@ -630,7 +630,7 @@
     }
 
     .matrix-input-text:focus {
-      border-color: var(--accent-terracotta);
+      border-color: var(--accent-primary);
       box-shadow: 0 0 0 2px var(--accent-soft);
     }
 
@@ -651,7 +651,7 @@
     }
 
     .matrix-textarea:focus {
-      border-color: var(--accent-terracotta);
+      border-color: var(--accent-primary);
       box-shadow: 0 0 0 2px var(--accent-soft);
     }
 
@@ -815,7 +815,7 @@
       display: none;
       font-family: var(--font-mono);
       font-size: 0.65rem;
-      background: var(--accent-terracotta);
+      background: var(--accent-primary);
       color: #fff;
       padding: 0.1rem 0.4rem;
       border-radius: 999px;
@@ -842,13 +842,13 @@
     }
 
     .btn-row-save.is-dirty {
-      background: var(--accent-terracotta);
-      border-color: var(--accent-terracotta);
+      background: var(--accent-primary);
+      border-color: var(--accent-primary);
       color: #fff;
     }
 
     .btn-row-save.is-dirty:hover {
-      background: var(--accent-terracotta-hover);
+      background: var(--accent-primary-hover);
     }
 
     .btn-row-save.is-saved {
