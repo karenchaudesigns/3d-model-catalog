@@ -11,9 +11,9 @@
   --text-primary: #1B1F2E;
   --text-secondary: #4A5368;
   --text-muted: #5A657D;
-  --accent-primary: #2E3192;
-  --accent-primary-hover: #232675;
-  --accent-soft: #E6E7FA;
+  --accent-primary: #FF58A3;
+  --accent-primary-hover: #E0438B;
+  --accent-soft: #FFE3F0;
   --border-subtle: #DFE5F0;
   --border-strong: #C5D0E3;
 
@@ -45,9 +45,9 @@
     --text-primary: #F6F2EE;
     --text-secondary: #B8C0D6;
     --text-muted: #8E9BB8;
-    --accent-primary: #00AEEF;
-    --accent-primary-hover: #38C4FA;
-    --accent-soft: rgba(0, 174, 239, 0.16);
+    --accent-primary: #FF58A3;
+    --accent-primary-hover: #FF7EB8;
+    --accent-soft: rgba(255, 88, 163, 0.16);
     --border-subtle: #25304D;
     --border-strong: #33405F;
     --shadow-card: 0 2px 0 #25304D;
@@ -64,9 +64,9 @@
   --text-primary: #F6F2EE;
   --text-secondary: #B8C0D6;
   --text-muted: #8E9BB8;
-  --accent-primary: #00AEEF;
-  --accent-primary-hover: #38C4FA;
-  --accent-soft: rgba(0, 174, 239, 0.16);
+  --accent-primary: #FF58A3;
+  --accent-primary-hover: #FF7EB8;
+  --accent-soft: rgba(255, 88, 163, 0.16);
   --border-subtle: #25304D;
   --border-strong: #33405F;
   --shadow-card: 0 2px 0 #25304D;
@@ -82,9 +82,9 @@
   --text-primary: #1B1F2E;
   --text-secondary: #4A5368;
   --text-muted: #5A657D;
-  --accent-primary: #2E3192;
-  --accent-primary-hover: #232675;
-  --accent-soft: #E6E7FA;
+  --accent-primary: #FF58A3;
+  --accent-primary-hover: #E0438B;
+  --accent-soft: #FFE3F0;
   --border-subtle: #DFE5F0;
   --border-strong: #C5D0E3;
   --shadow-card: 0 2px 0 #DFE5F0;
@@ -2979,5 +2979,5 @@ a.tag-badge:hover {
 }
 
 /* Filter pill glow matches the primary accent */
-.platform-pill.is-active { box-shadow: 0 1px 4px rgba(46, 49, 146, 0.3); }
-[data-theme="dark"] .platform-pill.is-active { box-shadow: 0 1px 4px rgba(0, 174, 239, 0.3); }
+.platform-pill.is-active { box-shadow: 0 1px 4px rgba(255, 88, 163, 0.35); }
+[data-theme="dark"] .platform-pill.is-active { box-shadow: 0 1px 4px rgba(255, 88, 163, 0.35); }
