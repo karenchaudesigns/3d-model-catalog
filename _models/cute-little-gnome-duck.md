@@ -14,7 +14,7 @@ makerworld_exclusive: true
 premium: false
 hidden: false
 created_at: "2026-12-08T05:22:01.748Z"
-updated_at: "2026-12-08T05:25:57.088Z"
+updated_at: "2026-12-08T05:34:54.463Z"
 thumbnail_image: "/images/models/cute-little-gnome-duck/3d-model-cute-little-gnome-duck-thumb.webp"
 cover_image: "/images/models/cute-little-gnome-duck/3d-model-cute-little-gnome-duck-main.webp"
 gallery_images:
@@ -60,9 +60,10 @@ downloads:
   printables: ""
   thangs: ""
   cults3d: ""
-youtube_shorts: []
+youtube_shorts:
+  - "ED2XLl5tuf8"
 youtube_videos: []
-youtube_id: ""
+youtube_id: "ED2XLl5tuf8"
 ---
 Looking for a whimsical model to print this Christmas? Print a plate of these Cute Little Gnome Ducks to enjoy and share with your friends and family this Christmas season!
 
