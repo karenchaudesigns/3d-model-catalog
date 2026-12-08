@@ -4,6 +4,8 @@ permalink: /model/1828845-borrow-a-cup-office-breakroom-signage/
 redirect_from:
   - /models/borrow-a-cup-office-breakroom-signage/
   - /models/borrow-a-cup-office-breakroom-signage
+  - /model/borrow-a-cup-office-breakroom-signage/
+  - /model/borrow-a-cup-office-breakroom-signage
   - /model/1828845/
   - /model/1828845
 title: "\"Borrow a Cup\" Office Breakroom Signage"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T05:32:43.012Z"
+updated_at: "2026-12-08T04:28:15.547Z"
 thumbnail_image: "/images/models/borrow-a-cup-office-breakroom-signage/3d-model-borrow-a-cup-office-breakroom-signage-thumb.webp"
 cover_image: "/images/models/borrow-a-cup-office-breakroom-signage/3d-model-borrow-a-cup-office-breakroom-signage-main.webp"
 gallery_images:
@@ -67,7 +69,7 @@ tags:
   - "themedsign"
   - "mugshape"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/3242274-borrow-a-cup-office-breakroom-signage"
   printables: "https://www.printables.com/model/1828845-borrow-a-cup-office-breakroom-signage"
   thangs: ""
   cults3d: ""
