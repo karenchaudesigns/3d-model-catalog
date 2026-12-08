@@ -4,6 +4,8 @@ permalink: /model/1585952-heart-shaped-candy-cups-spiral-vase-mode/
 redirect_from:
   - /models/heart-shaped-candy-cups-spiral-vase-mode/
   - /models/heart-shaped-candy-cups-spiral-vase-mode
+  - /model/heart-shaped-candy-cups-spiral-vase-mode/
+  - /model/heart-shaped-candy-cups-spiral-vase-mode
   - /model/1585952/
   - /model/1585952
 title: "Heart-Shaped Candy Cups (Spiral Vase Mode)"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:15:49.200Z"
+updated_at: "2026-12-08T05:17:32.869Z"
 thumbnail_image: "/images/models/heart-shaped-candy-cups-spiral-vase-mode/3d-model-heart-shaped-candy-cups-spiral-vase-mode-thumb.webp"
 cover_image: "/images/models/heart-shaped-candy-cups-spiral-vase-mode/3d-model-heart-shaped-candy-cups-spiral-vase-mode-main.webp"
 gallery_images:
@@ -50,7 +52,7 @@ tags:
   - "candycup"
   - "candycups"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/2352455-heart-shaped-candy-cups-spiral-vase-mode"
   printables: "https://www.printables.com/model/1585952-heart-shaped-candy-cups-spiral-vase-mode"
   thangs: "https://than.gs/m/1005877?affiliateCode=kcd"
   cults3d: ""
