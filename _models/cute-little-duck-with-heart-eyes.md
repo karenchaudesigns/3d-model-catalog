@@ -4,6 +4,8 @@ permalink: /model/1596589-cute-little-duck-with-heart-eyes/
 redirect_from:
   - /models/cute-little-duck-with-heart-eyes/
   - /models/cute-little-duck-with-heart-eyes
+  - /model/cute-little-duck-with-heart-eyes/
+  - /model/cute-little-duck-with-heart-eyes
   - /model/1596589/
   - /model/1596589
 title: "Cute Little Duck with Heart Eyes"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T19:15:52.009Z"
+updated_at: "2026-12-08T04:50:22.780Z"
 thumbnail_image: "/images/models/cute-little-duck-with-heart-eyes/3d-model-cute-little-duck-with-heart-eyes-thumb.webp"
 cover_image: "/images/models/cute-little-duck-with-heart-eyes/3d-model-cute-little-duck-with-heart-eyes-main.webp"
 gallery_images:
@@ -54,7 +56,7 @@ tags:
   - "duckfigurine"
   - "hearteyes"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/2386175-cute-little-duck-with-heart-eyes-valentine-ducky"
   printables: "https://www.printables.com/model/1596589-cute-little-duck-with-heart-eyes-valentine-ducky"
   thangs: ""
   cults3d: ""
