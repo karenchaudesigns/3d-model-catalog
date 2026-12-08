@@ -119,6 +119,10 @@
         <a href="https://than.gs/u/1111814?affiliateCode=kcd" target="_blank" rel="noopener noreferrer" id="footer-thangs">Thangs</a>
         <a href="https://cults3d.com/en/users/karenchaudesigns/3d-models" target="_blank" rel="noopener noreferrer" id="footer-cults3d">Cults3D</a>
       </div>
+      <div class="footer-links footer-legal">
+        <a href="https://www.karenchaudesigns.com/legal/disclaimer" id="footer-disclaimer">Disclaimer</a>
+        <a href="https://www.karenchaudesigns.com/legal/privacy-policy" id="footer-privacy">Privacy Policy</a>
+      </div>
       <p class="footer-copy">&copy; {{ "now" | date: "%Y" }} {{ site.author }}.</p>
     </div>
   </footer>
@@ -177,6 +181,32 @@
           }
         });
       }
+
+      // Analytics: log catalog searches to GA4 (debounced, once per distinct term)
+      (function() {
+        var timer = null;
+        var lastTerm = '';
+        document.addEventListener('input', function(e) {
+          var t = e.target;
+          if (!t || (t.id !== 'catalog-search-input' && t.id !== 'category-search-input')) return;
+          clearTimeout(timer);
+          timer = setTimeout(function() {
+            var term = (t.value || '').trim().toLowerCase();
+            if (term.length < 2 || term === lastTerm) return;
+            lastTerm = term;
+            if (typeof gtag !== 'function') return;
+            var results = 0;
+            document.querySelectorAll('[data-search-text]').forEach(function(card) {
+              if (card.style.display !== 'none') results++;
+            });
+            gtag('event', 'search', {
+              search_term: term,
+              result_count: results,
+              search_location: t.id === 'category-search-input' ? 'category' : 'home'
+            });
+          }, 1000);
+        });
+      })();
 
       var searchBtn = document.getElementById('nav-search-btn');
       if (searchBtn) {
