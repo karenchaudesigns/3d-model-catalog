@@ -18,10 +18,11 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T03:04:30.771Z"
+updated_at: "2026-12-08T05:55:44.498Z"
 thumbnail_image: "/images/models/pie-slices-with-pi-symbols/3d-model-pie-slices-with-pi-symbols-thumb.webp"
 cover_image: "/images/models/pie-slices-with-pi-symbols/3d-model-pie-slices-with-pi-symbols-main.webp"
-gallery_images: []
+gallery_images:
+  - "/images/models/pie-slices-with-pi-symbols/3d-model-pie-slices-with-pi-symbols-angle1.webp"
 detailed_images: []
 tags:
   - "cute"
