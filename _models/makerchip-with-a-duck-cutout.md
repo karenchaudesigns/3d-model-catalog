@@ -4,6 +4,8 @@ permalink: /model/1701108-makerchip-with-a-duck-cutout/
 redirect_from:
   - /models/makerchip-with-a-duck-cutout/
   - /models/makerchip-with-a-duck-cutout
+  - /model/makerchip-with-a-duck-cutout/
+  - /model/makerchip-with-a-duck-cutout
   - /model/1701108/
   - /model/1701108
 title: "MakerChip with a Duck Cutout"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:13:35.429Z"
+updated_at: "2026-12-08T04:48:29.184Z"
 thumbnail_image: "/images/models/makerchip-with-a-duck-cutout/3d-model-makerchip-with-a-duck-cutout-thumb.webp"
 cover_image: "/images/models/makerchip-with-a-duck-cutout/3d-model-makerchip-with-a-duck-cutout-main.webp"
 gallery_images:
@@ -49,7 +51,7 @@ tags:
   - "makerchipduck"
   - "duckmakerchip"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/2740090-makerchip-w-duck-cutout-fits-15mm-tall-kcd-duck"
   printables: "https://www.printables.com/model/1701108-makerchip-with-a-duck-cutout-multiple-variations"
   thangs: ""
   cults3d: ""
