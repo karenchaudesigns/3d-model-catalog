@@ -4,6 +4,8 @@ permalink: /model/763197-heart-shaped-chocolate-candies/
 redirect_from:
   - /models/heart-shaped-chocolate-candies/
   - /models/heart-shaped-chocolate-candies
+  - /model/heart-shaped-chocolate-candies/
+  - /model/heart-shaped-chocolate-candies
   - /model/763197/
   - /model/763197
 title: "Heart-Shaped Chocolate Candies"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:15:49.202Z"
+updated_at: "2026-12-08T05:17:50.388Z"
 thumbnail_image: "/images/models/heart-shaped-chocolate-candies/3d-model-heart-shaped-chocolate-candies-thumb.webp"
 cover_image: "/images/models/heart-shaped-chocolate-candies/3d-model-heart-shaped-chocolate-candies-main.webp"
 gallery_images:
@@ -48,7 +50,7 @@ tags:
   - "chocolatier"
   - "fakeyfood"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/2352449-heart-shaped-chocolate-candies"
   printables: "https://www.printables.com/model/763197-heart-shaped-chocolate-candies-plain-drizzle-love"
   thangs: "https://than.gs/m/1004178?affiliateCode=kcd"
   cults3d: "https://cults3d.com/en/3d-model/art/chocolate-hearts"
