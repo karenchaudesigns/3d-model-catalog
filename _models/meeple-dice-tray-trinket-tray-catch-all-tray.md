@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T00:52:32.895Z"
+updated_at: "2026-12-08T05:52:07.268Z"
 thumbnail_image: "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-thumb.webp"
 cover_image: "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-main.webp"
 gallery_images:
@@ -26,6 +26,7 @@ gallery_images:
   - "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-angle2.webp"
   - "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-angle3.webp"
   - "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-angle4.webp"
+  - "/images/models/meeple-dice-tray-trinket-tray-catch-all-tray/3d-model-meeple-dice-tray-trinket-tray-catch-all-tray-angle5.webp"
 detailed_images: []
 tags:
   - "functional"
