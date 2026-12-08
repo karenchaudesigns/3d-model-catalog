@@ -4,6 +4,8 @@ permalink: /model/1918509-sidewalk-chalk-holder-w-inserts/
 redirect_from:
   - /models/sidewalk-chalk-holder-w-inserts/
   - /models/sidewalk-chalk-holder-w-inserts
+  - /model/sidewalk-chalk-holder-w-inserts/
+  - /model/sidewalk-chalk-holder-w-inserts
   - /model/1918509/
   - /model/1918509
 title: "Sidewalk Chalk Holder w/ Inserts"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-08T04:47:47.288Z"
 thumbnail_image: "/images/models/sidewalk-chalk-holder-w-inserts/3d-model-sidewalk-chalk-holder-w-inserts-thumb.webp"
 cover_image: "/images/models/sidewalk-chalk-holder-w-inserts/3d-model-sidewalk-chalk-holder-w-inserts-main.webp"
 gallery_images:
@@ -47,7 +49,7 @@ tags:
   - "activity"
   - "sticks"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/2815413-sidewalk-chalk-holder-w-inserts-holds-24-sticks"
   printables: "https://www.printables.com/model/1918509-sidewalk-chalk-holder-w-inserts-holds-24-sticks"
   thangs: ""
   cults3d: ""
