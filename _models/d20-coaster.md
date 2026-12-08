@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-02T01:14:31.037Z"
+updated_at: "2026-12-08T05:51:01.643Z"
 thumbnail_image: "/images/models/d20-coaster/3d-model-d20-coaster-thumb.webp"
 cover_image: "/images/models/d20-coaster/3d-model-d20-coaster-main.webp"
 gallery_images:
@@ -50,7 +50,7 @@ tags:
   - "gameroom"
   - "gameaccessory"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/794628-d20-coaster"
   printables:
     - label: "single color"
       url: "https://www.printables.com/model/556114-d20-coaster"
