@@ -4,6 +4,8 @@ permalink: /model/1915860-giant-poker-chip-makerchip-box-w-insert/
 redirect_from:
   - /models/giant-poker-chip-makerchip-box-w-insert/
   - /models/giant-poker-chip-makerchip-box-w-insert
+  - /model/giant-poker-chip-makerchip-box-w-insert/
+  - /model/giant-poker-chip-makerchip-box-w-insert
   - /model/1915860/
   - /model/1915860
 title: "Giant Poker Chip / MakerChip Box w/ Insert"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:13:49.468Z"
+updated_at: "2026-12-08T05:49:58.567Z"
 thumbnail_image: "/images/models/giant-poker-chip-makerchip-box-w-insert/3d-model-giant-poker-chip-makerchip-box-w-insert-thumb.webp"
 cover_image: "/images/models/giant-poker-chip-makerchip-box-w-insert/3d-model-giant-poker-chip-makerchip-box-w-insert-main.webp"
 gallery_images:
