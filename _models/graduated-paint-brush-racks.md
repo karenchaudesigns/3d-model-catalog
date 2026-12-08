@@ -1,4 +1,13 @@
 ---
+model_id: 638141
+permalink: /model/638141-graduated-paint-brush-racks/
+redirect_from:
+  - /models/graduated-paint-brush-racks/
+  - /models/graduated-paint-brush-racks
+  - /model/graduated-paint-brush-racks/
+  - /model/graduated-paint-brush-racks
+  - /model/638141/
+  - /model/638141
 title: "Graduated Paint Brush Racks"
 extended_title: ""
 tagline: "Take care of your brushes by drying them with the bristles down to prevent water deteriorating the glue in the ferrule"
@@ -9,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:22:15.175Z"
+updated_at: "2026-12-08T05:53:29.384Z"
 thumbnail_image: "/images/models/graduated-paint-brush-racks/3d-model-graduated-paint-brush-racks-thumb.webp"
 cover_image: "/images/models/graduated-paint-brush-racks/3d-model-graduated-paint-brush-racks-main.webp"
 gallery_images:
@@ -38,8 +47,10 @@ tags:
   - "functional"
 downloads:
   makerworld:
-    - url: "https://makerworld.com/en/models/776562-paint-brush-rack-6-slots-xxs-xs-s-m-l-xl"
-    - url: "https://makerworld.com/en/models/776139-paint-brush-rack-3-slots-xxs-xs-s"
+    - label: "XXS XS S M L XL"
+      url: "https://makerworld.com/en/models/776562-paint-brush-rack-6-slots-xxs-xs-s-m-l-xl"
+    - label: "XXS XS S"
+      url: "https://makerworld.com/en/models/776139-paint-brush-rack-3-slots-xxs-xs-s"
   printables: "https://www.printables.com/model/638141-graduated-paint-brush-racks"
   thangs:
     - label: "XXS XS S M L XL"
