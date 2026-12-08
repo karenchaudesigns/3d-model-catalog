@@ -4,6 +4,8 @@ permalink: /model/1829821-make-your-own-table-tents-custom-folded-signs/
 redirect_from:
   - /models/make-your-own-table-tents-custom-folded-signs/
   - /models/make-your-own-table-tents-custom-folded-signs
+  - /model/make-your-own-table-tents-custom-folded-signs/
+  - /model/make-your-own-table-tents-custom-folded-signs
   - /model/1829821/
   - /model/1829821
 title: "Make Your Own Table Tents - Custom Folded Signs"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:22:32.629Z"
+updated_at: "2026-12-08T04:27:51.664Z"
 thumbnail_image: "/images/models/make-your-own-table-tents-custom-folded-signs/3d-model-make-your-own-table-tents-custom-folded-signs-thumb.webp"
 cover_image: "/images/models/make-your-own-table-tents-custom-folded-signs/3d-model-make-your-own-table-tents-custom-folded-signs-main.webp"
 gallery_images:
@@ -74,7 +76,7 @@ tags:
   - "foldingsign"
   - "easysign"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/3246921-make-your-own-table-tents-custom-folded-signs"
   printables: "https://www.printables.com/model/1829821-make-your-own-table-tents-custom-folded-signs"
   thangs: ""
   cults3d: ""
