@@ -4,6 +4,8 @@ permalink: /model/1750563-pond-tray/
 redirect_from:
   - /models/pond-tray/
   - /models/pond-tray
+  - /model/pond-tray/
+  - /model/pond-tray
   - /model/1750563/
   - /model/1750563
 title: "Duck Pond Catch-All Tray"
@@ -12,9 +14,11 @@ tagline: "I designed this pond-shaped tray to organize my cute little ducks, but
 shortname: "pond-tray"
 category: "useful-prints"
 fan_favorite: false
+makerworld_exclusive: false
+premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-11-30T18:34:18.883Z"
+updated_at: "2026-12-08T04:47:23.381Z"
 thumbnail_image: "/images/models/pond-tray/3d-model-pond-tray-thumb.webp"
 cover_image: "/images/models/pond-tray/3d-model-pond-tray-main.webp"
 gallery_images: []
@@ -31,7 +35,7 @@ tags:
   - "minimaliist"
   - "pondtray"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/2916736-pond-tray"
   printables: "https://www.printables.com/model/1750563-pond-tray"
   thangs: ""
   cults3d: ""
