@@ -4,6 +4,8 @@ permalink: /model/1918488-marker-pen-organizer-stackable-modular-storage/
 redirect_from:
   - /models/marker-pen-organizer-stackable-modular-storage/
   - /models/marker-pen-organizer-stackable-modular-storage
+  - /model/marker-pen-organizer-stackable-modular-storage/
+  - /model/marker-pen-organizer-stackable-modular-storage
   - /model/1918488/
   - /model/1918488
 title: "Marker & Pen Organizer - Stackable Modular Storage"
@@ -16,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:12:54.937Z"
+updated_at: "2026-12-08T04:48:04.714Z"
 thumbnail_image: "/images/models/marker-pen-organizer-stackable-modular-storage/3d-model-marker-pen-organizer-stackable-modular-storage-thumb.webp"
 cover_image: "/images/models/marker-pen-organizer-stackable-modular-storage/3d-model-marker-pen-organizer-stackable-modular-storage-main.webp"
 gallery_images:
@@ -63,7 +65,7 @@ tags:
   - "setup"
   - "workspace"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/2740838-marker-pen-organizer-stackable-modular-storage"
   printables: "https://www.printables.com/model/1918488-marker-pen-organizer-stackable-modular-storage"
   thangs: ""
   cults3d: ""
