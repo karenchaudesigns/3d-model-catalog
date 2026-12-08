@@ -1,4 +1,13 @@
 ---
+model_id: 943820
+permalink: /model/943820-march-magnets-day-11/
+redirect_from:
+  - /models/march-magnets-day-11/
+  - /models/march-magnets-day-11
+  - /model/march-magnets-day-11/
+  - /model/march-magnets-day-11
+  - /model/943820/
+  - /model/943820
 title: "March Magnets - Day 11"
 extended_title: "Kawaii Bunny (w/ optional magnet hole) | Cute Easter Bunny"
 tagline: "Cute multi-color kawaii Easter bunny with optional magnet hole (fits magnets under 16mm wide, at least 2mm thick)."
@@ -9,10 +18,11 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-11-30T18:34:18.883Z"
-updated_at: "2026-12-01T01:01:22.072Z"
+updated_at: "2026-12-08T05:56:35.047Z"
 thumbnail_image: "/images/models/march-magnets-day-11/3d-model-march-magnets-day-11-thumb.webp"
 cover_image: "/images/models/march-magnets-day-11/3d-model-march-magnets-day-11-main.webp"
-gallery_images: []
+gallery_images:
+  - "/images/models/march-magnets-day-11/3d-model-march-magnets-day-11-angle1.webp"
 detailed_images: []
 tags:
   - "pet"
