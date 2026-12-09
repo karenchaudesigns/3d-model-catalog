@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-09T03:52:16.059Z"
-updated_at: "2026-12-09T03:52:16.059Z"
+updated_at: "2026-12-09T04:49:50.921Z"
 thumbnail_image: "/images/models/quackmas-tree/3d-model-quackmas-tree-thumb.webp"
 cover_image: "/images/models/quackmas-tree/3d-model-quackmas-tree-main.webp"
 gallery_images:
@@ -49,7 +49,7 @@ tags:
   - "quack"
   - "quackmas"
 downloads:
-  makerworld: ""
+  makerworld: "https://makerworld.com/en/models/3778261-quackmas-tree-duck-display-christmas-tree"
   printables: "https://www.printables.com/model/1948208-quackmas-tree-duck-display-christmas-tree"
   thangs: ""
   cults3d: ""
