@@ -14,6 +14,9 @@
   --accent-primary: #FF58A3;
   --accent-primary-hover: #E0438B;
   --accent-soft: #FFE3F0;
+  --btn-primary-bg: #B81763;
+  --btn-primary-hover: #961050;
+  --btn-primary-fg: #FFFFFF;
   --border-subtle: #DFE5F0;
   --border-strong: #C5D0E3;
 
@@ -48,6 +51,9 @@
     --accent-primary: #FF58A3;
     --accent-primary-hover: #FF7EB8;
     --accent-soft: rgba(255, 88, 163, 0.16);
+    --btn-primary-bg: #FF70B3;
+    --btn-primary-hover: #FF8DC3;
+    --btn-primary-fg: #111626;
     --border-subtle: #25304D;
     --border-strong: #33405F;
     --shadow-card: 0 2px 0 #25304D;
@@ -67,6 +73,9 @@
   --accent-primary: #FF58A3;
   --accent-primary-hover: #FF7EB8;
   --accent-soft: rgba(255, 88, 163, 0.16);
+  --btn-primary-bg: #FF70B3;
+  --btn-primary-hover: #FF8DC3;
+  --btn-primary-fg: #111626;
   --border-subtle: #25304D;
   --border-strong: #33405F;
   --shadow-card: 0 2px 0 #25304D;
@@ -85,6 +94,9 @@
   --accent-primary: #FF58A3;
   --accent-primary-hover: #E0438B;
   --accent-soft: #FFE3F0;
+  --btn-primary-bg: #B81763;
+  --btn-primary-hover: #961050;
+  --btn-primary-fg: #FFFFFF;
   --border-subtle: #DFE5F0;
   --border-strong: #C5D0E3;
   --shadow-card: 0 2px 0 #DFE5F0;
@@ -531,11 +543,11 @@ a {
 }
 
 .hero-spotlight-tab.is-active {
-  background-color: var(--accent-primary);
-  border-color: var(--accent-primary);
-  color: #fff;
+  background-color: var(--btn-primary-bg);
+  border-color: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
   font-weight: 600;
-  box-shadow: 0 2px 8px hsla(16, 62%, 46%, 0.25);
+  box-shadow: 0 2px 8px hsla(332, 78%, 41%, 0.25);
 }
 
 .hero-spotlight-tab .tab-count {
@@ -547,8 +559,21 @@ a {
 }
 
 .hero-spotlight-tab.is-active .tab-count {
-  background: rgba(255, 255, 255, 0.25);
-  color: #fff;
+  background: rgba(17, 22, 38, 0.2);
+  color: var(--btn-primary-fg);
+  opacity: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .hero-spotlight-tab.is-active .tab-count {
+    background: rgba(17, 22, 38, 0.14);
+    color: var(--btn-primary-fg);
+  }
+}
+
+[data-theme="dark"] .hero-spotlight-tab.is-active .tab-count {
+  background: rgba(17, 22, 38, 0.14);
+  color: var(--btn-primary-fg);
 }
 
 .hero-spotlight-panel {
@@ -1201,14 +1226,14 @@ a {
 }
 
 .platform-pill.is-active {
-  background-color: var(--accent-primary);
-  color: #fff;
-  border-color: var(--accent-primary);
-  box-shadow: 0 1px 4px rgba(199, 81, 43, 0.28);
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
+  border-color: var(--btn-primary-bg);
+  box-shadow: 0 1px 4px rgba(184, 23, 99, 0.25);
 }
 
 .platform-pill.is-active .platform-pill-dot {
-  background-color: #fff;
+  background-color: var(--btn-primary-fg);
 }
 
 .platform-pill.platform-pill-makerworld.is-active {
@@ -1236,7 +1261,25 @@ a {
 }
 
 [data-theme="dark"] .platform-pill.is-active {
+  color: var(--btn-primary-fg);
+}
+
+.platform-pill.platform-pill-makerworld.is-active,
+.platform-pill.platform-pill-printables.is-active,
+.platform-pill.platform-pill-thangs.is-active,
+.platform-pill.platform-pill-cults3d.is-active,
+[data-theme="dark"] .platform-pill.platform-pill-makerworld.is-active,
+[data-theme="dark"] .platform-pill.platform-pill-printables.is-active,
+[data-theme="dark"] .platform-pill.platform-pill-thangs.is-active,
+[data-theme="dark"] .platform-pill.platform-pill-cults3d.is-active {
   color: #fff;
+}
+
+.platform-pill.platform-pill-makerworld.is-active .platform-pill-dot,
+.platform-pill.platform-pill-printables.is-active .platform-pill-dot,
+.platform-pill.platform-pill-thangs.is-active .platform-pill-dot,
+.platform-pill.platform-pill-cults3d.is-active .platform-pill-dot {
+  background-color: #fff;
 }
 
 .platform-filter-clear {
@@ -2367,9 +2410,9 @@ a.tag-badge:hover {
 }
 
 .sidebar-material-link:hover {
-  background-color: var(--accent-primary);
-  border-color: var(--accent-primary);
-  color: #fff;
+  background-color: var(--btn-primary-bg);
+  border-color: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
 }
 
 .sidebar-material-link .material-name {
@@ -2708,9 +2751,9 @@ a.tag-badge:hover {
 }
 
 .btn-model-product:hover {
-  background-color: var(--accent-primary);
-  border-color: var(--accent-primary);
-  color: #fff;
+  background-color: var(--btn-primary-bg);
+  border-color: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
 }
 
 .btn-model-product .btn-arrow {
