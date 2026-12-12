@@ -18,6 +18,8 @@
   <meta name="robots" content="noindex, nofollow">
   {% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
@@ -52,6 +54,9 @@
               {{ cat.title }}
             </a>
           {% endfor %}
+          <span class="nav-divider" aria-hidden="true"></span>
+          <a href="https://www.karenchaudesigns.com/" class="nav-link nav-link--site" id="nav-main-site">Main Site</a>
+          <a href="https://blog.karenchaudesigns.com/" class="nav-link nav-link--site" id="nav-blog">Blog</a>
         </div>
         <div class="nav-actions">
           <button type="button" class="nav-icon-btn" id="nav-search-btn" aria-label="Search 3D models" title="Search models">
@@ -112,6 +117,15 @@
       <div class="footer-brand">
         <p class="footer-title">{{ site.author }}</p>
         <p class="footer-subtitle">{{ site.tagline }}</p>
+      </div>
+      <div class="footer-links footer-site-links">
+        <a href="https://www.karenchaudesigns.com/">Main Site</a>
+        <a href="https://www.karenchaudesigns.com/learn/">Learn</a>
+        <a href="https://www.karenchaudesigns.com/sell/">Sell</a>
+        <a href="https://www.karenchaudesigns.com/shop/">Shop</a>
+        <a href="https://blog.karenchaudesigns.com/">Blog</a>
+        <a href="https://www.karenchaudesigns.com/about/">About</a>
+        <a href="https://www.karenchaudesigns.com/connect/">Connect</a>
       </div>
       <div class="footer-links">
         <a href="https://makerworld.com/en/@KCD3D" target="_blank" rel="noopener noreferrer" id="footer-makerworld">MakerWorld</a>
