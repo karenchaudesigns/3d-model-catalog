@@ -97,6 +97,7 @@ layout: default
             {% endif %}
 
             {% for img_path in page.gallery_images %}
+              {% assign strip_src = site.data.strip_thumbs[img_path] | default: img_path %}
               <button
                 type="button"
                 class="thumb-selector"
@@ -107,7 +108,7 @@ layout: default
                 aria-label="View angle {{ forloop.index }}"
               >
                 <img
-                  src="{{ img_path | relative_url }}"
+                  src="{{ strip_src | relative_url }}"
                   alt="{{ page.title }} -- angle {{ forloop.index }}"
                   width="160"
                   height="160"

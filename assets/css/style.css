@@ -3612,3 +3612,66 @@ a.tag-badge:hover {
   }
 }
 
+.yt-facade {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: pointer;
+  background-color: #0E1424;
+}
+
+.yt-facade-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.92;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.yt-facade:hover .yt-facade-thumb {
+  transform: scale(1.03);
+  opacity: 1;
+}
+
+.yt-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 3.75rem;
+  height: 2.65rem;
+  border-radius: 12px;
+  background-color: rgba(14, 20, 36, 0.85);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.yt-play-btn svg {
+  width: 1.35rem;
+  height: 1.35rem;
+}
+
+.yt-facade:hover .yt-play-btn {
+  background-color: #B81763;
+  transform: translate(-50%, -50%) scale(1.07);
+}
+
+.yt-iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+
