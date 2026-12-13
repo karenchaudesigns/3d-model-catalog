@@ -19,7 +19,12 @@ thumbnail_image: "/images/models/friendship-bracelet-making-tool-1/3d-model-frie
 cover_image: "/images/models/friendship-bracelet-making-tool-1/3d-model-friendship-bracelet-making-tool-1-main.webp"
 gallery_images: []
 detailed_images: []
-tags: []
+tags:
+  - "bracelet"
+  - "friendshipbracelet"
+  - "beads"
+  - "craft"
+  - "jewelry"
 downloads:
   makerworld: ""
   printables: ""

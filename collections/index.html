@@ -1,0 +1,70 @@
+---
+layout: default
+title: "Curated Collections"
+description: "Browse curated multi-model collections and printing guides by Karen Chau Designs — Ducks, TPU Squeaky Toys, MakerChips, and TPU Strap / Ribbon."
+permalink: /collections/
+cover_image: "/assets/images/og-cover.png"
+---
+{% assign visible_models = site.models | where_exp: "item", "item.hidden != true" %}
+
+<section class="category-page container" id="collections-index-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}" id="breadcrumb-catalog">Catalog</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span class="breadcrumb-current" aria-current="page">Collections</span>
+  </nav>
+
+  <header class="category-hero">
+    <div class="category-hero-text">
+      <span class="eyebrow">Multi-Model Guides &amp; Series</span>
+      <h1 class="page-title">Curated Collections</h1>
+      <p class="page-subtitle">Deep-dive collections bringing together related 3D printable designs, filament &amp; nozzle tips, print-settings walkthroughs, and community resources.</p>
+    </div>
+    <a href="{{ '/' | relative_url }}" class="btn-outline">&larr; Back to Catalog</a>
+  </header>
+
+  <div class="category-grid">
+    {% for col in site.catalog_collections %}
+      <a href="{{ col.url | relative_url }}" class="category-card" id="collection-index-card-{{ col.slug }}">
+        <div class="category-card-media">
+          <div class="{% if col.preview_models.size == 2 %}collection-collage-two{% else %}category-collage-grid{% endif %}">
+            {% for p_slug in col.preview_models limit: 4 %}
+              {% assign m = visible_models | where: "shortname", p_slug | first %}
+              {% if m %}
+                {% if m.thumbnail_image %}
+                  {% assign m_img = m.thumbnail_image %}
+                {% elsif m.shortname %}
+                  {% assign m_img = '/images/models/' | append: m.shortname | append: '/3d-model-' | append: m.shortname | append: '-thumb.webp' %}
+                {% else %}
+                  {% assign m_img = m.cover_image %}
+                {% endif %}
+                <div class="category-collage-item">
+                  <img
+                    src="{{ m_img | relative_url }}"
+                    alt="{{ m.title }} &mdash; {{ col.title }}"
+                    width="400"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                    class="category-collage-img"
+                  >
+                </div>
+              {% endif %}
+            {% endfor %}
+          </div>
+          {% if col.count_label %}
+            <span class="category-card-count">{{ col.count_label }}</span>
+          {% endif %}
+        </div>
+        <div class="category-card-body">
+          <span class="collection-card-eyebrow">{{ col.eyebrow }}</span>
+          <h2 class="category-card-title">
+            <span>{{ col.title }}</span>
+            <span class="category-card-arrow" aria-hidden="true">&rarr;</span>
+          </h2>
+          <p class="category-card-desc">{{ col.description }}</p>
+        </div>
+      </a>
+    {% endfor %}
+  </div>
+</section>

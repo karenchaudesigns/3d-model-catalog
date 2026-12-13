@@ -227,6 +227,62 @@ description: "Browse original 3D printable models by Karen Chau Designs — Usef
   </div>
 </section>
 
+<!-- Curated Collections Showcase -->
+<section class="collections-home-section container" id="collections-section" aria-labelledby="collections-heading">
+  <div class="section-header collection-section-header-row">
+    <div>
+      <h2 class="section-title" id="collections-heading">Curated Collections</h2>
+      <p class="section-subtitle">Series, print guides, filament tips, and multi-model roundups</p>
+    </div>
+    <a href="{{ '/collections/' | relative_url }}" class="btn-outline" id="btn-view-all-collections">View All Collections &rarr;</a>
+  </div>
+
+  <div class="category-grid">
+    {% for col in site.catalog_collections %}
+      <a href="{{ col.url | relative_url }}" class="category-card" id="home-collection-card-{{ col.slug }}">
+        <div class="category-card-media">
+          <div class="{% if col.preview_models.size == 2 %}collection-collage-two{% else %}category-collage-grid{% endif %}">
+            {% for p_slug in col.preview_models limit: 4 %}
+              {% assign cm = visible_models | where: "shortname", p_slug | first %}
+              {% if cm %}
+                {% if cm.thumbnail_image %}
+                  {% assign cm_img = cm.thumbnail_image %}
+                {% elsif cm.shortname %}
+                  {% assign cm_img = '/images/models/' | append: cm.shortname | append: '/3d-model-' | append: cm.shortname | append: '-thumb.webp' %}
+                {% else %}
+                  {% assign cm_img = cm.cover_image %}
+                {% endif %}
+                <div class="category-collage-item">
+                  <img
+                    src="{{ cm_img | relative_url }}"
+                    alt="{{ cm.title }} &mdash; {{ col.title }}"
+                    width="400"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                    class="category-collage-img"
+                  >
+                </div>
+              {% endif %}
+            {% endfor %}
+          </div>
+          {% if col.count_label %}
+            <span class="category-card-count">{{ col.count_label }}</span>
+          {% endif %}
+        </div>
+        <div class="category-card-body">
+          <span class="collection-card-eyebrow">{{ col.eyebrow }}</span>
+          <h3 class="category-card-title">
+            <span>{{ col.title }}</span>
+            <span class="category-card-arrow" aria-hidden="true">&rarr;</span>
+          </h3>
+          <p class="category-card-desc">{{ col.description }}</p>
+        </div>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
 <!-- All Models Searchable Grid (600x600px Model Thumbnails: 3d-model-[shortname]-thumb.webp) -->
 <section class="all-models-section container" id="all-models-section" aria-labelledby="all-models-heading">
   <div class="section-header">
