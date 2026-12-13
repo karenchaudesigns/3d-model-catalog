@@ -5,7 +5,8 @@
   <script>
     (function() {
       try {
-        var saved = localStorage.getItem('kcd-theme');
+        var m = document.cookie.match(/(?:^|;\s*)kcd-theme=(dark|light)(?:;|$)/);
+        var saved = m ? m[1] : localStorage.getItem('kcd-theme');
         var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
         document.documentElement.setAttribute('data-theme', theme);
       } catch (e) {}
@@ -13,16 +14,58 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{{ page.meta_description | default: page.excerpt | default: page.description | default: site.description | strip_html | normalize_whitespace | truncate: 160 }}">
-  {% if page.hidden %}
+  {% assign meta_desc = page.meta_description | default: page.excerpt | default: page.description | default: site.description | strip_html | normalize_whitespace | truncate: 160 %}
+  <meta name="description" content="{{ meta_desc | escape }}">
+  {% if page.hidden or page.noindex %}
   <meta name="robots" content="noindex, nofollow">
   {% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% assign og_image_path = '/assets/images/og-cover.png' %}
+  {% if page.cover_image %}
+    {% assign og_image_path = page.cover_image %}
+  {% elsif page.shortname %}
+    {% assign og_image_path = '/images/models/' | append: page.shortname | append: '/3d-model-' | append: page.shortname | append: '-main.webp' %}
+  {% elsif page.category_slug %}
+    {% assign og_cat = site.catalog_categories | where: "slug", page.category_slug | first %}
+    {% if og_cat and og_cat.image %}
+      {% assign og_image_path = og_cat.image %}
+    {% endif %}
+  {% endif %}
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{% if page.title %}{{ page.title | escape }} | {{ site.title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
+  <meta property="og:description" content="{{ meta_desc | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ og_image_path | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{% if page.title %}{{ page.title | escape }} | {{ site.title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
+  <meta name="twitter:description" content="{{ meta_desc | escape }}">
+  <meta name="twitter:image" content="{{ og_image_path | absolute_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
   <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": {{ site.title | jsonify }},
+        "url": {{ '/' | absolute_url | jsonify }}
+      },
+      {
+        "@type": "Organization",
+        "name": {{ site.author | jsonify }},
+        "url": "https://www.karenchaudesigns.com/",
+        "logo": {{ '/assets/apple-touch-icon.png' | absolute_url | jsonify }},
+        "email": "karen@karenchaudesigns.com"
+      }
+    ]
+  }
+  </script>
   {% if site.google_analytics and site.google_analytics != "" %}
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
@@ -35,9 +78,11 @@
   {% endif %}
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="{{ '/' | relative_url }}" class="brand-logo" id="nav-brand-link">
+      <a href="https://www.karenchaudesigns.com/" class="brand-logo" id="nav-brand-link">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 32 32" focusable="false">
             <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
@@ -49,14 +94,14 @@
       </a>
       <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
         <div class="nav-links" id="nav-links">
-          {% for cat in site.catalog_categories %}
-            <a href="{{ cat.url | relative_url }}" class="nav-link {% if page.category_slug == cat.slug or page.category == cat.slug %}is-active{% endif %}" id="nav-cat-{{ cat.slug }}">
-              {{ cat.title }}
-            </a>
-          {% endfor %}
-          <span class="nav-divider" aria-hidden="true"></span>
-          <a href="https://www.karenchaudesigns.com/" class="nav-link nav-link--site" id="nav-main-site">Main Site</a>
-          <a href="https://blog.karenchaudesigns.com/" class="nav-link nav-link--site" id="nav-blog">Blog</a>
+          <a href="https://www.karenchaudesigns.com/" class="nav-link" id="nav-home">Home</a>
+          <a href="https://learn.karenchaudesigns.com/" class="nav-link" id="nav-learn">Learn</a>
+          <a href="{{ '/' | relative_url }}" class="nav-link is-active" id="nav-make" aria-current="page">Make</a>
+          <a href="https://sell.karenchaudesigns.com/" class="nav-link" id="nav-sell">Sell</a>
+          <a href="https://shop.karenchaudesigns.com/" class="nav-link" id="nav-shop">Shop</a>
+          <a href="https://blog.karenchaudesigns.com/" class="nav-link" id="nav-blog">Blog</a>
+          <a href="https://www.karenchaudesigns.com/about/" class="nav-link" id="nav-about">About</a>
+          <a href="https://www.karenchaudesigns.com/connect/" class="nav-link" id="nav-connect">Connect</a>
         </div>
         <div class="nav-actions">
           <button type="button" class="nav-icon-btn" id="nav-search-btn" aria-label="Search 3D models" title="Search models">
@@ -108,6 +153,18 @@
     </div>
   </header>
 
+  <div class="catalog-subnav-bar">
+    <div class="container">
+      <nav class="catalog-subnav" aria-label="3D Model Categories">
+        <a href="{{ '/' | relative_url }}" class="catalog-subnav-link{% if page.url == '/' %} is-active{% endif %}" id="subnav-all"{% if page.url == '/' %} aria-current="page"{% endif %}>All Models</a>
+        {% for cat in site.catalog_categories %}
+          <a href="{{ cat.url | relative_url }}" class="catalog-subnav-link{% if page.category_slug == cat.slug or page.category == cat.slug %} is-active{% endif %}" id="nav-cat-{{ cat.slug }}"{% if page.category_slug == cat.slug or page.category == cat.slug %} aria-current="page"{% endif %}>{{ cat.title }}</a>
+        {% endfor %}
+        <a href="{{ '/tag/' | relative_url }}" class="catalog-subnav-link{% if page.url == '/tag/' %} is-active{% endif %}" id="subnav-tags"{% if page.url == '/tag/' %} aria-current="page"{% endif %}>Browse by Tag</a>
+      </nav>
+    </div>
+  </div>
+
   <main class="site-main" id="main-content">
     {{ content }}
   </main>
@@ -115,29 +172,86 @@
   <footer class="site-footer" id="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <p class="footer-title">{{ site.author }}</p>
+        <a href="https://www.karenchaudesigns.com/" class="brand-logo footer-brand-logo">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" focusable="false">
+              <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+              <polygon class="brand-mark-ring" points="16,4.6 25.9,10.3 25.9,21.7 16,27.4 6.1,21.7 6.1,10.3" fill="none" stroke-width="0.9" stroke-linejoin="round" />
+              <text class="brand-mark-text" x="16" y="19.6" text-anchor="middle" font-size="10" font-weight="800" letter-spacing="-0.4">KC</text>
+            </svg>
+          </span>
+          <span class="brand-text">Karen Chau Designs</span>
+        </a>
         <p class="footer-subtitle">{{ site.tagline }}</p>
+        <div class="footer-socials" aria-label="Social media and community links">
+          {% for item in site.data.site_links.socials %}
+            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="footer-social-chip" aria-label="{{ item.name }}">
+              {% include brand-icon.html name=item.icon size="sm" %}
+              <span>{{ item.name }}</span>
+            </a>
+          {% endfor %}
+          {% for item in site.data.site_links.community %}
+            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="footer-social-chip" aria-label="{{ item.name }}">
+              {% include brand-icon.html name=item.icon size="sm" %}
+              <span>{{ item.name }}</span>
+            </a>
+          {% endfor %}
+        </div>
       </div>
-      <div class="footer-links footer-site-links">
-        <a href="https://www.karenchaudesigns.com/">Main Site</a>
-        <a href="https://learn.karenchaudesigns.com/">Learn</a>
-        <a href="https://sell.karenchaudesigns.com/">Sell</a>
-        <a href="https://shop.karenchaudesigns.com/">Shop</a>
-        <a href="https://blog.karenchaudesigns.com/">Blog</a>
-        <a href="https://www.karenchaudesigns.com/about/">About</a>
-        <a href="https://www.karenchaudesigns.com/connect/">Connect</a>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <a href="https://www.karenchaudesigns.com/">Home</a>
+          <a href="https://learn.karenchaudesigns.com/">Learn &amp; Tutorials</a>
+          <a href="https://blog.karenchaudesigns.com/twitch/overlays/">Twitch Overlays</a>
+          <a href="{{ site.data.site_links.support_links.youtube_shorts.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="youtube" size="sm" %}<span>{{ site.data.site_links.support_links.youtube_shorts.label }}</span></a>
+          <a href="{{ '/' | relative_url }}">3D Model Catalog</a>
+          <a href="https://sell.karenchaudesigns.com/">Sell (Print &amp; Profit)</a>
+          <a href="https://blog.karenchaudesigns.com/">Blog &amp; Recaps</a>
+          <a href="https://www.karenchaudesigns.com/about/">About Me</a>
+          <a href="https://www.karenchaudesigns.com/connect/">Connect</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Shop &amp; Support</h3>
+          <a href="https://shop.karenchaudesigns.com/">Shop Hub</a>
+          <a href="https://shop.karenchaudesigns.com/zazzle/" class="footer-link-with-icon">{% include brand-icon.html name="zazzle" size="sm" %}<span>Zazzle Products</span></a>
+          <a href="https://shop.karenchaudesigns.com/3d-printed-products/">3D Printed Products</a>
+          <a href="https://shop.karenchaudesigns.com/supplies/">Supplies &amp; Tools</a>
+          <a href="https://shop.karenchaudesigns.com/filament/">3D Printing Filament</a>
+          <a href="https://shop.karenchaudesigns.com/promo-codes/">Promo Codes &amp; Referrals</a>
+          <a href="{{ site.data.site_links.support_links.join_tiers.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>{{ site.data.site_links.support_links.join_tiers.label }}</span></a>
+          <a href="{{ site.data.site_links.support_links.tip_support.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>Tip &amp; Support (Ko-fi)</span></a>
+          <a href="{{ site.data.site_links.support_links.youtube_supporter.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>{{ site.data.site_links.support_links.youtube_supporter.label }}</span></a>
+        </div>
+
+        <div class="footer-col">
+          <h3>3D Platforms</h3>
+          {% for p in site.data.site_links.platforms_3d %}
+            <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">
+              {% include brand-icon.html name=p.icon size="sm" %}
+              <span>{{ p.name }}</span>
+            </a>
+          {% endfor %}
+          <a href="{{ site.data.site_links.support_links.printables_store.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="printables" size="sm" %}<span>Printables Store</span></a>
+          <a href="{{ site.data.site_links.support_links.linktree.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="linktree" size="sm" %}<span>Linktree</span></a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="https://makerworld.com/en/@KCD3D" target="_blank" rel="noopener noreferrer" id="footer-makerworld">MakerWorld</a>
-        <a href="https://www.printables.com/@karenchaudesigns" target="_blank" rel="noopener noreferrer" id="footer-printables">Printables</a>
-        <a href="https://than.gs/u/1111814?affiliateCode=kcd" target="_blank" rel="noopener noreferrer" id="footer-thangs">Thangs</a>
-        <a href="https://cults3d.com/en/users/karenchaudesigns/3d-models" target="_blank" rel="noopener noreferrer" id="footer-cults3d">Cults3D</a>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-disclosure">
+        As an Amazon Associate I earn from qualifying purchases. I may earn from your use of my other affiliate links at no additional cost to you. Thanks for your kindness &amp; support!
+      </p>
+      <div class="footer-legal-row">
+        <span class="footer-copy">&copy; {{ site.time | date: "%Y" }} {{ site.author }}.</span>
+        <nav class="footer-legal-links" aria-label="Legal">
+          <a href="https://www.karenchaudesigns.com/legal/privacy-policy/" id="footer-privacy">Privacy Policy</a>
+          <a href="https://www.karenchaudesigns.com/legal/disclaimer/" id="footer-disclaimer">Disclaimer</a>
+          <a href="https://sell.karenchaudesigns.com/license/" id="footer-license">Commercial License</a>
+        </nav>
       </div>
-      <div class="footer-links footer-legal">
-        <a href="https://www.karenchaudesigns.com/legal/disclaimer" id="footer-disclaimer">Disclaimer</a>
-        <a href="https://www.karenchaudesigns.com/legal/privacy-policy" id="footer-privacy">Privacy Policy</a>
-      </div>
-      <p class="footer-copy">&copy; {{ "now" | date: "%Y" }} {{ site.author }}.</p>
     </div>
   </footer>
 
@@ -154,6 +268,14 @@
         document.documentElement.setAttribute('data-theme', next);
         try {
           localStorage.setItem('kcd-theme', next);
+        } catch (e) {}
+        try {
+          var host = window.location.hostname || '';
+          var cookie = 'kcd-theme=' + next + '; path=/; max-age=31536000; SameSite=Lax';
+          if (/(^|\.)karenchaudesigns\.com$/i.test(host)) {
+            cookie += '; domain=.karenchaudesigns.com; Secure';
+          }
+          document.cookie = cookie;
         } catch (e) {}
       });
     })();

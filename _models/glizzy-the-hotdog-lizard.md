@@ -89,7 +89,7 @@ This is Glizzy the Hotdog Lizard -- learn more about Glizzy on [https://www.kare
 
 Print a few to share! What other toppings or variations would you like to see? DM me or comment below!
 
-✨New print profile available with the pin mounting slot to add a 20mm pin -- learn more: [www.karenchaudesigns.com/3d/glueless-pin-mounting-slot-design-your-own-glueless-pin-button-badge](https://makerworld.com/en/models/www.karenchaudesigns.com/3d/glueless-pin-mounting-slot-design-your-own-glueless-pin-button-badge)
+✨New print profile available with the pin mounting slot to add a 20mm pin -- learn more: [Glueless Pin Mounting Slot](https://models.karenchaudesigns.com/model/1350142-glueless-pin-mounting-slot/)
 
 Post your makes here and tag me wherever you share on social media (@karenchaudesigns on most platforms -- see my linktree for direct links)
 

@@ -8,6 +8,7 @@ fan_favorite: false
 makerworld_exclusive: false
 premium: false
 hidden: true
+sitemap: false
 created_at: "2026-12-01T00:04:02.976Z"
 updated_at: "2026-12-01T01:01:02.588Z"
 thumbnail_image: "/images/models/march-2024-calendar/3d-model-march-2024-calendar-thumb.webp"
