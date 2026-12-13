@@ -24,7 +24,12 @@ gallery_images:
   - "/images/models/mooncakes/3d-model-mooncakes-angle4.webp"
   - "/images/models/mooncakes/3d-model-mooncakes-angle5.webp"
 detailed_images: []
-tags: []
+tags:
+  - "mooncake"
+  - "midautumn"
+  - "festival"
+  - "autumn"
+  - "holiday"
 downloads:
   makerworld: ""
   printables: ""

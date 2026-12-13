@@ -160,6 +160,7 @@
         {% for cat in site.catalog_categories %}
           <a href="{{ cat.url | relative_url }}" class="catalog-subnav-link{% if page.category_slug == cat.slug or page.category == cat.slug %} is-active{% endif %}" id="nav-cat-{{ cat.slug }}"{% if page.category_slug == cat.slug or page.category == cat.slug %} aria-current="page"{% endif %}>{{ cat.title }}</a>
         {% endfor %}
+        <a href="{{ '/collections/' | relative_url }}" class="catalog-subnav-link{% if page.url contains '/collections/' %} is-active{% endif %}" id="subnav-collections"{% if page.url contains '/collections/' %} aria-current="page"{% endif %}>Collections</a>
         <a href="{{ '/tag/' | relative_url }}" class="catalog-subnav-link{% if page.url == '/tag/' %} is-active{% endif %}" id="subnav-tags"{% if page.url == '/tag/' %} aria-current="page"{% endif %}>Browse by Tag</a>
       </nav>
     </div>

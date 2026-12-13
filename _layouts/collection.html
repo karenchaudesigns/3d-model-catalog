@@ -1,0 +1,90 @@
+---
+layout: default
+---
+<article class="collection-page container" id="collection-{{ page.collection_slug }}">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Catalog</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="{{ '/collections/' | relative_url }}">Collections</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span class="breadcrumb-current" aria-current="page">{{ page.title }}</span>
+  </nav>
+
+  <header class="hero-banner collection-hero">
+    <div class="collection-hero-top">
+      <div class="collection-hero-text">
+        <span class="eyebrow">{{ page.eyebrow | default: "Curated Collection" }}</span>
+        <h1 class="hero-title">{{ page.title }}</h1>
+        {% if page.subtitle %}
+          <p class="hero-description">{{ page.subtitle }}</p>
+        {% endif %}
+        {% if page.badge_text %}
+          <div class="collection-meta-badges">
+            <span class="collection-badge">{{ page.badge_text }}</span>
+          </div>
+        {% endif %}
+      </div>
+      <div class="collection-hero-actions">
+        <a href="{{ '/collections/' | relative_url }}" class="btn-outline">&larr; All Collections</a>
+      </div>
+    </div>
+
+    {% if page.jump_links and page.jump_links.size > 0 %}
+      <nav class="collection-jump-nav" aria-label="Jump to section">
+        <span class="collection-jump-label">Jump to:</span>
+        {% for jl in page.jump_links %}
+          <a href="{{ jl.href }}" class="collection-jump-pill">{{ jl.label }}</a>
+        {% endfor %}
+      </nav>
+    {% endif %}
+  </header>
+
+  <div class="collection-content">
+    {{ content }}
+  </div>
+
+  <section class="collection-section collection-more-section" aria-labelledby="more-collections-heading">
+    <div class="section-header">
+      <h2 class="section-title" id="more-collections-heading">Explore More Collections</h2>
+      <p class="section-subtitle">Browse other curated 3D model guides and multi-model series</p>
+    </div>
+    <div class="category-grid collection-more-grid">
+      {% assign visible_models = site.models | where_exp: "item", "item.hidden != true" %}
+      {% for col in site.catalog_collections %}
+        {% if col.slug == page.collection_slug %}{% continue %}{% endif %}
+        <a href="{{ col.url | relative_url }}" class="category-card" id="more-collection-{{ col.slug }}">
+          <div class="category-card-media">
+            <div class="{% if col.preview_models.size == 2 %}collection-collage-two{% else %}category-collage-grid{% endif %}">
+              {% for p_slug in col.preview_models limit: 4 %}
+                {% assign m = visible_models | where: "shortname", p_slug | first %}
+                {% if m %}
+                  {% if m.thumbnail_image %}
+                    {% assign m_img = m.thumbnail_image %}
+                  {% elsif m.shortname %}
+                    {% assign m_img = '/images/models/' | append: m.shortname | append: '/3d-model-' | append: m.shortname | append: '-thumb.webp' %}
+                  {% else %}
+                    {% assign m_img = m.cover_image %}
+                  {% endif %}
+                  <div class="category-collage-item">
+                    <img src="{{ m_img | relative_url }}" alt="{{ m.title }} &mdash; {{ col.title }}" width="400" height="400" loading="lazy" decoding="async" class="category-collage-img">
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+            {% if col.count_label %}
+              <span class="category-card-count">{{ col.count_label }}</span>
+            {% endif %}
+          </div>
+          <div class="category-card-body">
+            <span class="collection-card-eyebrow">{{ col.eyebrow }}</span>
+            <h3 class="category-card-title">
+              <span>{{ col.title }}</span>
+              <span class="category-card-arrow" aria-hidden="true">&rarr;</span>
+            </h3>
+            <p class="category-card-desc">{{ col.description }}</p>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+</article>

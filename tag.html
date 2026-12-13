@@ -92,9 +92,34 @@ title: "Models by Tag"
         .replace(/'/g, '&#39;');
     }
 
+    function normTag(str) {
+      return String(str || '').replace(/^#/, '').trim().toLowerCase();
+    }
+
+    function parseRequestedTags() {
+      var collected = [];
+      var seen = {};
+      [params.get('tags'), params.get('tag')].forEach(function (val) {
+        if (!val) return;
+        String(val).split(',').forEach(function (part) {
+          var t = normTag(part);
+          if (t && !seen[t]) {
+            seen[t] = true;
+            collected.push(t);
+          }
+        });
+      });
+      return collected;
+    }
+
+    function formatOrList(hashTags) {
+      if (hashTags.length === 1) return hashTags[0];
+      if (hashTags.length === 2) return hashTags[0] + ' or ' + hashTags[1];
+      return hashTags.slice(0, -1).join(', ') + ', or ' + hashTags[hashTags.length - 1];
+    }
+
     var params = new URLSearchParams(window.location.search);
-    var rawTag = (params.get('tag') || '').trim();
-    var normalizedTag = rawTag.replace(/^#/, '').trim().toLowerCase();
+    var requestedTags = parseRequestedTags();
 
     var titleEl = document.getElementById('tag-page-title');
     var subtitleEl = document.getElementById('tag-page-subtitle');
@@ -105,15 +130,16 @@ title: "Models by Tag"
     var gridEl = document.getElementById('tag-models-grid');
     var emptyEl = document.getElementById('tag-empty-state');
 
-    if (!normalizedTag) {
-      var counts = {};
-      catalog.forEach(function (m) {
-        (m.tags || []).forEach(function (t) {
-          var key = String(t || '').trim().toLowerCase();
-          if (!key) return;
-          counts[key] = (counts[key] || 0) + 1;
-        });
+    var counts = {};
+    catalog.forEach(function (m) {
+      (m.tags || []).forEach(function (t) {
+        var key = normTag(t);
+        if (!key) return;
+        counts[key] = (counts[key] || 0) + 1;
       });
+    });
+
+    if (requestedTags.length === 0) {
       var sortedTags = Object.keys(counts).sort();
       if (subtitleEl) {
         subtitleEl.textContent = sortedTags.length + ' tags across ' + catalog.length + ' models.';
@@ -127,24 +153,53 @@ title: "Models by Tag"
       return;
     }
 
-    document.title = '#' + normalizedTag + ' -- 3D Printable Models | {{ site.title | escape }}';
-    if (titleEl) titleEl.textContent = '#' + normalizedTag;
-    if (bcSep) bcSep.style.display = '';
-    if (bcCur) {
-      bcCur.style.display = '';
-      bcCur.textContent = '#' + normalizedTag;
+    var requestedMap = {};
+    requestedTags.forEach(function (t) { requestedMap[t] = true; });
+    var hashTags = requestedTags.map(function (t) { return '#' + t; });
+
+    if (requestedTags.length === 1) {
+      var singleTag = requestedTags[0];
+      document.title = '#' + singleTag + ' -- 3D Printable Models | {{ site.title | escape }}';
+      if (titleEl) titleEl.textContent = '#' + singleTag;
+      if (bcSep) bcSep.style.display = '';
+      if (bcCur) {
+        bcCur.style.display = '';
+        bcCur.textContent = '#' + singleTag;
+      }
+    } else {
+      var displayTitle = hashTags.join(' · ');
+      var bcText = hashTags.join(', ');
+      document.title = bcText + ' -- 3D Printable Models | {{ site.title | escape }}';
+      if (titleEl) titleEl.textContent = displayTitle;
+      if (bcSep) bcSep.style.display = '';
+      if (bcCur) {
+        bcCur.style.display = '';
+        bcCur.textContent = bcText;
+      }
+      if (cloudWrap && cloudList) {
+        cloudWrap.style.display = 'block';
+        cloudList.innerHTML =
+          requestedTags.map(function (t) {
+            return '<li><a href="?tag=' + encodeURIComponent(t) + '" class="tag-badge">#' + escapeHtml(t) + ' <span style="opacity:0.65;">(' + (counts[t] || 0) + ')</span></a></li>';
+          }).join('') +
+          '<li><a href="{{ "/tag/" | relative_url }}" class="tag-badge">All Tags &rarr;</a></li>';
+      }
     }
 
     var matches = catalog.filter(function (m) {
       return (m.tags || []).some(function (t) {
-        return String(t || '').trim().toLowerCase() === normalizedTag;
+        return !!requestedMap[normTag(t)];
       });
     }).sort(function (a, b) {
       return (a.title || '').localeCompare(b.title || '');
     });
 
     if (subtitleEl) {
-      subtitleEl.textContent = matches.length + (matches.length === 1 ? ' model tagged with #' : ' models tagged with #') + normalizedTag;
+      if (requestedTags.length === 1) {
+        subtitleEl.textContent = matches.length + (matches.length === 1 ? ' model tagged with #' : ' models tagged with #') + requestedTags[0];
+      } else {
+        subtitleEl.textContent = matches.length + (matches.length === 1 ? ' model' : ' models') + ' matching any of ' + formatOrList(hashTags);
+      }
     }
 
     if (matches.length === 0) {
