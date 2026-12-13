@@ -99,8 +99,8 @@ title: "Models by Tag"
     function parseRequestedTags() {
       var collected = [];
       var seen = {};
-      [params.get('tags'), params.get('tag')].forEach(function (val) {
-        if (!val) return;
+      params.forEach(function (val, key) {
+        if (!/^tags?$/i.test(key) || !val) return;
         String(val).split(',').forEach(function (part) {
           var t = normTag(part);
           if (t && !seen[t]) {
@@ -203,7 +203,12 @@ title: "Models by Tag"
     }
 
     if (matches.length === 0) {
-      if (emptyEl) emptyEl.style.display = 'block';
+      if (emptyEl) {
+        emptyEl.textContent = requestedTags.length === 1
+          ? 'No models found with this tag.'
+          : 'No models found with these tags.';
+        emptyEl.style.display = 'block';
+      }
       return;
     }
 
