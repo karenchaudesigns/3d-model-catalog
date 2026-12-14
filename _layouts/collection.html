@@ -66,7 +66,7 @@ layout: default
                     {% assign m_img = m.cover_image %}
                   {% endif %}
                   <div class="category-collage-item">
-                    <img src="{{ m_img | relative_url }}" alt="{{ m.title }} &mdash; {{ col.title }}" width="400" height="400" loading="lazy" decoding="async" class="category-collage-img">
+                    <img src="{{ m_img | relative_url }}" alt="{{ m.title }} -- {{ col.title }}" width="400" height="400" loading="lazy" decoding="async" class="category-collage-img">
                   </div>
                 {% endif %}
               {% endfor %}
