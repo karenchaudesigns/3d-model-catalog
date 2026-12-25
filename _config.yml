@@ -78,7 +78,7 @@ catalog_collections:
     description: "100% 3D-printed TPU squeaky toys, print tips, SpoolDesigns squeakers, and video demos."
     url: "/collections/tpu-squeaky-toys/"
     cover_image: "/images/models/tpu-rubber-duck/3d-model-tpu-rubber-duck-main.webp"
-    count_label: "10 Models"
+    count_label: "11 Models"
     preview_models:
       - "tpu-rubber-duck"
       - "gummy-bears"
