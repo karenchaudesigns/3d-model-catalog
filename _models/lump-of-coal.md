@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-25T06:25:24.000Z"
-updated_at: "2026-12-25T06:25:24.000Z"
+updated_at: "2026-12-25T06:42:22.000Z"
 thumbnail_image: "/images/models/lump-of-coal/3d-model-lump-of-coal-thumb.webp"
 cover_image: "/images/models/lump-of-coal/3d-model-lump-of-coal-main.webp"
 gallery_images:
@@ -50,5 +50,10 @@ downloads:
 youtube_shorts: []
 youtube_videos: []
 youtube_id: ""
+products:
+  - name: "Polymaker TPU95 Matte Black filament"
+    url: "https://shop.polymaker.com/KARENCHAU?q=polymaker-tpu95-matte-qubwh4"
+    image: "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PM1023040_Polymaker_TPU95Matte_Black_HeroImage.png?v=1794064066&width=200"
+    cta: "View Product"
 ---
-I printed it with TPU95 Matte Black and sliced it to be compatible with [The Squeakquel!](https://makerworld.com/en/models/1447898-the-squeakquel-3d-printable-squeaky-toy#profileId-1507943) by [@SpoolDesigns](https://makerworld.com/en/@SpoolDesigns) to turn it into a squeaky toy -- Bambu print profile provided.
+I printed it with [Polymaker TPU95 Matte Black](https://shop.polymaker.com/KARENCHAU?q=polymaker-tpu95-matte-qubwh4) (affiliate link) and sliced it to be compatible with [The Squeakquel!](https://makerworld.com/en/models/1447898-the-squeakquel-3d-printable-squeaky-toy#profileId-1507943) by [@SpoolDesigns](https://makerworld.com/en/@SpoolDesigns) to turn it into a squeaky toy -- Bambu print profile provided.
