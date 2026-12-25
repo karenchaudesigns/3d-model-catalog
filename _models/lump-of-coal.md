@@ -18,7 +18,7 @@ makerworld_exclusive: false
 premium: false
 hidden: false
 created_at: "2026-12-25T06:25:24.000Z"
-updated_at: "2026-12-25T06:42:22.000Z"
+updated_at: "2026-12-25T08:39:04.000Z"
 thumbnail_image: "/images/models/lump-of-coal/3d-model-lump-of-coal-thumb.webp"
 cover_image: "/images/models/lump-of-coal/3d-model-lump-of-coal-main.webp"
 gallery_images:
@@ -47,9 +47,10 @@ downloads:
   printables: "https://www.printables.com/model/1976673-lump-of-coal-tpu-squeaky-toy"
   thangs: ""
   cults3d: ""
-youtube_shorts: []
+youtube_shorts:
+  - "T1kFCcO8cDE"
 youtube_videos: []
-youtube_id: ""
+youtube_id: "T1kFCcO8cDE"
 products:
   - name: "Polymaker TPU95 Matte Black filament"
     url: "https://shop.polymaker.com/KARENCHAU?q=polymaker-tpu95-matte-qubwh4"
