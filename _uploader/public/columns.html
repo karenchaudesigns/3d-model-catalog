@@ -149,54 +149,37 @@
       white-space: nowrap;
     }
 
-    .brand-mark {
-      width: 1.65rem;
-      height: 1.65rem;
-      color: var(--accent-primary);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
+    .brand-logo-img {
+      display: block;
+      height: 34px;
+      width: auto;
       flex-shrink: 0;
       transition: transform 0.16s ease;
     }
 
-    .columns-brand:hover .brand-mark {
-      transform: rotate(-4deg) scale(1.04);
+    .columns-brand:hover .brand-logo-img {
+      transform: scale(1.03);
     }
 
-    .brand-mark svg {
-      width: 100%;
-      height: 100%;
+    .brand-logo-img--dark {
+      display: none;
+    }
+
+    [data-theme="dark"] .brand-logo-img--light {
+      display: none;
+    }
+
+    [data-theme="dark"] .brand-logo-img--dark {
       display: block;
     }
 
-    .brand-mark-ring {
-      stroke: #FFFFFF;
-      opacity: 0.45;
-    }
-
-    .brand-mark-text {
-      fill: #FFFFFF;
-      font-family: var(--font-sans);
-    }
-
-    [data-theme="dark"] .brand-mark-ring {
-      stroke: #2A0716;
-      opacity: 0.35;
-    }
-
-    [data-theme="dark"] .brand-mark-text {
-      fill: #2A0716;
-    }
-
     @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) .brand-mark-ring {
-        stroke: #2A0716;
-        opacity: 0.35;
+      :root:not([data-theme="light"]) .brand-logo-img--light {
+        display: none;
       }
 
-      :root:not([data-theme="light"]) .brand-mark-text {
-        fill: #2A0716;
+      :root:not([data-theme="light"]) .brand-logo-img--dark {
+        display: block;
       }
     }
 
@@ -863,14 +846,22 @@
     <!-- Compact Header -->
     <header class="columns-header">
       <a href="/" class="columns-brand">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" focusable="false">
-            <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-            <polygon class="brand-mark-ring" points="16,4.6 25.9,10.3 25.9,21.7 16,27.4 6.1,21.7 6.1,10.3" fill="none" stroke-width="0.9" stroke-linejoin="round" />
-            <text class="brand-mark-text" x="16" y="19.6" text-anchor="middle" font-size="10" font-weight="800" letter-spacing="-0.4">KC</text>
-          </svg>
-        </span>
-        <span>Karen Chau Designs &mdash; Columns Table View</span>
+        <img
+          src="/assets/images/logo.webp"
+          alt="Karen Chau Designs"
+          width="264"
+          height="288"
+          class="brand-logo-img brand-logo-img--light"
+        >
+        <img
+          src="/assets/images/logo-dark.webp"
+          alt=""
+          aria-hidden="true"
+          width="264"
+          height="288"
+          class="brand-logo-img brand-logo-img--dark"
+        >
+        <span>Columns Table View</span>
       </a>
 
       <div class="header-actions-group">
