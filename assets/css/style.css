@@ -204,54 +204,36 @@ a {
   flex-shrink: 0;
 }
 
-.brand-mark {
-  width: 1.9rem;
-  height: 1.9rem;
-  color: var(--accent-primary);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
+.brand-logo-img {
+  display: block;
+  height: 46px;
+  width: auto;
   transition: transform 0.16s ease;
 }
 
-.brand-logo:hover .brand-mark {
-  transform: rotate(-4deg) scale(1.04);
+.brand-logo:hover .brand-logo-img {
+  transform: scale(1.03);
 }
 
-.brand-mark svg {
-  width: 100%;
-  height: 100%;
+.brand-logo-img--dark {
+  display: none;
+}
+
+[data-theme="dark"] .brand-logo-img--light {
+  display: none;
+}
+
+[data-theme="dark"] .brand-logo-img--dark {
   display: block;
 }
 
-.brand-mark-ring {
-  stroke: #FFFFFF;
-  opacity: 0.45;
-}
-
-.brand-mark-text {
-  fill: #FFFFFF;
-  font-family: var(--font-sans);
-}
-
-[data-theme="dark"] .brand-mark-ring {
-  stroke: #2A0716;
-  opacity: 0.35;
-}
-
-[data-theme="dark"] .brand-mark-text {
-  fill: #2A0716;
-}
-
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .brand-mark-ring {
-    stroke: #2A0716;
-    opacity: 0.35;
+  :root:not([data-theme="light"]) .brand-logo-img--light {
+    display: none;
   }
 
-  :root:not([data-theme="light"]) .brand-mark-text {
-    fill: #2A0716;
+  :root:not([data-theme="light"]) .brand-logo-img--dark {
+    display: block;
   }
 }
 
@@ -407,6 +389,10 @@ a {
     min-width: 0;
   }
 
+  .site-header .brand-logo-img {
+    height: 40px;
+  }
+
   .brand-text {
     overflow: hidden;
     text-overflow: ellipsis;
@@ -469,9 +455,8 @@ a {
     gap: 0.35rem;
   }
 
-  .brand-mark {
-    width: 1.55rem;
-    height: 1.55rem;
+  .site-header .brand-logo-img {
+    height: 38px;
   }
 
   .nav-actions {
@@ -3018,6 +3003,10 @@ a.tag-badge:hover {
 
 .footer-brand-logo {
   margin-bottom: 0.65rem;
+}
+
+.footer-brand-logo .brand-logo-img {
+  height: 60px;
 }
 
 .footer-subtitle {

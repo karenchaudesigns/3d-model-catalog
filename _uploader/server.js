@@ -17,6 +17,8 @@ app.use(express.json({ limit: '50mb' }));
 app.use(express.static(path.join(__dirname, 'public')));
 // Serve repository /images so existing model thumbnails & gallery WebP files display in the UI
 app.use('/images', express.static(path.join(REPO_ROOT, 'images')));
+// Serve repository /assets so brand logo images display in the uploader UI
+app.use('/assets', express.static(path.join(REPO_ROOT, 'assets')));
 
 app.get('/columns', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'columns.html'));
